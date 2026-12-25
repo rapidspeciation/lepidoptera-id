@@ -28,7 +28,7 @@ describe('Confirmar native guide data', () => {
       arrows: total((p) => p.arrows.length),
       viewTags: total((p) => (p.viewTag ? 1 : 0)),
       columnLabels: total((p) => (p.columnLabel ? 1 : 0)),
-    }).toEqual({ guides: 91, steps: 185, panels: 369, pills: 515, arrows: 492, viewTags: 58, columnLabels: 4 })
+    }).toEqual({ guides: 91, steps: 185, panels: 369, pills: 517, arrows: 517, viewTags: 58, columnLabels: 4 })
     expect(doc.counts).toMatchObject({ guides: 91, steps: 185, panels: 369, thumbs: 91 })
     expect(new Set(panels.map((p) => p.path)).size).toBe(369)
   })
@@ -234,6 +234,35 @@ describe('layoutPanel', () => {
         expect(x).toBeCloseTo(panel.arrows[i].x1 * panel.width)
         expect(y).toBeCloseTo(panel.arrows[i].y1 * panel.height)
       })
+    }
+  })
+
+  it('connects every field-photo callout pill with at least one arrow', () => {
+    const fieldProblems: string[] = []
+    for (const guide of guides.filter((g) => g.layoutKind === 'field_cc')) {
+      for (const panel of guidePanels(guide)) {
+        for (const locale of LOCALES) {
+          const overlay = layoutPanel(panel, locale, 1)
+          overlay.pills.forEach((pill, pi) => {
+            const owned = overlay.arrows.some(
+              (a) => a.x0 >= pill.x - 18 && a.x0 <= pill.x + pill.w + 18 && a.y0 >= pill.y - 18 && a.y0 <= pill.y + pill.h + 18,
+            )
+            if (!owned) fieldProblems.push(`${panel.path} ${locale} pill ${pi} ("${pill.text}") has no arrow`)
+          })
+        }
+      }
+    }
+    expect(fieldProblems).toEqual([])
+  })
+
+  it('pairs the baked yellow dashed ovals on w8b_04 with matching gold borders and arrows', () => {
+    const w8b04 = doc.guides.w8b_04
+    const withGoldOval = new Set(['confirmar/panels/w8b_04_s1_a.webp', 'confirmar/panels/w8b_04_s1_b.webp', 'confirmar/panels/w8b_04_s2_a.webp'])
+    for (const panel of guidePanels(w8b04)) {
+      expect(panel.pills).toHaveLength(2)
+      expect(panel.arrows).toHaveLength(2)
+      expect(panel.arrows[0].color).toBe('#f5be30')
+      if (withGoldOval.has(panel.path)) expect(panel.pills[0].border).toBe('#f5be30')
     }
   })
 })
