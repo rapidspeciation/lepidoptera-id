@@ -11,6 +11,8 @@ export const en = {
     history: 'History',
     packs: 'Offline Packs',
     packsShort: 'Packs',
+    curate: 'Curate',
+    curateFull: 'Curate Workbench',
     about: 'About & licenses',
     languageLabel: 'Language',
     themeLabel: 'Theme',
@@ -19,6 +21,7 @@ export const en = {
     themeSystem: 'System',
   },
   status: {
+    curateConnect: 'Connect once to update Curate Workbench',
     offlineReady: 'Offline ready',
     offlinePartial: 'Partially offline',
     onlineServer: 'Online · Server',

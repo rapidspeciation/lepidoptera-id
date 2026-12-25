@@ -13,6 +13,8 @@ export const es: { [K in keyof Messages]: { [P in keyof Messages[K]]: string } }
     history: 'Historial',
     packs: 'Paquetes sin conexión',
     packsShort: 'Paquetes',
+    curate: 'Curar',
+    curateFull: 'Mesa de curaduría',
     about: 'Acerca de y licencias',
     languageLabel: 'Idioma',
     themeLabel: 'Tema',
@@ -21,6 +23,7 @@ export const es: { [K in keyof Messages]: { [P in keyof Messages[K]]: string } }
     themeSystem: 'Sistema',
   },
   status: {
+    curateConnect: 'Conéctate una vez para actualizar la mesa de curaduría',
     offlineReady: 'Listo sin conexión',
     offlinePartial: 'Parcialmente sin conexión',
     onlineServer: 'En línea · Servidor',

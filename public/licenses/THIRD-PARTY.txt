@@ -54,3 +54,20 @@ Media, Geographic & Taxonomic Data
 - App icon: Greta oto, an original vector drawing based on an iNaturalist photo, CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/): photo 26210878 by Roger Rittmaster
   (https://www.inaturalist.org/observations/17276688). Colors and background were changed.
+
+Curate Workbench (optional, loaded only when opened)
+----------------------------------------------------
+- Place names (curate/gazetteer.json) and museum addresses (curate/museum_hq.json): CC0-1.0 / Apache-2.0.
+- Mimicry rings (curate/mimicry_dore2022.json): Doré et al. (2022), Diversity and Distributions 28:2659-2677,
+  DOI 10.1111/ddi.13455, data at Zenodo 10.5281/zenodo.5777463, CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/). Changes: converted from Zenodo
+  Ithomiini_mimicry_classification.xlsx to sanitized species/subspecies JSON lookup table.
+- Optional model packs. They are hosted outside this repository and never bundled in the app code. The
+  fine-tuned weights are CC BY-NC 4.0 (non-commercial academic/research). Each pack has its own
+  LICENSE_AND_ATTRIBUTION.md with full credits.
+  - Wing side and rotation: MobileNetV3 base (Apache-2.0).
+  - Museum sex estimate: BioCLIP 2.5-H embeddings (MIT), trained on GBIF museum specimens
+    (doi.org/10.15468/dl.kujr2q, 10.15468/dl.2g9cxp, 10.15468/dl.29xbwv).
+  - Envelope labels: PaddleOCR PP-OCRv5 bases (Apache-2.0). The label detector (envelope_det.onnx) was
+    trained with Ultralytics YOLO (AGPL-3.0 training framework), like the wing detector (wing_seg_s2.onnx).
+  - Pin labels: MobileNetV3 and PaddleOCR PP-OCRv5 bases (Apache-2.0), EdgeNeXt base (MIT).

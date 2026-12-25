@@ -1,0 +1,86 @@
+{
+ "DEMO-001_D.jpg": {
+  "sharpness": 5752.7,
+  "blownFraction": 0,
+  "brightP95": 200,
+  "dHash": "06cecb72626a515e",
+  "colors": "cabea6cabea6cabea6cabea6cabea6cabea6ada390676668846c56cabea6c9bda59da2a1bbb4a3c6bba4a9aaa3928e825351456f5a54cabea6c8bca54c719a67819c9598965278a07f7e787753315e5350cabea6cabea6a0a29d3c6189354d6b5b7793948d7c785340626053cabea6cabea6bfb59f38608d596e835a769498907e465956757b5dcabea6cabea6c9bda5929797b1ad9f9d9f99bcb19ba29f8caea78ecbbfa7cbbfa7cabea7cabea7c9bea7c9bea7cabea7cdc2abcdc2aad0c4add2c6b0d2c6afd2c6b0d2c6afd1c6afcfc3abcbbfa7cbbfa7"
+ },
+ "DEMO-001_V.jpg": {
+  "sharpness": 2482.9,
+  "blownFraction": 0,
+  "brightP95": 203,
+  "dHash": "008e8ee8f0e8686e",
+  "colors": "cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cac6baa49684bcb4a4ccc8bccecabfccc8bcbcb4a4a49684cac6bac7c2b67e6245947957a69886bfb9ada698869479577d6245c7c2b6cfcbbf9989748c704e745a3e7a6b5b74593e8c704e998974cfcbbfcfcbc0c7c2b68370596b53395845326b5339837059c8c2b6cfcbc0cfcbc0c7c2b6755c436d543b94897a6e543b755c43c7c2b6cfcbc0d1cdc2d1cdc39e9281988a78c7c3b7988a789d9180cdc9bdcecabfd4d1c8dad8d0d0cdc2cecabfcfcbc0cecbbfcecabfc4bfb5c6c2b7"
+ },
+ "DEMO-002_D.jpg": {
+  "sharpness": 7108,
+  "blownFraction": 0,
+  "brightP95": 222,
+  "dHash": "39d9dd7d7c3cbdff",
+  "colors": "e6ddcce6ddcce6ddcce4dbca54514a14131123211f363840453123e6ddcce5dccbd9cfbddfd6c55450491e1b172a27235150445a4643e6ddcce5dccbc2b5a1c6b9a4564f4641392d28241f7653304a4040e6ddcce6ddccdfd5c3ad9d885144373a32271f1d197852404e4e42e6ddcce6ddcce5dccbbcae99564d42322b21181816354948525a41e6ddcce6ddcce6ddccdad0c056514a161411141311171d1b1f2019e4dac9e3d9c8e3d9c8e1d8c66560582e2c2723221e514d452d2a26e2d9c6e1d7c4e1d7c3e0d6c3928a7d6e685e433f3a23211d1b1917"
+ },
+ "DEMO-002_V.jpg": {
+  "sharpness": 3936.4,
+  "blownFraction": 0,
+  "brightP95": 203,
+  "dHash": "008e8ef0f0e86866",
+  "colors": "cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0ccc8bdbeb8accac6bacec9bececabfcec9becac6babeb8acccc8bdc9c4b9afa898bbb3a2bcb6a9c1bdb2bcb6a9bbb3a2afa897c9c4b9cfcbc0c0baaeb1a998a39a8a8e8578a39a89b1a998c0baaecfcbc0cfcbc0cecabeaaa2939b91807a6e609c9180aaa293cecabecfcbc0cfcbc0cecbc0aea698a9a191aba498a9a190aea698cecbc0cfcbc0d1cdc2d2cfc4cdc9bdc3beb2ccc8bdc3beb2ccc8bdcecabfcecabfd4d1c8dad7cfd1cdc2cfcbc0cfcbc0cfcbc0cecabfc4bfb5c6c2b7"
+ },
+ "DEMO-003_D.jpg": {
+  "sharpness": 2536.1,
+  "blownFraction": 0,
+  "brightP95": 203,
+  "dHash": "008e8ee8e8686866",
+  "colors": "cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cbc7bca5a199c3beb3ccc7bccecabfccc7bcc3beb3a5a199cbc7bcc5c1b63d36355f3331959088bbb7ad9590885f33313d3635c5c1b6cfcbc0a29b93492827292525595551292524492827a29b93cfcbc0cfcbc0ccc8bd645956321d1d2b2625321d1d645956ccc8bdcfcbc0cfcbc0cfcbc06f6662372e2e8c8880372e2e6f6662cfcbc0cfcbc0d1cdc2d2cfc4c9c4b9b8b4aac8c4b9b8b4aac8c4b9cecabfcecabfd4d1c8dad7cfd1cdc2cfcbc0cfcbc0cfcbc0cecabfc4bfb5c6c2b7"
+ },
+ "DEMO-004_D.jpg": {
+  "sharpness": 5750.1,
+  "blownFraction": 0,
+  "brightP95": 200,
+  "dHash": "06cecf726226515e",
+  "colors": "cabea6cabea6cabea6cabea6cabea6cabea6ada390676668846c56cabea6c9bda5c5ac88c7b89dc8bca3c5b1919e917c5351456f5a54cabea6c9bda5b98b54be9159b89f7cc18d489687707753315e5350cabea6cabea6c5b497a96f30895627b28650988e7c785340626053cabea6cabea6c9bda4b46f36a8764cb8865799907e465956757b5dcabea6cabea6cabea6c2b196c5b79ec6b89fbcb19ba29f8caea78ecbbfa7cbbfa7cabfa7cabfa7cabea7cabea7cabea7cdc2abcdc1aad0c4add2c6b0d2c6afd2c6b0d2c6afd1c6afcfc3abcbbfa7cbbfa7"
+ },
+ "DEMO-005_D.jpg": {
+  "sharpness": 3138.3,
+  "blownFraction": 0,
+  "brightP95": 203,
+  "dHash": "008eccccf0686866",
+  "colors": "cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0ccc7bcc2ac9acbc1b3cec8bccecabfcec8bccac1b3c2ac9accc7bcc9c2b7ca6d36b85f2ec4a289c3baadc4a289b85f2dca6d36c9c2b7cfcbc0c5a993b85a25bf6027976e52bf6027b85a25c5a993cfcbc0cfcbc0cec9bdb78058aa5720885028aa5820b78058cec9bdcfcbc0cfcbc0cfcbc0bb8a65c67033b19882c67033bb8a65cfcbc0cfcbc0d1cdc2d2cfc4cec6bac5b9abcec6b9c5b9abcdc6b9cecabfcecabfd4d1c8dad7cfd1cdc2cfcbc0cfcbc0cfcbc0cecabfc4bfb5c6c2b7"
+ },
+ "DEMO-005_D_2.jpg": {
+  "sharpness": 3138,
+  "blownFraction": 0,
+  "brightP95": 203,
+  "dHash": "008eccccf0686866",
+  "colors": "cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0ccc8bcc2ac99cac0b3cdc8bccecabfcec8bccbc2b4c2ac9accc7bbcac4b8c96e37b85e2dc3a288c2baadc3a48bb85f2eca6d35c9c1b5cfcbc0c5ab96b75a26c06026976e52bf6028ba5a24c4a791cfcbc0cfcbc0cec9beb7815bab5720885028aa5720b77f56cdc8bdcfcbc0cfcbc0cfcbc0ba8c68c67032b19882c57034ba8761cecabfcfcbc0d1cdc2d2cfc4cec7bac4b9aacec6b9c5b9abcdc6b9cecabfcecabfd4d1c8dad7cfd1cdc2cfcbc0cfcbc0cfcbc0cecabfc4bfb5c6c2b7"
+ },
+ "DEMO-005_D_3.jpg": {
+  "sharpness": 3138.4,
+  "blownFraction": 0,
+  "brightP95": 203,
+  "dHash": "008eccccf0e86866",
+  "colors": "cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0ccc7bbc2ac9acbc2b4cec8bccecabfcdc8bccac0b3c1ad99ccc8bcc9c1b5ca6d35b85f2ec3a48bc2baadc3a288b85e2cc96e37cac4b8cfcbc0c4a791b95a24bf6028976d52c06026b75a26c5ab96cfcbc0cfcbc0cdc8bdb77f56aa5720885029ab5720b7815bcec9becfcbc0cfcbc0cecabfbb8761c57034b19882c77032ba8c68cfcbc0cfcbc0d1cdc2d2cfc4cec6bac5b9abcec6b9c5b9aacdc6b9cecabfcecabfd4d1c8dad7cfd1cdc2cfcbc0cfcbc0cfcbc0cecabfc4bfb5c6c2b7"
+ },
+ "DEMO-006_D.jpg": {
+  "sharpness": 2.7,
+  "blownFraction": 0,
+  "brightP95": 204,
+  "dHash": "008e8ee8f0e8e86e",
+  "colors": "cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0cfcbc0c9c4b990887bb1ae9fcac6bbcdc9becac6bbb1ae9f90887bc9c4b9c5c0b5544737616645948c7fbab5aa948c7f616645544737c5c0b5cdc9be82796b595c3c4c3e2e675d524c3e2f595c3c827a6bcdc9becfcbc0c4c0b46b65514a422d43362a4a422d6b6552c4c0b4cfcbc0cfcbc0c5c0b5584c39524433877f73524433584c39c5c0b5cfcbc0d0ccc1cfcbc1928a7d8b8174c5c0b58b817491897cccc8bdcecabfd3d0c7d8d5cdd0ccc1cdc9becfcbc0cdc9beccc8bdc4c0b5c6c2b7"
+ },
+ "DEMO-007_D.jpg": {
+  "sharpness": 561.6,
+  "blownFraction": 0.2311,
+  "brightP95": 255,
+  "dHash": "00868e86d04c4c06",
+  "colors": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe8e8e8f8f8f8fffffffffffffffffff8f8f8e8e8e8ffffffffffffd4d3d4f0eff1fcfcfcfefefefcfcfcf0eff1d4d3d4fffffffffffff3f3f3f9f8f9fafafafbfbfbfbfbfbf9f8f9f3f3f3fffffffffffffefefefafafafafafaf9f9f9fafafafafafafefefefffffffffffffffffff4f2f3fbfbfbfdfdfdfbfbfbf4f2f3fffffffffffffefefefefefef4f4f4fcfcfcfffffffcfcfcf4f4f4fefefefefefefafaf9fbfbfafefefefffffffffffffffffffefefef8f8f7f9f9f9"
+ },
+ "DEMO-008_D.jpg": {
+  "sharpness": 151.8,
+  "blownFraction": 0,
+  "brightP95": 53,
+  "dHash": "008e8ee8f0e86842",
+  "colors": "3635333635333635333635333635333635333635333635333635333433312723212f2b293533313635333533312f2b29272321343331333230190e0d200e0c282321312f2d282321200e0c190e0d333230363533231d1c1e0c0b170d0c1c1816170c0c1e0d0b231d1c3635333635333332301f1514180c0b130d0c180c0b1f15143332303635333635333332301c10101a0f0e25211f1a0f0e1c101033323036353336353336353327232226211f33323126211f27232135343236353336363437373636353336353336353336353336353332312f333230"
+ }
+}

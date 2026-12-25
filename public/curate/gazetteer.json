@@ -1,0 +1,4005 @@
+{
+  "metadata": {
+    "description": "Fold-safe offline Neotropical + Global gazetteer derived from Natural Earth 1:50m country boundaries and vetted WGS84 administrative/locality centroids. Excludes Ikiam-specific field stations by design (loaded only via optional fold-isolated overlay).",
+    "license": "CC0-1.0 / Apache-2.0",
+    "version": "1.0.0",
+    "n_countries": 107,
+    "n_admin1": 91,
+    "n_localities": 73,
+    "n_ambiguous_homonyms": 17
+  },
+  "countries": [
+    {
+      "name": "Antigua and Barbuda",
+      "country_iso": "AG",
+      "level": "country",
+      "lat": 17.083,
+      "lon": -61.7865,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Antigua and Barbuda"
+      ]
+    },
+    {
+      "name": "Anguilla",
+      "country_iso": "AI",
+      "level": "country",
+      "lat": 18.2205,
+      "lon": -63.07,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Anguilla"
+      ]
+    },
+    {
+      "name": "Argentina",
+      "country_iso": "AR",
+      "level": "country",
+      "lat": -38.4161,
+      "lon": -63.6167,
+      "uncertainty_km": 1500.0,
+      "aliases": [
+        "Argentina",
+        "Argentine",
+        "República Argentina"
+      ]
+    },
+    {
+      "name": "Austria",
+      "country_iso": "AT",
+      "level": "country",
+      "lat": 47.5162,
+      "lon": 14.5501,
+      "uncertainty_km": 280.0,
+      "aliases": [
+        "Austria",
+        "Österreich",
+        "Autriche"
+      ]
+    },
+    {
+      "name": "Australia",
+      "country_iso": "AU",
+      "level": "country",
+      "lat": -25.2744,
+      "lon": 133.7751,
+      "uncertainty_km": 2000.0,
+      "aliases": [
+        "Australia",
+        "Australie",
+        "Australien",
+        "Queensland",
+        "New South Wales"
+      ]
+    },
+    {
+      "name": "Aruba",
+      "country_iso": "AW",
+      "level": "country",
+      "lat": 12.5185,
+      "lon": -69.981,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Aruba"
+      ]
+    },
+    {
+      "name": "Barbados",
+      "country_iso": "BB",
+      "level": "country",
+      "lat": 13.19,
+      "lon": -59.5375,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Barbados"
+      ]
+    },
+    {
+      "name": "Belgium",
+      "country_iso": "BE",
+      "level": "country",
+      "lat": 50.5039,
+      "lon": 4.4699,
+      "uncertainty_km": 150.0,
+      "aliases": [
+        "Belgium",
+        "België",
+        "Belgique"
+      ]
+    },
+    {
+      "name": "Saint Barthelemy",
+      "country_iso": "BL",
+      "level": "country",
+      "lat": 17.8985,
+      "lon": -62.8375,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Saint Barthelemy"
+      ]
+    },
+    {
+      "name": "Bermuda",
+      "country_iso": "BM",
+      "level": "country",
+      "lat": 32.3235,
+      "lon": -64.7655,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Bermuda"
+      ]
+    },
+    {
+      "name": "Bolivia",
+      "country_iso": "BO",
+      "level": "country",
+      "lat": -16.301,
+      "lon": -63.571,
+      "uncertainty_km": 977.3,
+      "aliases": [
+        "Bolivia",
+        "Bolivie",
+        "Bolivien"
+      ]
+    },
+    {
+      "name": "Brazil",
+      "country_iso": "BR",
+      "level": "country",
+      "lat": -10.3333,
+      "lon": -53.2,
+      "uncertainty_km": 1800.0,
+      "aliases": [
+        "Bras.",
+        "Brasil",
+        "Brasilien",
+        "Braz",
+        "Braz.",
+        "Brazil",
+        "Brésil"
+      ]
+    },
+    {
+      "name": "Bahamas",
+      "country_iso": "BS",
+      "level": "country",
+      "lat": 26.4175,
+      "lon": -77.491,
+      "uncertainty_km": 73.6,
+      "aliases": [
+        "Bahamas"
+      ]
+    },
+    {
+      "name": "Belize",
+      "country_iso": "BZ",
+      "level": "country",
+      "lat": 17.1855,
+      "lon": -88.661,
+      "uncertainty_km": 156.6,
+      "aliases": [
+        "Belize",
+        "British Honduras"
+      ]
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "country_iso": "CD",
+      "level": "country",
+      "lat": -4.0383,
+      "lon": 21.7587,
+      "uncertainty_km": 1100.0,
+      "aliases": [
+        "Democratic Republic of the Congo",
+        "DR Congo",
+        "Belgian Congo",
+        "Zaire"
+      ]
+    },
+    {
+      "name": "Switzerland",
+      "country_iso": "CH",
+      "level": "country",
+      "lat": 46.8182,
+      "lon": 8.2275,
+      "uncertainty_km": 180.0,
+      "aliases": [
+        "Switzerland",
+        "Schweiz",
+        "Suisse",
+        "Svizzera",
+        "Suiza"
+      ]
+    },
+    {
+      "name": "Ivory Coast",
+      "country_iso": "CI",
+      "level": "country",
+      "lat": 7.54,
+      "lon": -5.5471,
+      "uncertainty_km": 350.0,
+      "aliases": [
+        "Ivory Coast",
+        "Côte d'Ivoire",
+        "Cote d'Ivoire"
+      ]
+    },
+    {
+      "name": "Chile",
+      "country_iso": "CL",
+      "level": "country",
+      "lat": -35.6751,
+      "lon": -71.543,
+      "uncertainty_km": 1500.0,
+      "aliases": [
+        "Chile",
+        "Chili"
+      ]
+    },
+    {
+      "name": "Cameroon",
+      "country_iso": "CM",
+      "level": "country",
+      "lat": 7.3697,
+      "lon": 12.3547,
+      "uncertainty_km": 600.0,
+      "aliases": [
+        "Cameroon",
+        "Kamerun",
+        "Cameroun"
+      ]
+    },
+    {
+      "name": "China",
+      "country_iso": "CN",
+      "level": "country",
+      "lat": 35.8617,
+      "lon": 104.1954,
+      "uncertainty_km": 2000.0,
+      "aliases": [
+        "China",
+        "Chine"
+      ]
+    },
+    {
+      "name": "Colombia",
+      "country_iso": "CO",
+      "level": "country",
+      "lat": 4.5709,
+      "lon": -74.2973,
+      "uncertainty_km": 750.0,
+      "aliases": [
+        "Col.",
+        "Colomb.",
+        "Colombia",
+        "Colombie",
+        "Kolumbien"
+      ]
+    },
+    {
+      "name": "Costa Rica",
+      "country_iso": "CR",
+      "level": "country",
+      "lat": 9.63,
+      "lon": -84.236,
+      "uncertainty_km": 252.3,
+      "aliases": [
+        "Costa Rica"
+      ]
+    },
+    {
+      "name": "Cuba",
+      "country_iso": "CU",
+      "level": "country",
+      "lat": 21.5225,
+      "lon": -79.512,
+      "uncertainty_km": 585.9,
+      "aliases": [
+        "Cuba",
+        "Kuba"
+      ]
+    },
+    {
+      "name": "Curaçao",
+      "country_iso": "CW",
+      "level": "country",
+      "lat": 12.2125,
+      "lon": -68.955,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Curaçao"
+      ]
+    },
+    {
+      "name": "Czechia",
+      "country_iso": "CZ",
+      "level": "country",
+      "lat": 49.8175,
+      "lon": 15.473,
+      "uncertainty_km": 250.0,
+      "aliases": [
+        "Czechia",
+        "Czech Republic",
+        "Bohemia"
+      ]
+    },
+    {
+      "name": "Germany",
+      "country_iso": "DE",
+      "level": "country",
+      "lat": 51.1657,
+      "lon": 10.4515,
+      "uncertainty_km": 450.0,
+      "aliases": [
+        "Germany",
+        "Deutschland",
+        "Allemagne",
+        "Alemania"
+      ]
+    },
+    {
+      "name": "Denmark",
+      "country_iso": "DK",
+      "level": "country",
+      "lat": 56.2639,
+      "lon": 9.5018,
+      "uncertainty_km": 220.0,
+      "aliases": [
+        "Denmark",
+        "Danmark"
+      ]
+    },
+    {
+      "name": "Dominica",
+      "country_iso": "DM",
+      "level": "country",
+      "lat": 15.43,
+      "lon": -61.366,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Dominica"
+      ]
+    },
+    {
+      "name": "Dominican Republic",
+      "country_iso": "DO",
+      "level": "country",
+      "lat": 18.775,
+      "lon": -70.1695,
+      "uncertainty_km": 230.6,
+      "aliases": [
+        "Dominican Republic",
+        "República Dominicana",
+        "Santo Domingo"
+      ]
+    },
+    {
+      "name": "Ecuador",
+      "country_iso": "EC",
+      "level": "country",
+      "lat": -1.8312,
+      "lon": -78.1834,
+      "uncertainty_km": 350.0,
+      "aliases": [
+        "Ecuad.",
+        "Ecuador",
+        "Equateur",
+        "Équateur"
+      ]
+    },
+    {
+      "name": "Egypt",
+      "country_iso": "EG",
+      "level": "country",
+      "lat": 26.8206,
+      "lon": 30.8025,
+      "uncertainty_km": 600.0,
+      "aliases": [
+        "Egypt",
+        "Ägypten",
+        "Égypte"
+      ]
+    },
+    {
+      "name": "Spain",
+      "country_iso": "ES",
+      "level": "country",
+      "lat": 40.4637,
+      "lon": -3.7492,
+      "uncertainty_km": 500.0,
+      "aliases": [
+        "Spain",
+        "España",
+        "Espagne",
+        "Spanien"
+      ]
+    },
+    {
+      "name": "Ethiopia",
+      "country_iso": "ET",
+      "level": "country",
+      "lat": 9.145,
+      "lon": 40.4897,
+      "uncertainty_km": 700.0,
+      "aliases": [
+        "Ethiopia",
+        "Abyssinia"
+      ]
+    },
+    {
+      "name": "Finland",
+      "country_iso": "FI",
+      "level": "country",
+      "lat": 61.9241,
+      "lon": 25.7482,
+      "uncertainty_km": 550.0,
+      "aliases": [
+        "Finland",
+        "Suomi"
+      ]
+    },
+    {
+      "name": "Falkland Islands",
+      "country_iso": "FK",
+      "level": "country",
+      "lat": -51.789,
+      "lon": -58.7205,
+      "uncertainty_km": 86.1,
+      "aliases": [
+        "Falkland Islands"
+      ]
+    },
+    {
+      "name": "France",
+      "country_iso": "FR",
+      "level": "country",
+      "lat": 46.6034,
+      "lon": 1.8883,
+      "uncertainty_km": 500.0,
+      "aliases": [
+        "France",
+        "Frankreich",
+        "Francia"
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "country_iso": "GB",
+      "level": "country",
+      "lat": 54.0,
+      "lon": -2.5,
+      "uncertainty_km": 450.0,
+      "aliases": [
+        "United Kingdom",
+        "UK",
+        "U.K.",
+        "Great Britain",
+        "Britain",
+        "England",
+        "Scotland",
+        "Wales"
+      ]
+    },
+    {
+      "name": "Grenada",
+      "country_iso": "GD",
+      "level": "country",
+      "lat": 12.1225,
+      "lon": -61.6945,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Grenada"
+      ]
+    },
+    {
+      "name": "French Guiana",
+      "country_iso": "GF",
+      "level": "country",
+      "lat": 3.9515,
+      "lon": -53.1345,
+      "uncertainty_km": 261.6,
+      "aliases": [
+        "Cayenne",
+        "French Guiana",
+        "Guyane",
+        "Guyane Française"
+      ]
+    },
+    {
+      "name": "Ghana",
+      "country_iso": "GH",
+      "level": "country",
+      "lat": 7.9465,
+      "lon": -1.0232,
+      "uncertainty_km": 350.0,
+      "aliases": [
+        "Ghana",
+        "Gold Coast"
+      ]
+    },
+    {
+      "name": "Greece",
+      "country_iso": "GR",
+      "level": "country",
+      "lat": 39.0742,
+      "lon": 21.8243,
+      "uncertainty_km": 400.0,
+      "aliases": [
+        "Greece",
+        "Griechenland",
+        "Grèce"
+      ]
+    },
+    {
+      "name": "Guatemala",
+      "country_iso": "GT",
+      "level": "country",
+      "lat": 15.7765,
+      "lon": -90.2315,
+      "uncertainty_km": 312.0,
+      "aliases": [
+        "Guatemala"
+      ]
+    },
+    {
+      "name": "Guyana",
+      "country_iso": "GY",
+      "level": "country",
+      "lat": 4.875,
+      "lon": -58.937,
+      "uncertainty_km": 490.6,
+      "aliases": [
+        "British Guiana",
+        "Guyana"
+      ]
+    },
+    {
+      "name": "Honduras",
+      "country_iso": "HN",
+      "level": "country",
+      "lat": 14.5015,
+      "lon": -86.2605,
+      "uncertainty_km": 374.4,
+      "aliases": [
+        "Honduras"
+      ]
+    },
+    {
+      "name": "Haiti",
+      "country_iso": "HT",
+      "level": "country",
+      "lat": 18.9835,
+      "lon": -73.0615,
+      "uncertainty_km": 182.2,
+      "aliases": [
+        "Haiti",
+        "Haïti"
+      ]
+    },
+    {
+      "name": "Hungary",
+      "country_iso": "HU",
+      "level": "country",
+      "lat": 47.1625,
+      "lon": 19.5033,
+      "uncertainty_km": 250.0,
+      "aliases": [
+        "Hungary",
+        "Magyarország",
+        "Ungarn"
+      ]
+    },
+    {
+      "name": "Indonesia",
+      "country_iso": "ID",
+      "level": "country",
+      "lat": -0.7893,
+      "lon": 113.9213,
+      "uncertainty_km": 2000.0,
+      "aliases": [
+        "Indonesia",
+        "Java",
+        "Sumatra",
+        "Sulawesi",
+        "Celebes",
+        "Maluku",
+        "Papua"
+      ]
+    },
+    {
+      "name": "India",
+      "country_iso": "IN",
+      "level": "country",
+      "lat": 20.5937,
+      "lon": 78.9629,
+      "uncertainty_km": 1500.0,
+      "aliases": [
+        "India",
+        "Indien",
+        "Inde",
+        "Assam",
+        "Sikkim"
+      ]
+    },
+    {
+      "name": "Iran",
+      "country_iso": "IR",
+      "level": "country",
+      "lat": 32.4279,
+      "lon": 53.688,
+      "uncertainty_km": 850.0,
+      "aliases": [
+        "Iran",
+        "Persia"
+      ]
+    },
+    {
+      "name": "Italy",
+      "country_iso": "IT",
+      "level": "country",
+      "lat": 41.8719,
+      "lon": 12.5674,
+      "uncertainty_km": 550.0,
+      "aliases": [
+        "Italy",
+        "Italia",
+        "Italie",
+        "Italien"
+      ]
+    },
+    {
+      "name": "Jamaica",
+      "country_iso": "JM",
+      "level": "country",
+      "lat": 18.1185,
+      "lon": -77.2755,
+      "uncertainty_km": 121.1,
+      "aliases": [
+        "Jamaica",
+        "Jamaïque"
+      ]
+    },
+    {
+      "name": "Japan",
+      "country_iso": "JP",
+      "level": "country",
+      "lat": 36.2048,
+      "lon": 138.2529,
+      "uncertainty_km": 800.0,
+      "aliases": [
+        "Japan",
+        "Japon",
+        "Nippon"
+      ]
+    },
+    {
+      "name": "Kenya",
+      "country_iso": "KE",
+      "level": "country",
+      "lat": -0.0236,
+      "lon": 37.9062,
+      "uncertainty_km": 500.0,
+      "aliases": [
+        "Kenya"
+      ]
+    },
+    {
+      "name": "Cambodia",
+      "country_iso": "KH",
+      "level": "country",
+      "lat": 12.5657,
+      "lon": 104.991,
+      "uncertainty_km": 300.0,
+      "aliases": [
+        "Cambodia"
+      ]
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "country_iso": "KN",
+      "level": "country",
+      "lat": 17.3135,
+      "lon": -62.7355,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Saint Kitts and Nevis"
+      ]
+    },
+    {
+      "name": "South Korea",
+      "country_iso": "KR",
+      "level": "country",
+      "lat": 35.9078,
+      "lon": 127.7669,
+      "uncertainty_km": 300.0,
+      "aliases": [
+        "South Korea",
+        "Korea"
+      ]
+    },
+    {
+      "name": "Cayman Islands",
+      "country_iso": "KY",
+      "level": "country",
+      "lat": 19.3285,
+      "lon": -81.263,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Cayman Islands"
+      ]
+    },
+    {
+      "name": "Laos",
+      "country_iso": "LA",
+      "level": "country",
+      "lat": 19.8563,
+      "lon": 102.4955,
+      "uncertainty_km": 450.0,
+      "aliases": [
+        "Laos"
+      ]
+    },
+    {
+      "name": "Saint Lucia",
+      "country_iso": "LC",
+      "level": "country",
+      "lat": 13.9055,
+      "lon": -60.98,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Saint Lucia"
+      ]
+    },
+    {
+      "name": "Sri Lanka",
+      "country_iso": "LK",
+      "level": "country",
+      "lat": 7.8731,
+      "lon": 80.7718,
+      "uncertainty_km": 220.0,
+      "aliases": [
+        "Sri Lanka",
+        "Ceylon"
+      ]
+    },
+    {
+      "name": "Morocco",
+      "country_iso": "MA",
+      "level": "country",
+      "lat": 31.7917,
+      "lon": -7.0926,
+      "uncertainty_km": 550.0,
+      "aliases": [
+        "Morocco",
+        "Maroc",
+        "Marokko"
+      ]
+    },
+    {
+      "name": "Saint Martin",
+      "country_iso": "MF",
+      "level": "country",
+      "lat": 18.092,
+      "lon": -63.066,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Saint Martin"
+      ]
+    },
+    {
+      "name": "Madagascar",
+      "country_iso": "MG",
+      "level": "country",
+      "lat": -18.7669,
+      "lon": 46.8691,
+      "uncertainty_km": 650.0,
+      "aliases": [
+        "Madagascar",
+        "Madagaskar"
+      ]
+    },
+    {
+      "name": "Myanmar",
+      "country_iso": "MM",
+      "level": "country",
+      "lat": 21.9162,
+      "lon": 95.956,
+      "uncertainty_km": 750.0,
+      "aliases": [
+        "Myanmar",
+        "Burma"
+      ]
+    },
+    {
+      "name": "Mongolia",
+      "country_iso": "MN",
+      "level": "country",
+      "lat": 46.8625,
+      "lon": 103.8467,
+      "uncertainty_km": 1000.0,
+      "aliases": [
+        "Mongolia",
+        "Lower Mongolia",
+        "Outer Mongolia",
+        "Mongolei"
+      ]
+    },
+    {
+      "name": "Montserrat",
+      "country_iso": "MS",
+      "level": "country",
+      "lat": 16.7455,
+      "lon": -62.1855,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Montserrat"
+      ]
+    },
+    {
+      "name": "Mexico",
+      "country_iso": "MX",
+      "level": "country",
+      "lat": 23.6345,
+      "lon": -102.5528,
+      "uncertainty_km": 1200.0,
+      "aliases": [
+        "Mex.",
+        "Mexico",
+        "Mexiko",
+        "Mexique",
+        "México"
+      ]
+    },
+    {
+      "name": "Malaysia",
+      "country_iso": "MY",
+      "level": "country",
+      "lat": 4.2105,
+      "lon": 101.9758,
+      "uncertainty_km": 600.0,
+      "aliases": [
+        "Malaysia",
+        "Malaya",
+        "Borneo",
+        "Sabah",
+        "Sarawak"
+      ]
+    },
+    {
+      "name": "Namibia",
+      "country_iso": "NA",
+      "level": "country",
+      "lat": -22.9576,
+      "lon": 18.4904,
+      "uncertainty_km": 650.0,
+      "aliases": [
+        "Namibia"
+      ]
+    },
+    {
+      "name": "Nigeria",
+      "country_iso": "NG",
+      "level": "country",
+      "lat": 9.082,
+      "lon": 8.6753,
+      "uncertainty_km": 600.0,
+      "aliases": [
+        "Nigeria"
+      ]
+    },
+    {
+      "name": "Nicaragua",
+      "country_iso": "NI",
+      "level": "country",
+      "lat": 12.8715,
+      "lon": -85.414,
+      "uncertainty_km": 340.9,
+      "aliases": [
+        "Nicaragua"
+      ]
+    },
+    {
+      "name": "Netherlands",
+      "country_iso": "NL",
+      "level": "country",
+      "lat": 52.1326,
+      "lon": 5.2913,
+      "uncertainty_km": 180.0,
+      "aliases": [
+        "Netherlands",
+        "The Netherlands",
+        "Holland",
+        "Nederland",
+        "Pays-Bas"
+      ]
+    },
+    {
+      "name": "Norway",
+      "country_iso": "NO",
+      "level": "country",
+      "lat": 60.472,
+      "lon": 8.4689,
+      "uncertainty_km": 750.0,
+      "aliases": [
+        "Norway",
+        "Norge"
+      ]
+    },
+    {
+      "name": "Nepal",
+      "country_iso": "NP",
+      "level": "country",
+      "lat": 28.3949,
+      "lon": 84.124,
+      "uncertainty_km": 350.0,
+      "aliases": [
+        "Nepal"
+      ]
+    },
+    {
+      "name": "New Zealand",
+      "country_iso": "NZ",
+      "level": "country",
+      "lat": -40.9006,
+      "lon": 174.886,
+      "uncertainty_km": 750.0,
+      "aliases": [
+        "New Zealand",
+        "Aotearoa"
+      ]
+    },
+    {
+      "name": "Panama",
+      "country_iso": "PA",
+      "level": "country",
+      "lat": 8.409,
+      "lon": -80.1115,
+      "uncertainty_km": 346.9,
+      "aliases": [
+        "Panama",
+        "Panamá"
+      ]
+    },
+    {
+      "name": "Peru",
+      "country_iso": "PE",
+      "level": "country",
+      "lat": -9.19,
+      "lon": -75.0152,
+      "uncertainty_km": 900.0,
+      "aliases": [
+        "Peru",
+        "Perú",
+        "Pérou"
+      ]
+    },
+    {
+      "name": "Papua New Guinea",
+      "country_iso": "PG",
+      "level": "country",
+      "lat": -6.315,
+      "lon": 143.9555,
+      "uncertainty_km": 650.0,
+      "aliases": [
+        "Papua New Guinea",
+        "New Guinea"
+      ]
+    },
+    {
+      "name": "Philippines",
+      "country_iso": "PH",
+      "level": "country",
+      "lat": 12.8797,
+      "lon": 121.774,
+      "uncertainty_km": 800.0,
+      "aliases": [
+        "Philippines",
+        "Luzon",
+        "Mindanao"
+      ]
+    },
+    {
+      "name": "Pakistan",
+      "country_iso": "PK",
+      "level": "country",
+      "lat": 30.3753,
+      "lon": 69.3451,
+      "uncertainty_km": 700.0,
+      "aliases": [
+        "Pakistan"
+      ]
+    },
+    {
+      "name": "Poland",
+      "country_iso": "PL",
+      "level": "country",
+      "lat": 51.9194,
+      "lon": 19.1451,
+      "uncertainty_km": 400.0,
+      "aliases": [
+        "Poland",
+        "Polska",
+        "Polen"
+      ]
+    },
+    {
+      "name": "Saint Pierre and Miquelon",
+      "country_iso": "PM",
+      "level": "country",
+      "lat": 46.947,
+      "lon": -56.321,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Saint Pierre and Miquelon"
+      ]
+    },
+    {
+      "name": "Puerto Rico",
+      "country_iso": "PR",
+      "level": "country",
+      "lat": 18.2345,
+      "lon": -66.4425,
+      "uncertainty_km": 92.5,
+      "aliases": [
+        "Porto Rico",
+        "Puerto Rico"
+      ]
+    },
+    {
+      "name": "Portugal",
+      "country_iso": "PT",
+      "level": "country",
+      "lat": 39.3999,
+      "lon": -8.2245,
+      "uncertainty_km": 300.0,
+      "aliases": [
+        "Portugal"
+      ]
+    },
+    {
+      "name": "Paraguay",
+      "country_iso": "PY",
+      "level": "country",
+      "lat": -23.42,
+      "lon": -58.4465,
+      "uncertainty_km": 628.3,
+      "aliases": [
+        "Paraguay"
+      ]
+    },
+    {
+      "name": "Russia",
+      "country_iso": "RU",
+      "level": "country",
+      "lat": 61.524,
+      "lon": 105.3188,
+      "uncertainty_km": 3000.0,
+      "aliases": [
+        "Russia",
+        "Russian Federation",
+        "Russland",
+        "Siberia",
+        "USSR"
+      ]
+    },
+    {
+      "name": "Sweden",
+      "country_iso": "SE",
+      "level": "country",
+      "lat": 60.1282,
+      "lon": 18.6435,
+      "uncertainty_km": 700.0,
+      "aliases": [
+        "Sweden",
+        "Sverige",
+        "Suède"
+      ]
+    },
+    {
+      "name": "Singapore",
+      "country_iso": "SG",
+      "level": "country",
+      "lat": 1.3521,
+      "lon": 103.8198,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Singapore"
+      ]
+    },
+    {
+      "name": "Suriname",
+      "country_iso": "SR",
+      "level": "country",
+      "lat": 3.9175,
+      "lon": -56.022,
+      "uncertainty_km": 322.6,
+      "aliases": [
+        "Dutch Guiana",
+        "Surinam",
+        "Suriname"
+      ]
+    },
+    {
+      "name": "El Salvador",
+      "country_iso": "SV",
+      "level": "country",
+      "lat": 13.7975,
+      "lon": -88.9105,
+      "uncertainty_km": 147.1,
+      "aliases": [
+        "El Salvador",
+        "Salvador"
+      ]
+    },
+    {
+      "name": "Sint Maarten",
+      "country_iso": "SX",
+      "level": "country",
+      "lat": 18.044,
+      "lon": -63.068,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Sint Maarten"
+      ]
+    },
+    {
+      "name": "Turks and Caicos Islands",
+      "country_iso": "TC",
+      "level": "country",
+      "lat": 21.802,
+      "lon": -71.7425,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Turks and Caicos Islands"
+      ]
+    },
+    {
+      "name": "Thailand",
+      "country_iso": "TH",
+      "level": "country",
+      "lat": 15.87,
+      "lon": 100.9925,
+      "uncertainty_km": 650.0,
+      "aliases": [
+        "Thailand",
+        "Siam"
+      ]
+    },
+    {
+      "name": "Turkey",
+      "country_iso": "TR",
+      "level": "country",
+      "lat": 38.9637,
+      "lon": 35.2433,
+      "uncertainty_km": 750.0,
+      "aliases": [
+        "Turkey",
+        "Türkiye",
+        "Türkei"
+      ]
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "country_iso": "TT",
+      "level": "country",
+      "lat": 10.4525,
+      "lon": -61.412,
+      "uncertainty_km": 69.1,
+      "aliases": [
+        "Tobago",
+        "Trinidad",
+        "Trinidad and Tobago"
+      ]
+    },
+    {
+      "name": "Taiwan",
+      "country_iso": "TW",
+      "level": "country",
+      "lat": 23.6978,
+      "lon": 120.9605,
+      "uncertainty_km": 200.0,
+      "aliases": [
+        "Taiwan",
+        "Formosa"
+      ]
+    },
+    {
+      "name": "Tanzania",
+      "country_iso": "TZ",
+      "level": "country",
+      "lat": -6.369,
+      "lon": 34.8888,
+      "uncertainty_km": 650.0,
+      "aliases": [
+        "Tanzania",
+        "Tanganyika"
+      ]
+    },
+    {
+      "name": "Uganda",
+      "country_iso": "UG",
+      "level": "country",
+      "lat": 1.3733,
+      "lon": 32.2903,
+      "uncertainty_km": 350.0,
+      "aliases": [
+        "Uganda"
+      ]
+    },
+    {
+      "name": "United States",
+      "country_iso": "US",
+      "level": "country",
+      "lat": 39.8283,
+      "lon": -98.5795,
+      "uncertainty_km": 1800.0,
+      "aliases": [
+        "EE.UU.",
+        "U.S.",
+        "U.S.A.",
+        "USA",
+        "United States",
+        "United States of America"
+      ]
+    },
+    {
+      "name": "Uruguay",
+      "country_iso": "UY",
+      "level": "country",
+      "lat": -32.517,
+      "lon": -55.782,
+      "uncertainty_km": 366.2,
+      "aliases": [
+        "Uruguay"
+      ]
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "country_iso": "VC",
+      "level": "country",
+      "lat": 13.2505,
+      "lon": -61.2005,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Saint Vincent and the Grenadines"
+      ]
+    },
+    {
+      "name": "Venezuela",
+      "country_iso": "VE",
+      "level": "country",
+      "lat": 6.433,
+      "lon": -66.5975,
+      "uncertainty_km": 982.6,
+      "aliases": [
+        "Venez.",
+        "Venezuela"
+      ]
+    },
+    {
+      "name": "British Virgin Islands",
+      "country_iso": "VG",
+      "level": "country",
+      "lat": 18.487,
+      "lon": -64.3845,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "British Virgin Islands"
+      ]
+    },
+    {
+      "name": "United States Virgin Islands",
+      "country_iso": "VI",
+      "level": "country",
+      "lat": 17.748,
+      "lon": -64.7345,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "United States Virgin Islands"
+      ]
+    },
+    {
+      "name": "Vietnam",
+      "country_iso": "VN",
+      "level": "country",
+      "lat": 14.0583,
+      "lon": 108.2772,
+      "uncertainty_km": 700.0,
+      "aliases": [
+        "Vietnam",
+        "Viet Nam",
+        "Tonkin",
+        "Annam"
+      ]
+    },
+    {
+      "name": "South Africa",
+      "country_iso": "ZA",
+      "level": "country",
+      "lat": -30.5595,
+      "lon": 22.9375,
+      "uncertainty_km": 850.0,
+      "aliases": [
+        "South Africa",
+        "Natal",
+        "Transvaal",
+        "Cape Province"
+      ]
+    },
+    {
+      "name": "Zimbabwe",
+      "country_iso": "ZW",
+      "level": "country",
+      "lat": -19.0154,
+      "lon": 29.1549,
+      "uncertainty_km": 400.0,
+      "aliases": [
+        "Zimbabwe",
+        "Rhodesia"
+      ]
+    }
+  ],
+  "admin1": [
+    {
+      "name": "New Mexico",
+      "country_iso": "US",
+      "admin1": "New Mexico",
+      "lat": 34.5199,
+      "lon": -105.8701,
+      "uncertainty_km": 280.0,
+      "aliases": [
+        "New Mexico",
+        "New Mex.",
+        "New Mex",
+        "N.M.",
+        "N. Mex."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Arizona",
+      "country_iso": "US",
+      "admin1": "Arizona",
+      "lat": 34.0489,
+      "lon": -111.0937,
+      "uncertainty_km": 280.0,
+      "aliases": [
+        "Arizona",
+        "Ariz.",
+        "Ariz"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "California",
+      "country_iso": "US",
+      "admin1": "California",
+      "lat": 36.7783,
+      "lon": -119.4179,
+      "uncertainty_km": 450.0,
+      "aliases": [
+        "California",
+        "Calif.",
+        "Calif",
+        "Cal."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Texas",
+      "country_iso": "US",
+      "admin1": "Texas",
+      "lat": 31.9686,
+      "lon": -99.9018,
+      "uncertainty_km": 550.0,
+      "aliases": [
+        "Texas",
+        "Tex.",
+        "Tex"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Florida",
+      "country_iso": "US",
+      "admin1": "Florida",
+      "lat": 27.6648,
+      "lon": -81.5158,
+      "uncertainty_km": 350.0,
+      "aliases": [
+        "Florida",
+        "Fla.",
+        "Fla"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Colorado",
+      "country_iso": "US",
+      "admin1": "Colorado",
+      "lat": 39.5501,
+      "lon": -105.7821,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "Colorado",
+        "Colo.",
+        "Colo"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Michigan",
+      "country_iso": "US",
+      "admin1": "Michigan",
+      "lat": 44.3148,
+      "lon": -85.6024,
+      "uncertainty_km": 300.0,
+      "aliases": [
+        "Michigan",
+        "Mich.",
+        "Mich"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Massachusetts",
+      "country_iso": "US",
+      "admin1": "Massachusetts",
+      "lat": 42.4072,
+      "lon": -71.3824,
+      "uncertainty_km": 130.0,
+      "aliases": [
+        "Massachusetts",
+        "Mass.",
+        "Mass"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "New York",
+      "country_iso": "US",
+      "admin1": "New York",
+      "lat": 43.2994,
+      "lon": -74.2179,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "New York",
+        "N.Y."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Oregon",
+      "country_iso": "US",
+      "admin1": "Oregon",
+      "lat": 43.8041,
+      "lon": -120.5542,
+      "uncertainty_km": 280.0,
+      "aliases": [
+        "Oregon",
+        "Ore.",
+        "Oreg."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Washington",
+      "country_iso": "US",
+      "admin1": "Washington",
+      "lat": 47.7511,
+      "lon": -120.7401,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "Washington State",
+        "Wash."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Utah",
+      "country_iso": "US",
+      "admin1": "Utah",
+      "lat": 39.321,
+      "lon": -111.0937,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "Utah"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Nevada",
+      "country_iso": "US",
+      "admin1": "Nevada",
+      "lat": 38.8026,
+      "lon": -116.4194,
+      "uncertainty_km": 320.0,
+      "aliases": [
+        "Nevada",
+        "Nev."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Montana",
+      "country_iso": "US",
+      "admin1": "Montana",
+      "lat": 46.8797,
+      "lon": -110.3626,
+      "uncertainty_km": 380.0,
+      "aliases": [
+        "Montana",
+        "Mont."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Wyoming",
+      "country_iso": "US",
+      "admin1": "Wyoming",
+      "lat": 43.076,
+      "lon": -107.2903,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "Wyoming",
+        "Wyo."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Idaho",
+      "country_iso": "US",
+      "admin1": "Idaho",
+      "lat": 44.0682,
+      "lon": -114.742,
+      "uncertainty_km": 320.0,
+      "aliases": [
+        "Idaho"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "North Carolina",
+      "country_iso": "US",
+      "admin1": "North Carolina",
+      "lat": 35.7596,
+      "lon": -79.0193,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "North Carolina",
+        "N.C."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Georgia",
+      "country_iso": "US",
+      "admin1": "Georgia",
+      "lat": 32.1656,
+      "lon": -82.9001,
+      "uncertainty_km": 230.0,
+      "aliases": [
+        "Georgia USA",
+        "Ga."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Illinois",
+      "country_iso": "US",
+      "admin1": "Illinois",
+      "lat": 40.6331,
+      "lon": -89.3985,
+      "uncertainty_km": 240.0,
+      "aliases": [
+        "Illinois",
+        "Ill."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Pennsylvania",
+      "country_iso": "US",
+      "admin1": "Pennsylvania",
+      "lat": 41.2033,
+      "lon": -77.1945,
+      "uncertainty_km": 220.0,
+      "aliases": [
+        "Pennsylvania",
+        "Pa.",
+        "Penn."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "New Hampshire",
+      "country_iso": "US",
+      "admin1": "New Hampshire",
+      "lat": 43.1939,
+      "lon": -71.5724,
+      "uncertainty_km": 130.0,
+      "aliases": [
+        "New Hampshire",
+        "N.H."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Hawaii",
+      "country_iso": "US",
+      "admin1": "Hawaii",
+      "lat": 19.8968,
+      "lon": -155.5828,
+      "uncertainty_km": 250.0,
+      "aliases": [
+        "Hawaii",
+        "Hawai'i",
+        "Oahu",
+        "Maui"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Alaska",
+      "country_iso": "US",
+      "admin1": "Alaska",
+      "lat": 64.2008,
+      "lon": -149.4937,
+      "uncertainty_km": 850.0,
+      "aliases": [
+        "Alaska"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "British Columbia",
+      "country_iso": "CA",
+      "admin1": "British Columbia",
+      "lat": 53.7267,
+      "lon": -127.6476,
+      "uncertainty_km": 600.0,
+      "aliases": [
+        "British Columbia"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Ontario",
+      "country_iso": "CA",
+      "admin1": "Ontario",
+      "lat": 51.2538,
+      "lon": -85.3232,
+      "uncertainty_km": 650.0,
+      "aliases": [
+        "Ontario",
+        "Ont."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Quebec",
+      "country_iso": "CA",
+      "admin1": "Quebec",
+      "lat": 52.9399,
+      "lon": -73.5491,
+      "uncertainty_km": 700.0,
+      "aliases": [
+        "Quebec",
+        "Québec",
+        "Que."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Alberta",
+      "country_iso": "CA",
+      "admin1": "Alberta",
+      "lat": 53.9333,
+      "lon": -116.5765,
+      "uncertainty_km": 480.0,
+      "aliases": [
+        "Alberta",
+        "Alta."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Chiapas",
+      "country_iso": "MX",
+      "admin1": "Chiapas",
+      "lat": 16.7569,
+      "lon": -93.1292,
+      "uncertainty_km": 180.0,
+      "aliases": [
+        "Chiapas",
+        "Chis."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Oaxaca",
+      "country_iso": "MX",
+      "admin1": "Oaxaca",
+      "lat": 17.0732,
+      "lon": -96.7266,
+      "uncertainty_km": 200.0,
+      "aliases": [
+        "Oaxaca",
+        "Oax."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Veracruz",
+      "country_iso": "MX",
+      "admin1": "Veracruz",
+      "lat": 19.1738,
+      "lon": -96.1342,
+      "uncertainty_km": 240.0,
+      "aliases": [
+        "Veracruz",
+        "Vera Cruz",
+        "Ver."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Baja California",
+      "country_iso": "MX",
+      "admin1": "Baja California",
+      "lat": 30.8406,
+      "lon": -115.2838,
+      "uncertainty_km": 320.0,
+      "aliases": [
+        "Baja California",
+        "Baja Calif.",
+        "Baja California Sur"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Guerrero",
+      "country_iso": "MX",
+      "admin1": "Guerrero",
+      "lat": 17.4392,
+      "lon": -99.5451,
+      "uncertainty_km": 180.0,
+      "aliases": [
+        "Guerrero",
+        "Gro."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Michoacan",
+      "country_iso": "MX",
+      "admin1": "Michoacan",
+      "lat": 19.5665,
+      "lon": -101.7068,
+      "uncertainty_km": 180.0,
+      "aliases": [
+        "Michoacán",
+        "Michoacan"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Jalisco",
+      "country_iso": "MX",
+      "admin1": "Jalisco",
+      "lat": 20.6595,
+      "lon": -103.3494,
+      "uncertainty_km": 200.0,
+      "aliases": [
+        "Jalisco",
+        "Jal."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Yucatan",
+      "country_iso": "MX",
+      "admin1": "Yucatan",
+      "lat": 20.7099,
+      "lon": -89.0943,
+      "uncertainty_km": 160.0,
+      "aliases": [
+        "Yucatán",
+        "Yucatan",
+        "Quintana Roo"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Tabasco",
+      "country_iso": "MX",
+      "admin1": "Tabasco",
+      "lat": 17.8409,
+      "lon": -92.6189,
+      "uncertainty_km": 130.0,
+      "aliases": [
+        "Tabasco"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Loreto",
+      "country_iso": "PE",
+      "admin1": "Loreto",
+      "lat": -4.2325,
+      "lon": -74.2179,
+      "uncertainty_km": 380.0,
+      "aliases": [
+        "Loreto",
+        "Dept. Loreto",
+        "Dpto. Loreto"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Madre de Dios",
+      "country_iso": "PE",
+      "admin1": "Madre de Dios",
+      "lat": -11.7669,
+      "lon": -70.812,
+      "uncertainty_km": 200.0,
+      "aliases": [
+        "Madre de Dios"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "San Martin",
+      "country_iso": "PE",
+      "admin1": "San Martin",
+      "lat": -6.4825,
+      "lon": -76.3727,
+      "uncertainty_km": 180.0,
+      "aliases": [
+        "San Martín",
+        "San Martin"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Junin",
+      "country_iso": "PE",
+      "admin1": "Junin",
+      "lat": -11.3358,
+      "lon": -75.0258,
+      "uncertainty_km": 150.0,
+      "aliases": [
+        "Junín",
+        "Junin"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Huanuco",
+      "country_iso": "PE",
+      "admin1": "Huanuco",
+      "lat": -9.9306,
+      "lon": -76.2422,
+      "uncertainty_km": 150.0,
+      "aliases": [
+        "Huánuco",
+        "Huanuco"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Cuzco",
+      "country_iso": "PE",
+      "admin1": "Cuzco",
+      "lat": -13.532,
+      "lon": -71.9675,
+      "uncertainty_km": 200.0,
+      "aliases": [
+        "Cuzco",
+        "Cusco"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Pasco",
+      "country_iso": "PE",
+      "admin1": "Pasco",
+      "lat": -10.4476,
+      "lon": -75.349,
+      "uncertainty_km": 120.0,
+      "aliases": [
+        "Pasco"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Ucayali",
+      "country_iso": "PE",
+      "admin1": "Ucayali",
+      "lat": -9.8251,
+      "lon": -73.0877,
+      "uncertainty_km": 220.0,
+      "aliases": [
+        "Ucayali"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Amazonas PE",
+      "country_iso": "PE",
+      "admin1": "Amazonas",
+      "lat": -5.1157,
+      "lon": -78.1108,
+      "uncertainty_km": 180.0,
+      "aliases": [
+        "Amazonas Peru",
+        "Dept. Amazonas Peru"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Napo",
+      "country_iso": "EC",
+      "admin1": "Napo",
+      "lat": -0.7371,
+      "lon": -77.8129,
+      "uncertainty_km": 85.0,
+      "aliases": [
+        "Napo",
+        "Prov. Napo",
+        "Napo Prov."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Orellana",
+      "country_iso": "EC",
+      "admin1": "Orellana",
+      "lat": -0.7113,
+      "lon": -76.5,
+      "uncertainty_km": 110.0,
+      "aliases": [
+        "Orellana",
+        "Prov. Orellana"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Pastaza",
+      "country_iso": "EC",
+      "admin1": "Pastaza",
+      "lat": -1.6833,
+      "lon": -77.0167,
+      "uncertainty_km": 130.0,
+      "aliases": [
+        "Pastaza",
+        "Prov. Pastaza"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Morona Santiago",
+      "country_iso": "EC",
+      "admin1": "Morona Santiago",
+      "lat": -2.3051,
+      "lon": -78.1114,
+      "uncertainty_km": 120.0,
+      "aliases": [
+        "Morona Santiago",
+        "Morona-Santiago"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Zamora Chinchipe",
+      "country_iso": "EC",
+      "admin1": "Zamora Chinchipe",
+      "lat": -4.0669,
+      "lon": -78.9549,
+      "uncertainty_km": 95.0,
+      "aliases": [
+        "Zamora Chinchipe",
+        "Zamora-Chinchipe"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Sucumbios",
+      "country_iso": "EC",
+      "admin1": "Sucumbios",
+      "lat": 0.0887,
+      "lon": -76.8898,
+      "uncertainty_km": 110.0,
+      "aliases": [
+        "Sucumbíos",
+        "Sucumbios"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Pichincha",
+      "country_iso": "EC",
+      "admin1": "Pichincha",
+      "lat": -0.1465,
+      "lon": -78.4752,
+      "uncertainty_km": 80.0,
+      "aliases": [
+        "Pichincha",
+        "Prov. Pichincha"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Esmeraldas",
+      "country_iso": "EC",
+      "admin1": "Esmeraldas",
+      "lat": 0.9682,
+      "lon": -79.6517,
+      "uncertainty_km": 100.0,
+      "aliases": [
+        "Esmeraldas",
+        "Prov. Esmeraldas"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Tungurahua",
+      "country_iso": "EC",
+      "admin1": "Tungurahua",
+      "lat": -1.2635,
+      "lon": -78.5661,
+      "uncertainty_km": 60.0,
+      "aliases": [
+        "Tungurahua"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Imbabura",
+      "country_iso": "EC",
+      "admin1": "Imbabura",
+      "lat": 0.3499,
+      "lon": -78.1263,
+      "uncertainty_km": 60.0,
+      "aliases": [
+        "Imbabura"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Loja",
+      "country_iso": "EC",
+      "admin1": "Loja",
+      "lat": -3.9931,
+      "lon": -79.2042,
+      "uncertainty_km": 85.0,
+      "aliases": [
+        "Loja",
+        "Prov. Loja"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Galapagos",
+      "country_iso": "EC",
+      "admin1": "Galapagos",
+      "lat": -0.74,
+      "lon": -90.3138,
+      "uncertainty_km": 150.0,
+      "aliases": [
+        "Galápagos",
+        "Galapagos"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Putumayo",
+      "country_iso": "CO",
+      "admin1": "Putumayo",
+      "lat": 0.4359,
+      "lon": -76.327,
+      "uncertainty_km": 140.0,
+      "aliases": [
+        "Putumayo"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Meta",
+      "country_iso": "CO",
+      "admin1": "Meta",
+      "lat": 3.272,
+      "lon": -73.0877,
+      "uncertainty_km": 180.0,
+      "aliases": [
+        "Meta",
+        "Dept. Meta"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Antioquia",
+      "country_iso": "CO",
+      "admin1": "Antioquia",
+      "lat": 6.95,
+      "lon": -75.5,
+      "uncertainty_km": 160.0,
+      "aliases": [
+        "Antioquia"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Valle del Cauca",
+      "country_iso": "CO",
+      "admin1": "Valle del Cauca",
+      "lat": 3.8009,
+      "lon": -76.6413,
+      "uncertainty_km": 110.0,
+      "aliases": [
+        "Valle del Cauca"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Choco",
+      "country_iso": "CO",
+      "admin1": "Choco",
+      "lat": 5.6947,
+      "lon": -76.6611,
+      "uncertainty_km": 160.0,
+      "aliases": [
+        "Chocó",
+        "Choco"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Caqueta",
+      "country_iso": "CO",
+      "admin1": "Caqueta",
+      "lat": 0.8699,
+      "lon": -73.8419,
+      "uncertainty_km": 200.0,
+      "aliases": [
+        "Caquetá",
+        "Caqueta"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Cundinamarca",
+      "country_iso": "CO",
+      "admin1": "Cundinamarca",
+      "lat": 5.026,
+      "lon": -74.03,
+      "uncertainty_km": 100.0,
+      "aliases": [
+        "Cundinamarca"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Boyaca",
+      "country_iso": "CO",
+      "admin1": "Boyaca",
+      "lat": 5.5353,
+      "lon": -73.3678,
+      "uncertainty_km": 120.0,
+      "aliases": [
+        "Boyacá",
+        "Boyaca"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Santander",
+      "country_iso": "CO",
+      "admin1": "Santander",
+      "lat": 6.6437,
+      "lon": -73.6536,
+      "uncertainty_km": 120.0,
+      "aliases": [
+        "Santander"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Amazonas BR",
+      "country_iso": "BR",
+      "admin1": "Amazonas",
+      "lat": -3.4168,
+      "lon": -65.8561,
+      "uncertainty_km": 650.0,
+      "aliases": [
+        "Amazonas Brazil",
+        "Amazonas Brasil",
+        "Amaz."
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Para",
+      "country_iso": "BR",
+      "admin1": "Para",
+      "lat": -3.797,
+      "lon": -52.482,
+      "uncertainty_km": 550.0,
+      "aliases": [
+        "Pará",
+        "Para"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Rondonia",
+      "country_iso": "BR",
+      "admin1": "Rondonia",
+      "lat": -10.83,
+      "lon": -63.34,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "Rondônia",
+        "Rondonia"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Acre",
+      "country_iso": "BR",
+      "admin1": "Acre",
+      "lat": -9.0238,
+      "lon": -70.812,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "Acre"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Mato Grosso",
+      "country_iso": "BR",
+      "admin1": "Mato Grosso",
+      "lat": -12.6819,
+      "lon": -56.9211,
+      "uncertainty_km": 500.0,
+      "aliases": [
+        "Mato Grosso",
+        "Matto Grosso"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Minas Gerais",
+      "country_iso": "BR",
+      "admin1": "Minas Gerais",
+      "lat": -18.5122,
+      "lon": -44.555,
+      "uncertainty_km": 420.0,
+      "aliases": [
+        "Minas Gerais",
+        "Minas Geraes"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Santa Catarina",
+      "country_iso": "BR",
+      "admin1": "Santa Catarina",
+      "lat": -27.2423,
+      "lon": -50.2189,
+      "uncertainty_km": 220.0,
+      "aliases": [
+        "Santa Catarina",
+        "Santa Catharina"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Parana",
+      "country_iso": "BR",
+      "admin1": "Parana",
+      "lat": -24.89,
+      "lon": -51.55,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "Paraná",
+        "Parana"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Bahia",
+      "country_iso": "BR",
+      "admin1": "Bahia",
+      "lat": -12.5797,
+      "lon": -41.7007,
+      "uncertainty_km": 420.0,
+      "aliases": [
+        "Bahia"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Espirito Santo",
+      "country_iso": "BR",
+      "admin1": "Espirito Santo",
+      "lat": -19.1834,
+      "lon": -40.3089,
+      "uncertainty_km": 160.0,
+      "aliases": [
+        "Espírito Santo",
+        "Espirito Santo"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Chiriqui",
+      "country_iso": "PA",
+      "admin1": "Chiriqui",
+      "lat": 8.4273,
+      "lon": -82.4296,
+      "uncertainty_km": 75.0,
+      "aliases": [
+        "Chiriquí",
+        "Chiriqui"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Darien",
+      "country_iso": "PA",
+      "admin1": "Darien",
+      "lat": 8.0575,
+      "lon": -77.798,
+      "uncertainty_km": 100.0,
+      "aliases": [
+        "Darién",
+        "Darien"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Bocas del Toro",
+      "country_iso": "PA",
+      "admin1": "Bocas del Toro",
+      "lat": 9.3403,
+      "lon": -82.242,
+      "uncertainty_km": 65.0,
+      "aliases": [
+        "Bocas del Toro"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Guanacaste",
+      "country_iso": "CR",
+      "admin1": "Guanacaste",
+      "lat": 10.6267,
+      "lon": -85.4437,
+      "uncertainty_km": 85.0,
+      "aliases": [
+        "Guanacaste"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Heredia",
+      "country_iso": "CR",
+      "admin1": "Heredia",
+      "lat": 10.4735,
+      "lon": -84.0167,
+      "uncertainty_km": 50.0,
+      "aliases": [
+        "Heredia"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Puntarenas",
+      "country_iso": "CR",
+      "admin1": "Puntarenas",
+      "lat": 9.9763,
+      "lon": -84.8384,
+      "uncertainty_km": 110.0,
+      "aliases": [
+        "Puntarenas"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Limon",
+      "country_iso": "CR",
+      "admin1": "Limon",
+      "lat": 9.9907,
+      "lon": -83.036,
+      "uncertainty_km": 85.0,
+      "aliases": [
+        "Limón",
+        "Limon"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Cochabamba",
+      "country_iso": "BO",
+      "admin1": "Cochabamba",
+      "lat": -17.3935,
+      "lon": -66.157,
+      "uncertainty_km": 160.0,
+      "aliases": [
+        "Cochabamba"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Beni",
+      "country_iso": "BO",
+      "admin1": "Beni",
+      "lat": -14.3783,
+      "lon": -65.0958,
+      "uncertainty_km": 260.0,
+      "aliases": [
+        "Beni"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Yungas",
+      "country_iso": "BO",
+      "admin1": "La Paz",
+      "lat": -16.25,
+      "lon": -67.7,
+      "uncertainty_km": 100.0,
+      "aliases": [
+        "Yungas",
+        "Nor Yungas",
+        "Sud Yungas"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Misiones",
+      "country_iso": "AR",
+      "admin1": "Misiones",
+      "lat": -26.8753,
+      "lon": -54.6517,
+      "uncertainty_km": 140.0,
+      "aliases": [
+        "Misiones"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Salta",
+      "country_iso": "AR",
+      "admin1": "Salta",
+      "lat": -24.7821,
+      "lon": -65.4232,
+      "uncertainty_km": 220.0,
+      "aliases": [
+        "Salta"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Tucuman",
+      "country_iso": "AR",
+      "admin1": "Tucuman",
+      "lat": -26.8083,
+      "lon": -65.2176,
+      "uncertainty_km": 100.0,
+      "aliases": [
+        "Tucumán",
+        "Tucuman"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Aragua",
+      "country_iso": "VE",
+      "admin1": "Aragua",
+      "lat": 10.2313,
+      "lon": -67.2848,
+      "uncertainty_km": 65.0,
+      "aliases": [
+        "Aragua"
+      ],
+      "level": "admin1"
+    },
+    {
+      "name": "Merida VE",
+      "country_iso": "VE",
+      "admin1": "Merida",
+      "lat": 8.5897,
+      "lon": -71.1561,
+      "uncertainty_km": 85.0,
+      "aliases": [
+        "Mérida Venezuela",
+        "Merida Venezuela"
+      ],
+      "level": "admin1"
+    }
+  ],
+  "localities": [
+    {
+      "name": "Puerto Miguel, Yarapa River",
+      "country_iso": "PE",
+      "admin1": "Loreto",
+      "lat": -4.53,
+      "lon": -73.37,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Puerto Miguel",
+        "Yarapa R",
+        "Yarapa River",
+        "Rio Yarapa",
+        "Puerto Miguel, Yarapa R"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Iquitos",
+      "country_iso": "PE",
+      "admin1": "Loreto",
+      "lat": -3.7491,
+      "lon": -73.2538,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Iquitos"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Tingo Maria",
+      "country_iso": "PE",
+      "admin1": "Huanuco",
+      "lat": -9.2953,
+      "lon": -75.9975,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Tingo María",
+        "Tingo Maria"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Satipo",
+      "country_iso": "PE",
+      "admin1": "Junin",
+      "lat": -11.2522,
+      "lon": -74.6386,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Satipo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Chanchamayo",
+      "country_iso": "PE",
+      "admin1": "Junin",
+      "lat": -11.0556,
+      "lon": -75.3292,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Chanchamayo",
+        "La Merced"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Tambopata",
+      "country_iso": "PE",
+      "admin1": "Madre de Dios",
+      "lat": -12.8364,
+      "lon": -69.2932,
+      "uncertainty_km": 40.0,
+      "aliases": [
+        "Tambopata",
+        "Puerto Maldonado",
+        "Manu",
+        "Pakitza"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Oxapampa",
+      "country_iso": "PE",
+      "admin1": "Pasco",
+      "lat": -10.5775,
+      "lon": -75.4017,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Oxapampa",
+        "Pozuzo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Tarapoto",
+      "country_iso": "PE",
+      "admin1": "San Martin",
+      "lat": -6.4825,
+      "lon": -76.3727,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Tarapoto"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Moyobamba",
+      "country_iso": "PE",
+      "admin1": "San Martin",
+      "lat": -6.0342,
+      "lon": -76.9717,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Moyobamba",
+        "Rioja"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Pebas",
+      "country_iso": "PE",
+      "admin1": "Loreto",
+      "lat": -3.3208,
+      "lon": -71.8569,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Pebas"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Yurimaguas",
+      "country_iso": "PE",
+      "admin1": "Loreto",
+      "lat": -5.9018,
+      "lon": -76.1223,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Yurimaguas"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Lima",
+      "country_iso": "PE",
+      "admin1": "Lima",
+      "lat": -12.0464,
+      "lon": -77.0428,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Lima"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Quito",
+      "country_iso": "EC",
+      "admin1": "Pichincha",
+      "lat": -0.1807,
+      "lon": -78.4678,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Quito"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Tena",
+      "country_iso": "EC",
+      "admin1": "Napo",
+      "lat": -0.9938,
+      "lon": -77.8129,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Tena"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Archidona",
+      "country_iso": "EC",
+      "admin1": "Napo",
+      "lat": -0.9095,
+      "lon": -77.8077,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Archidona"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Baeza",
+      "country_iso": "EC",
+      "admin1": "Napo",
+      "lat": -0.4622,
+      "lon": -77.8897,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Baeza"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Cosanga",
+      "country_iso": "EC",
+      "admin1": "Napo",
+      "lat": -0.58,
+      "lon": -77.87,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Cosanga"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Puyo",
+      "country_iso": "EC",
+      "admin1": "Pastaza",
+      "lat": -1.4924,
+      "lon": -78.0024,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Puyo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Mindo",
+      "country_iso": "EC",
+      "admin1": "Pichincha",
+      "lat": -0.0504,
+      "lon": -78.7764,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Mindo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Macas",
+      "country_iso": "EC",
+      "admin1": "Morona Santiago",
+      "lat": -2.3087,
+      "lon": -78.1114,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Macas"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Zamora",
+      "country_iso": "EC",
+      "admin1": "Zamora Chinchipe",
+      "lat": -4.0669,
+      "lon": -78.9549,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Zamora"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Puerto Francisco de Orellana",
+      "country_iso": "EC",
+      "admin1": "Orellana",
+      "lat": -0.4665,
+      "lon": -76.9872,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Coca",
+        "El Coca",
+        "Puerto Francisco de Orellana"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Lago Agrio",
+      "country_iso": "EC",
+      "admin1": "Sucumbios",
+      "lat": 0.0887,
+      "lon": -76.8898,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Lago Agrio",
+        "Nueva Loja"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Guayaquil",
+      "country_iso": "EC",
+      "admin1": "Guayas",
+      "lat": -2.1894,
+      "lon": -79.8891,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Guayaquil"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Banos",
+      "country_iso": "EC",
+      "admin1": "Tungurahua",
+      "lat": -1.3964,
+      "lon": -78.4247,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Baños",
+        "Banos"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Canelos",
+      "country_iso": "EC",
+      "admin1": "Pastaza",
+      "lat": -1.5881,
+      "lon": -77.7453,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Canelos",
+        "Sarayacu"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Bogota",
+      "country_iso": "CO",
+      "admin1": "Cundinamarca",
+      "lat": 4.711,
+      "lon": -74.0721,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Bogotá",
+        "Bogota"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Medellin",
+      "country_iso": "CO",
+      "admin1": "Antioquia",
+      "lat": 6.2442,
+      "lon": -75.5812,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Medellín",
+        "Medellin"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Cali",
+      "country_iso": "CO",
+      "admin1": "Valle del Cauca",
+      "lat": 3.4516,
+      "lon": -76.532,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Cali"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Leticia",
+      "country_iso": "CO",
+      "admin1": "Amazonas",
+      "lat": -4.2153,
+      "lon": -69.9406,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Leticia"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Villavicencio",
+      "country_iso": "CO",
+      "admin1": "Meta",
+      "lat": 4.142,
+      "lon": -73.6266,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Villavicencio"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Mocoa",
+      "country_iso": "CO",
+      "admin1": "Putumayo",
+      "lat": 1.1528,
+      "lon": -76.6521,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Mocoa"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Muzo",
+      "country_iso": "CO",
+      "admin1": "Boyaca",
+      "lat": 5.5353,
+      "lon": -74.1078,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Muzo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Manaus",
+      "country_iso": "BR",
+      "admin1": "Amazonas",
+      "lat": -3.119,
+      "lon": -60.0217,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Manaus",
+        "Manaos"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Belem",
+      "country_iso": "BR",
+      "admin1": "Para",
+      "lat": -1.4558,
+      "lon": -48.4902,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Belém",
+        "Belem"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Tefe",
+      "country_iso": "BR",
+      "admin1": "Amazonas",
+      "lat": -3.3542,
+      "lon": -64.7114,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Tefé",
+        "Tefe",
+        "Ega",
+        "Teffe"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Obidos",
+      "country_iso": "BR",
+      "admin1": "Para",
+      "lat": -1.9175,
+      "lon": -55.518,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Óbidos",
+        "Obidos"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Santarem",
+      "country_iso": "BR",
+      "admin1": "Para",
+      "lat": -2.4431,
+      "lon": -54.7083,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Santarém",
+        "Santarem"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Sao Paulo de Olivenca",
+      "country_iso": "BR",
+      "admin1": "Amazonas",
+      "lat": -3.4581,
+      "lon": -68.9478,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "São Paulo de Olivença",
+        "Sao Paulo de Olivenca"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Rio de Janeiro",
+      "country_iso": "BR",
+      "admin1": "Rio de Janeiro",
+      "lat": -22.9068,
+      "lon": -43.1729,
+      "uncertainty_km": 35.0,
+      "aliases": [
+        "Rio de Janeiro",
+        "Petropolis",
+        "Tijuca"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Sao Paulo",
+      "country_iso": "BR",
+      "admin1": "Sao Paulo",
+      "lat": -23.5505,
+      "lon": -46.6333,
+      "uncertainty_km": 40.0,
+      "aliases": [
+        "São Paulo",
+        "Sao Paulo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Curitiba",
+      "country_iso": "BR",
+      "admin1": "Parana",
+      "lat": -25.4284,
+      "lon": -49.2733,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Curitiba"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Joinville",
+      "country_iso": "BR",
+      "admin1": "Santa Catarina",
+      "lat": -26.3045,
+      "lon": -48.8487,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Joinville",
+        "Joinvile",
+        "Blumenau",
+        "Hansahumboldt"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Cacaulandia",
+      "country_iso": "BR",
+      "admin1": "Rondonia",
+      "lat": -10.3333,
+      "lon": -62.895,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Cacaulândia",
+        "Cacaulandia",
+        "Ariquemes"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Cayenne",
+      "country_iso": "GF",
+      "admin1": "Cayenne",
+      "lat": 4.9224,
+      "lon": -52.3135,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Cayenne",
+        "Kourou",
+        "Saul",
+        "Saül",
+        "Kaw",
+        "Saint-Laurent-du-Maroni"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Paramaribo",
+      "country_iso": "SR",
+      "admin1": "Paramaribo",
+      "lat": 5.852,
+      "lon": -55.2038,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Paramaribo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Georgetown",
+      "country_iso": "GY",
+      "admin1": "Demerara-Mahaica",
+      "lat": 6.8013,
+      "lon": -58.1551,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Georgetown",
+        "Bartica",
+        "Kartabo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Barro Colorado Island",
+      "country_iso": "PA",
+      "admin1": "Panama",
+      "lat": 9.1521,
+      "lon": -79.8465,
+      "uncertainty_km": 10.0,
+      "aliases": [
+        "Barro Colorado",
+        "Barro Colorado Island",
+        "BCI",
+        "Gamboa",
+        "Pipeline Road",
+        "Canal Zone"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Boquete",
+      "country_iso": "PA",
+      "admin1": "Chiriqui",
+      "lat": 8.7802,
+      "lon": -82.4414,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Boquete",
+        "Volcan Baru"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Monteverde",
+      "country_iso": "CR",
+      "admin1": "Puntarenas",
+      "lat": 10.3009,
+      "lon": -84.81,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Monteverde"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "La Selva",
+      "country_iso": "CR",
+      "admin1": "Heredia",
+      "lat": 10.431,
+      "lon": -84.0069,
+      "uncertainty_km": 10.0,
+      "aliases": [
+        "La Selva",
+        "La Selva Biological Station",
+        "Puerto Viejo de Sarapiqui"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Turrialba",
+      "country_iso": "CR",
+      "admin1": "Cartago",
+      "lat": 9.9047,
+      "lon": -83.6835,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Turrialba",
+        "Cartago"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Mexico City",
+      "country_iso": "MX",
+      "admin1": "CDMX",
+      "lat": 19.4326,
+      "lon": -99.1332,
+      "uncertainty_km": 35.0,
+      "aliases": [
+        "Mexico City",
+        "Ciudad de Mexico",
+        "Ciudad de México",
+        "Distrito Federal"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Jalapa",
+      "country_iso": "MX",
+      "admin1": "Veracruz",
+      "lat": 19.5438,
+      "lon": -96.9102,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Jalapa",
+        "Xalapa",
+        "Catemaco",
+        "Los Tuxtlas",
+        "Cordoba Veracruz"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Palenque",
+      "country_iso": "MX",
+      "admin1": "Chiapas",
+      "lat": 17.5095,
+      "lon": -91.9825,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Palenque",
+        "Tapachula",
+        "San Cristobal de las Casas"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Albuquerque",
+      "country_iso": "US",
+      "admin1": "New Mexico",
+      "lat": 35.0844,
+      "lon": -106.6504,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Albuquerque",
+        "Rio Grande Albuquerque"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Las Mesitas, New Mexico",
+      "country_iso": "US",
+      "admin1": "New Mexico",
+      "lat": 34.4252,
+      "lon": -106.4958,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Las Mesitas New Mex.",
+        "Las Mesitas, New Mexico",
+        "Las Mesitas NM",
+        "Las Mesitas N.M."
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "San Diego",
+      "country_iso": "US",
+      "admin1": "California",
+      "lat": 32.7157,
+      "lon": -117.1611,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "San Diego"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "East Lansing",
+      "country_iso": "US",
+      "admin1": "Michigan",
+      "lat": 42.737,
+      "lon": -84.4839,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "East Lansing"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Gainesville",
+      "country_iso": "US",
+      "admin1": "Florida",
+      "lat": 29.6516,
+      "lon": -82.3248,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Gainesville"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Tucson",
+      "country_iso": "US",
+      "admin1": "Arizona",
+      "lat": 32.2226,
+      "lon": -110.9747,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Tucson",
+        "Madera Canyon",
+        "Chiricahua Mountains"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Winkfield",
+      "country_iso": "GB",
+      "admin1": "Berkshire",
+      "lat": 51.4414,
+      "lon": -0.7136,
+      "uncertainty_km": 10.0,
+      "aliases": [
+        "Winkfield",
+        "Township: Winkfield"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "London",
+      "country_iso": "GB",
+      "admin1": "Greater London",
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "London"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Zurich",
+      "country_iso": "CH",
+      "admin1": "Zurich",
+      "lat": 47.3769,
+      "lon": 8.5417,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Zurich",
+        "Zürich"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Paris",
+      "country_iso": "FR",
+      "admin1": "Ile-de-France",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Paris"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Berlin",
+      "country_iso": "DE",
+      "admin1": "Berlin",
+      "lat": 52.52,
+      "lon": 13.405,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Berlin"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Munich",
+      "country_iso": "DE",
+      "admin1": "Bavaria",
+      "lat": 48.1351,
+      "lon": 11.582,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Munich",
+        "München"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Leiden",
+      "country_iso": "NL",
+      "admin1": "South Holland",
+      "lat": 52.1601,
+      "lon": 4.497,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Leiden"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Tokyo",
+      "country_iso": "JP",
+      "admin1": "Tokyo",
+      "lat": 35.6762,
+      "lon": 139.6503,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Tokyo"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Sydney",
+      "country_iso": "AU",
+      "admin1": "New South Wales",
+      "lat": -33.8688,
+      "lon": 151.2093,
+      "uncertainty_km": 30.0,
+      "aliases": [
+        "Sydney"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Auckland",
+      "country_iso": "NZ",
+      "admin1": "Auckland",
+      "lat": -36.8485,
+      "lon": 174.7633,
+      "uncertainty_km": 25.0,
+      "aliases": [
+        "Auckland"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Rancho Grande",
+      "country_iso": "VE",
+      "admin1": "Aragua",
+      "lat": 10.3494,
+      "lon": -67.6844,
+      "uncertainty_km": 15.0,
+      "aliases": [
+        "Rancho Grande",
+        "Henri Pittier"
+      ],
+      "level": "locality"
+    },
+    {
+      "name": "Iguazu",
+      "country_iso": "AR",
+      "admin1": "Misiones",
+      "lat": -25.6953,
+      "lon": -54.4367,
+      "uncertainty_km": 20.0,
+      "aliases": [
+        "Iguazú",
+        "Iguazu",
+        "Puerto Iguazu"
+      ],
+      "level": "locality"
+    }
+  ],
+  "ambiguous_homonyms": {
+    "rio grande": [
+      {
+        "country_iso": "US",
+        "admin1": "New Mexico",
+        "name": "Rio Grande, New Mexico",
+        "lat": 35.0844,
+        "lon": -106.6504,
+        "uncertainty_km": 150.0
+      },
+      {
+        "country_iso": "US",
+        "admin1": "Texas",
+        "name": "Rio Grande, Texas",
+        "lat": 26.2034,
+        "lon": -98.23,
+        "uncertainty_km": 200.0
+      },
+      {
+        "country_iso": "BR",
+        "admin1": "Rio Grande do Sul",
+        "name": "Rio Grande, Brazil",
+        "lat": -32.035,
+        "lon": -52.0986,
+        "uncertainty_km": 100.0
+      },
+      {
+        "country_iso": "AR",
+        "admin1": "Tierra del Fuego",
+        "name": "Rio Grande, Argentina",
+        "lat": -53.7877,
+        "lon": -67.7095,
+        "uncertainty_km": 50.0
+      },
+      {
+        "country_iso": "MX",
+        "admin1": "Zacatecas",
+        "name": "Rio Grande, Mexico",
+        "lat": 23.8264,
+        "lon": -103.0303,
+        "uncertainty_km": 80.0
+      },
+      {
+        "country_iso": "BO",
+        "admin1": "Santa Cruz",
+        "name": "Rio Grande, Bolivia",
+        "lat": -17.7,
+        "lon": -62.78,
+        "uncertainty_km": 120.0
+      }
+    ],
+    "las mesitas": [
+      {
+        "country_iso": "US",
+        "admin1": "New Mexico",
+        "name": "Las Mesitas, New Mexico",
+        "lat": 34.4252,
+        "lon": -106.4958,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "CO",
+        "admin1": "Cundinamarca",
+        "name": "Mesitas del Colegio, Colombia",
+        "lat": 4.5819,
+        "lon": -74.445,
+        "uncertainty_km": 20.0
+      },
+      {
+        "country_iso": "MX",
+        "admin1": "Chihuahua",
+        "name": "Las Mesitas, Mexico",
+        "lat": 27.6,
+        "lon": -107.6,
+        "uncertainty_km": 50.0
+      }
+    ],
+    "san jose": [
+      {
+        "country_iso": "CR",
+        "admin1": "San Jose",
+        "name": "San Jose, Costa Rica",
+        "lat": 9.9281,
+        "lon": -84.0907,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "US",
+        "admin1": "California",
+        "name": "San Jose, California",
+        "lat": 37.3382,
+        "lon": -121.8863,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "EC",
+        "admin1": "Napo",
+        "name": "San Jose, Ecuador",
+        "lat": -0.5,
+        "lon": -77.65,
+        "uncertainty_km": 40.0
+      },
+      {
+        "country_iso": "BO",
+        "admin1": "Santa Cruz",
+        "name": "San Jose de Chiquitos, Bolivia",
+        "lat": -17.85,
+        "lon": -60.75,
+        "uncertainty_km": 30.0
+      },
+      {
+        "country_iso": "PE",
+        "admin1": "Lambayeque",
+        "name": "San Jose, Peru",
+        "lat": -6.77,
+        "lon": -79.96,
+        "uncertainty_km": 30.0
+      },
+      {
+        "country_iso": "UY",
+        "admin1": "San Jose",
+        "name": "San Jose, Uruguay",
+        "lat": -34.3375,
+        "lon": -56.7136,
+        "uncertainty_km": 30.0
+      }
+    ],
+    "santa elena": [
+      {
+        "country_iso": "EC",
+        "admin1": "Santa Elena",
+        "name": "Santa Elena, Ecuador",
+        "lat": -2.2267,
+        "lon": -80.8594,
+        "uncertainty_km": 30.0
+      },
+      {
+        "country_iso": "CR",
+        "admin1": "Puntarenas",
+        "name": "Santa Elena, Costa Rica",
+        "lat": 10.315,
+        "lon": -84.825,
+        "uncertainty_km": 15.0
+      },
+      {
+        "country_iso": "VE",
+        "admin1": "Bolivar",
+        "name": "Santa Elena de Uairen, Venezuela",
+        "lat": 4.6022,
+        "lon": -61.1103,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "GT",
+        "admin1": "Peten",
+        "name": "Santa Elena, Guatemala",
+        "lat": 16.9167,
+        "lon": -89.9,
+        "uncertainty_km": 25.0
+      }
+    ],
+    "santa cruz": [
+      {
+        "country_iso": "BO",
+        "admin1": "Santa Cruz",
+        "name": "Santa Cruz de la Sierra, Bolivia",
+        "lat": -17.7833,
+        "lon": -63.1821,
+        "uncertainty_km": 35.0
+      },
+      {
+        "country_iso": "EC",
+        "admin1": "Galapagos",
+        "name": "Santa Cruz Island, Ecuador",
+        "lat": -0.6288,
+        "lon": -90.3638,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "US",
+        "admin1": "California",
+        "name": "Santa Cruz, California",
+        "lat": 36.9741,
+        "lon": -122.0308,
+        "uncertainty_km": 20.0
+      },
+      {
+        "country_iso": "AR",
+        "admin1": "Santa Cruz",
+        "name": "Santa Cruz, Argentina",
+        "lat": -48.8155,
+        "lon": -69.9558,
+        "uncertainty_km": 250.0
+      },
+      {
+        "country_iso": "CR",
+        "admin1": "Guanacaste",
+        "name": "Santa Cruz, Costa Rica",
+        "lat": 10.2603,
+        "lon": -85.5851,
+        "uncertainty_km": 20.0
+      }
+    ],
+    "la paz": [
+      {
+        "country_iso": "BO",
+        "admin1": "La Paz",
+        "name": "La Paz, Bolivia",
+        "lat": -16.4897,
+        "lon": -68.1193,
+        "uncertainty_km": 30.0
+      },
+      {
+        "country_iso": "MX",
+        "admin1": "Baja California",
+        "name": "La Paz, Mexico",
+        "lat": 24.1426,
+        "lon": -110.3128,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "HN",
+        "admin1": "La Paz",
+        "name": "La Paz, Honduras",
+        "lat": 14.3194,
+        "lon": -87.6792,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "SV",
+        "admin1": "La Paz",
+        "name": "La Paz, El Salvador",
+        "lat": 13.4954,
+        "lon": -88.9797,
+        "uncertainty_km": 25.0
+      }
+    ],
+    "san pedro": [
+      {
+        "country_iso": "MX",
+        "admin1": "Nuevo Leon",
+        "name": "San Pedro, Mexico",
+        "lat": 25.6573,
+        "lon": -100.4026,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "BZ",
+        "admin1": "Belize",
+        "name": "San Pedro, Belize",
+        "lat": 17.9214,
+        "lon": -87.9611,
+        "uncertainty_km": 15.0
+      },
+      {
+        "country_iso": "PY",
+        "admin1": "San Pedro",
+        "name": "San Pedro, Paraguay",
+        "lat": -24.0853,
+        "lon": -57.0875,
+        "uncertainty_km": 80.0
+      },
+      {
+        "country_iso": "PE",
+        "admin1": "Cuzco",
+        "name": "San Pedro, Peru",
+        "lat": -13.055,
+        "lon": -71.546,
+        "uncertainty_km": 20.0
+      }
+    ],
+    "san juan": [
+      {
+        "country_iso": "PR",
+        "admin1": "San Juan",
+        "name": "San Juan, Puerto Rico",
+        "lat": 18.4655,
+        "lon": -66.1057,
+        "uncertainty_km": 20.0
+      },
+      {
+        "country_iso": "AR",
+        "admin1": "San Juan",
+        "name": "San Juan, Argentina",
+        "lat": -31.5375,
+        "lon": -68.5364,
+        "uncertainty_km": 40.0
+      },
+      {
+        "country_iso": "PE",
+        "admin1": "Pasco",
+        "name": "San Juan, Peru",
+        "lat": -10.5,
+        "lon": -75.3,
+        "uncertainty_km": 40.0
+      }
+    ],
+    "san carlos": [
+      {
+        "country_iso": "CR",
+        "admin1": "Alajuela",
+        "name": "San Carlos, Costa Rica",
+        "lat": 10.35,
+        "lon": -84.4333,
+        "uncertainty_km": 30.0
+      },
+      {
+        "country_iso": "VE",
+        "admin1": "Cojedes",
+        "name": "San Carlos, Venezuela",
+        "lat": 9.6612,
+        "lon": -68.5827,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "NI",
+        "admin1": "Rio San Juan",
+        "name": "San Carlos, Nicaragua",
+        "lat": 11.1236,
+        "lon": -84.778,
+        "uncertainty_km": 20.0
+      }
+    ],
+    "san miguel": [
+      {
+        "country_iso": "SV",
+        "admin1": "San Miguel",
+        "name": "San Miguel, El Salvador",
+        "lat": 13.4833,
+        "lon": -88.1833,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "EC",
+        "admin1": "Bolivar",
+        "name": "San Miguel, Ecuador",
+        "lat": -1.7088,
+        "lon": -79.0431,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "PE",
+        "admin1": "Cajamarca",
+        "name": "San Miguel, Peru",
+        "lat": -7.0,
+        "lon": -78.85,
+        "uncertainty_km": 30.0
+      }
+    ],
+    "santa rosa": [
+      {
+        "country_iso": "CR",
+        "admin1": "Guanacaste",
+        "name": "Santa Rosa National Park, Costa Rica",
+        "lat": 10.8364,
+        "lon": -85.6161,
+        "uncertainty_km": 15.0
+      },
+      {
+        "country_iso": "EC",
+        "admin1": "El Oro",
+        "name": "Santa Rosa, Ecuador",
+        "lat": -3.4488,
+        "lon": -79.9595,
+        "uncertainty_km": 20.0
+      },
+      {
+        "country_iso": "US",
+        "admin1": "California",
+        "name": "Santa Rosa, California",
+        "lat": 38.4404,
+        "lon": -122.7141,
+        "uncertainty_km": 20.0
+      },
+      {
+        "country_iso": "AR",
+        "admin1": "La Pampa",
+        "name": "Santa Rosa, Argentina",
+        "lat": -36.6167,
+        "lon": -64.2833,
+        "uncertainty_km": 25.0
+      }
+    ],
+    "santa maria": [
+      {
+        "country_iso": "BR",
+        "admin1": "Rio Grande do Sul",
+        "name": "Santa Maria, Brazil",
+        "lat": -29.6842,
+        "lon": -53.8069,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "CO",
+        "admin1": "Boyaca",
+        "name": "Santa Maria, Colombia",
+        "lat": 4.8606,
+        "lon": -73.2625,
+        "uncertainty_km": 20.0
+      },
+      {
+        "country_iso": "US",
+        "admin1": "California",
+        "name": "Santa Maria, California",
+        "lat": 34.953,
+        "lon": -120.4357,
+        "uncertainty_km": 20.0
+      }
+    ],
+    "cordoba": [
+      {
+        "country_iso": "AR",
+        "admin1": "Cordoba",
+        "name": "Cordoba, Argentina",
+        "lat": -31.4201,
+        "lon": -64.1888,
+        "uncertainty_km": 35.0
+      },
+      {
+        "country_iso": "CO",
+        "admin1": "Cordoba",
+        "name": "Cordoba, Colombia",
+        "lat": 8.4029,
+        "lon": -75.8999,
+        "uncertainty_km": 80.0
+      },
+      {
+        "country_iso": "MX",
+        "admin1": "Veracruz",
+        "name": "Cordoba, Mexico",
+        "lat": 18.8842,
+        "lon": -96.9256,
+        "uncertainty_km": 20.0
+      },
+      {
+        "country_iso": "ES",
+        "admin1": "Andalusia",
+        "name": "Cordoba, Spain",
+        "lat": 37.8882,
+        "lon": -4.7794,
+        "uncertainty_km": 25.0
+      }
+    ],
+    "concepcion": [
+      {
+        "country_iso": "CL",
+        "admin1": "Biobio",
+        "name": "Concepcion, Chile",
+        "lat": -36.8201,
+        "lon": -73.0444,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "PY",
+        "admin1": "Concepcion",
+        "name": "Concepcion, Paraguay",
+        "lat": -23.4064,
+        "lon": -57.4344,
+        "uncertainty_km": 30.0
+      },
+      {
+        "country_iso": "BO",
+        "admin1": "Santa Cruz",
+        "name": "Concepcion, Bolivia",
+        "lat": -16.1333,
+        "lon": -62.0333,
+        "uncertainty_km": 25.0
+      }
+    ],
+    "valencia": [
+      {
+        "country_iso": "ES",
+        "admin1": "Valencia",
+        "name": "Valencia, Spain",
+        "lat": 39.4699,
+        "lon": -0.3763,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "VE",
+        "admin1": "Carabobo",
+        "name": "Valencia, Venezuela",
+        "lat": 10.162,
+        "lon": -68.0077,
+        "uncertainty_km": 25.0
+      },
+      {
+        "country_iso": "EC",
+        "admin1": "Los Rios",
+        "name": "Valencia, Ecuador",
+        "lat": -0.9525,
+        "lon": -79.3531,
+        "uncertainty_km": 20.0
+      }
+    ],
+    "b.c.": [
+      {
+        "country_iso": "CA",
+        "admin1": "British Columbia",
+        "name": "British Columbia, Canada",
+        "lat": 53.7267,
+        "lon": -127.6476,
+        "uncertainty_km": 600.0
+      },
+      {
+        "country_iso": "MX",
+        "admin1": "Baja California",
+        "name": "Baja California, Mexico",
+        "lat": 30.8406,
+        "lon": -115.2838,
+        "uncertainty_km": 320.0
+      }
+    ],
+    "b. c.": [
+      {
+        "country_iso": "CA",
+        "admin1": "British Columbia",
+        "name": "British Columbia, Canada",
+        "lat": 53.7267,
+        "lon": -127.6476,
+        "uncertainty_km": 600.0
+      },
+      {
+        "country_iso": "MX",
+        "admin1": "Baja California",
+        "name": "Baja California, Mexico",
+        "lat": 30.8406,
+        "lon": -115.2838,
+        "uncertainty_km": 320.0
+      }
+    ]
+  }
+}

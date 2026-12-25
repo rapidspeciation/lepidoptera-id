@@ -1058,11 +1058,6 @@ function restoreEndpoints() {
   overflow: hidden;
 }
 
-.progress-fill {
-  height: 100%;
-  background-color: var(--accent-primary);
-}
-
 .progress-meta {
   flex-wrap: wrap;
   gap: 4px;

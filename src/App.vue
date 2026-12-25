@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, watch } from 'vue'
+import { computed, defineAsyncComponent, ref, watch, type Component } from 'vue'
 import { AlertTriangle, RefreshCw, X } from 'lucide-vue-next'
 import InstallBanner from './components/InstallBanner.vue'
 import AppHeader from './components/AppHeader.vue'
@@ -34,6 +34,16 @@ watch(
   { immediate: true },
 )
 
+/** Curate is not part of the offline shell, so it can be missing offline or after a new release. */
+const curateFailed = ref(false)
+const CurateWorkbench = defineAsyncComponent<Component>(() =>
+  import('./curate/CurateWorkbench.vue').catch(() => {
+    curateFailed.value = true
+    return { render: () => null }
+  }),
+)
+const reload = () => location.reload()
+
 const showUpdateToast = computed(
   () => sw.updateReady.value && !updateBlocked.value,
 )
@@ -44,7 +54,7 @@ const showUpdateToast = computed(
 
   <AppHeader />
 
-  <main id="main-content" class="app-main" tabindex="-1">
+  <main id="main-content" class="app-main" :class="{ 'app-main--wide': activeRoute === 'curate' }" tabindex="-1">
     <!-- Calm OOM crash-loop recovery notice -->
     <div v-if="fullOomNotice" class="global-notice card card--warn" role="status">
       <AlertTriangle :size="20" :stroke-width="2" class="notice-icon" aria-hidden="true" />
@@ -76,6 +86,13 @@ const showUpdateToast = computed(
       </button>
     </div>
 
+    <div v-if="curateFailed && activeRoute === 'curate'" class="global-notice card card--warn" role="alert">
+      <span class="text-control" style="flex: 1">{{ t('status.curateConnect') }}</span>
+      <button type="button" class="btn btn--primary" :disabled="!isOnline" @click="reload">
+        {{ t('status.reloadNow') }}
+      </button>
+    </div>
+
     <!-- Keep Identify mounted so session photos, selection, and scroll survive tab switches -->
     <KeepAlive>
       <IdentifyWorkspace
@@ -84,6 +101,7 @@ const showUpdateToast = computed(
       />
       <GuidesBrowserView v-else-if="activeRoute === 'guides'" />
       <HistoryView v-else-if="activeRoute === 'history'" />
+      <CurateWorkbench v-else-if="activeRoute === 'curate'" />
       <OfflinePacksView v-else :install-prompt="install" />
     </KeepAlive>
   </main>
@@ -132,6 +150,10 @@ const showUpdateToast = computed(
   margin: 0 auto;
   padding: 4px var(--gutter-desktop) var(--space-6);
   outline: none;
+}
+
+.app-main--wide {
+  max-width: none;
 }
 
 .global-notice {

@@ -21,3 +21,4 @@ export function verifyCompliance(repoRoot?: string): {
   }
 }
 export function scanGitHistory(repoRoot?: string): { ok: boolean; errors: string[]; commits: number }
+export function isDataJsonFile(rel: string): boolean

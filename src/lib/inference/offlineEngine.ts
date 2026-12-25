@@ -1,6 +1,6 @@
 /**
  * Offline ONNX model pack storage, resumable 32 MiB SHA-256 parts + 4 MiB Range checkpoints,
- * atomic models/stored.json publish, ref-counted shared files (wing_seg_s2.onnx & ort/*),
+ * atomic models/stored.json publish, shared files (wing_seg_s2.onnx & ort/*) counted over every pack using them,
  * OOM crash-loop sentinel, and main-thread RGBA decode -> Web Worker inference bridge.
  */
 import { exifOrientation } from '../geo/exifGps'
@@ -17,8 +17,8 @@ import {
   PIECE_BYTES,
   PUBLIC_FILES,
   rolesForModelPack,
+  rolesHeldByOthers,
   runtimeFilesForDevice,
-  type FileRole,
   type MissingModelBytes,
   type PublicFile,
   type StoredFileEntry,
@@ -28,6 +28,8 @@ import type { CropScope, InstalledModelId, RawInferenceOutput, RgbaImage } from 
 
 export interface StoredManifest {
   files: Record<string, StoredFileEntry>
+  /** Roles of installed packs that belong to lazily loaded features, so their files stay counted without them. */
+  packs?: Record<string, readonly string[]>
   at: string
 }
 
@@ -123,7 +125,7 @@ export function createOfflineEngine(opts: OfflineEngineOptions = {}) {
       }))
 
   const openPackCache = () => getCaches().open(PACKS_CACHE)
-  const activeModelDownloads = new Set<InstalledModelId>()
+  const activeModelDownloads = new Set<string>()
 
   async function readStored(): Promise<StoredManifest | null> {
     const cache = await openPackCache()
@@ -525,9 +527,10 @@ export function createOfflineEngine(opts: OfflineEngineOptions = {}) {
       if (signal?.aborted) throw new DownloadError('cancelled')
 
       // 3. Atomic publish of models/stored.json (keeping files belonging to the other model)
-      const latest = (await readStored())?.files ?? {}
+      const latest = await readStored()
       const next: StoredManifest = {
-        files: { ...latest, ...fresh },
+        ...latest,
+        files: { ...latest?.files, ...fresh },
         at: new Date().toISOString(),
       }
       // Without Web Locks another tab may have deleted shared files since they were checked above.
@@ -545,98 +548,59 @@ export function createOfflineEngine(opts: OfflineEngineOptions = {}) {
     }
   }
 
-  /**
-   * Ref-counted deletion of one model pack: preserves shared `wing_seg_s2.onnx` and `ort/*`
-   * whenever the other model pack is still installed!
-   */
-  async function removeModel(kind: InstalledModelId): Promise<void> {
+  /** Deletes one model pack, keeping every file (and the ORT runtime) that another installed or arriving pack uses. */
+  async function removeModel(kind: string): Promise<void> {
     const cache = await openPackCache()
     const current = await readStored()
     if (!current) return
 
-    const other: InstalledModelId = kind === 'small' ? 'full' : 'small'
-    const otherRoles = new Set<FileRole>(rolesForModelPack(other))
-    const otherStillInstalled = rolesForModelPack(other).every((r) =>
-      Object.values(current.files).some((f) => f.role === r),
-    )
-
-    const toDropRoles = new Set<FileRole>(
-      rolesForModelPack(kind).filter((role) => !(otherStillInstalled && otherRoles.has(role))),
-    )
-
+    const { [kind]: _removed, ...packs } = current.packs ?? {}
+    const held = rolesHeldByOthers(kind, current.files, activeModelDownloads, packs)
+    const own = new Set(current.packs?.[kind] ?? rolesForModelPack(kind))
     const nextFiles: Record<string, StoredFileEntry> = {}
     const droppedNames: string[] = []
     for (const [name, entry] of Object.entries(current.files)) {
-      if (toDropRoles.has(entry.role)) droppedNames.push(name)
+      if (own.has(entry.role) && !held.has(entry.role)) droppedNames.push(name)
       else nextFiles[name] = entry
     }
 
-    await writeStored(cache, { files: nextFiles, at: new Date().toISOString() })
+    await writeStored(cache, { ...current, files: nextFiles, packs, at: new Date().toISOString() })
     for (const name of droppedNames) await dropParts(cache, name)
 
-    // Only delete ORT runtime files when NO model pack remains installed
-    if (!otherStillInstalled) {
-      for (const rf of runtimeFilesForDevice(true)) {
-        await cache.delete(at(rf.path))
-      }
-    }
+    if (!held.size) await dropRuntime(cache)
     if (kind === 'full') {
       await cache.delete(at(DINOV3_LICENSE_PATH))
       clearFullOomSentinel()
     }
   }
 
+  async function dropRuntime(cache: Cache): Promise<void> {
+    for (const rf of runtimeFilesForDevice(true)) await cache.delete(at(rf.path))
+  }
+
   /**
-   * Remove ONLY uncommitted part/piece keys & checkpoints for a cancelled transfer of `kind`,
-   * preserving all already-committed model files and shared assets (`wing_seg_s2.onnx`, `ort/*`)
-   * whenever another model is committed OR actively downloading.
+   * Remove ONLY uncommitted part/piece keys & checkpoints for a cancelled transfer of `kind`, preserving committed
+   * files and everything another committed or actively downloading pack needs.
    */
-  async function cleanupUncommittedModel(kind: InstalledModelId): Promise<void> {
+  async function cleanupUncommittedModel(kind: string): Promise<void> {
     const cache = await openPackCache()
     const stored = await readStored()
-    const committedFiles = stored?.files ?? {}
-    const other: InstalledModelId = kind === 'small' ? 'full' : 'small'
-    const otherRoles = new Set<FileRole>(rolesForModelPack(other))
-    const otherActive = activeModelDownloads.has(other)
-    const otherCommitted = rolesForModelPack(other).every((r) =>
-      Object.values(committedFiles).some((f) => f.role === r),
-    )
-    const protectShared = otherActive || otherCommitted
+    const committed = stored?.files ?? {}
+    const held = rolesHeldByOthers(kind, committed, activeModelDownloads, stored?.packs)
 
     for (const f of filesForModelPack(kind)) {
-      const committed = committedFiles[f.name]
-      if (committed) {
-        // Keep committed parts; delete any partial pieces or uncommitted update slot
-        await dropParts(cache, f.name, committed.slot ?? '')
-      } else if (protectShared && otherRoles.has(f.role)) {
-        // Preserve shared detector parts while sibling model is installed or actively downloading
-        continue
-      } else {
-        // Not committed and not owned by sibling: remove all partial parts & 4 MiB checkpoints
-        await dropParts(cache, f.name)
-      }
+      // Committed: drop partial pieces and an uncommitted update slot. Held: another pack owns the parts.
+      if (committed[f.name]) await dropParts(cache, f.name, committed[f.name].slot ?? '')
+      else if (!held.has(f.role)) await dropParts(cache, f.name)
     }
 
-    // Remove begun.json checkpoint metadata only when no sibling model download is active
-    if (!otherActive) {
+    if (![...activeModelDownloads].some((id) => id !== kind)) {
       await cache.delete(at('models/begun.json')).catch(() => false)
     }
-
-    // Remove uncommitted ORT runtime files ONLY if no model is committed AND none is actively downloading
-    const hasAnyCommittedOrActiveModel =
-      Object.keys(committedFiles).length > 0 || activeModelDownloads.size > 0
-    if (!hasAnyCommittedOrActiveModel) {
-      for (const rf of runtimeFilesForDevice(true)) {
-        await cache.delete(at(rf.path))
-      }
-    }
-    if (kind === 'full') {
-      const fullCommitted = rolesForModelPack('full').every((r) =>
-        Object.values(committedFiles).some((f) => f.role === r),
-      )
-      if (!fullCommitted && !activeModelDownloads.has('full')) {
-        await cache.delete(at(DINOV3_LICENSE_PATH))
-      }
+    if (!Object.keys(committed).length && !activeModelDownloads.size) await dropRuntime(cache)
+    if (kind === 'full' && !activeModelDownloads.has(kind)) {
+      const roles = new Set<string>(Object.values(committed).map((f) => f.role))
+      if (!rolesForModelPack(kind).every((r) => roles.has(r))) await cache.delete(at(DINOV3_LICENSE_PATH))
     }
   }
 
@@ -679,6 +643,7 @@ export function createOfflineEngine(opts: OfflineEngineOptions = {}) {
     blob: Blob
     kind: InstalledModelId
     scope?: CropScope
+    returnEmbeddings?: boolean
   }): Promise<RawInferenceOutput> {
     const rawBuf =
       typeof input.blob.arrayBuffer === 'function'
@@ -707,6 +672,7 @@ export function createOfflineEngine(opts: OfflineEngineOptions = {}) {
             orientation,
             rawSha256,
             baseUrl,
+            ...(input.returnEmbeddings ? { returnEmbeddings: true } : {}),
           },
           [rgbaBuf],
         )
@@ -728,6 +694,7 @@ export function createOfflineEngine(opts: OfflineEngineOptions = {}) {
     blob: Blob
     kind: InstalledModelId
     scope?: CropScope
+    returnEmbeddings?: boolean
   }): Promise<RawInferenceOutput> {
     const task = inferQueue.then(
       () => runOneLocalInference(input),

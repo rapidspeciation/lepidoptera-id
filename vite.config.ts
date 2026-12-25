@@ -5,6 +5,9 @@ import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import vue from '@vitejs/plugin-vue'
 import { defineConfig, type Plugin } from 'vite'
+import {
+  buildCurateManifest, CURATE_MANIFEST, curateOwnership, isCurateModule, type GraphBundle,
+} from './scripts/curate-graph'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const ROOT = __dirname
@@ -62,6 +65,7 @@ function shouldPrecacheInShell(relPath: string): boolean {
   // `_headers` and `.nojekyll` are host configuration: static hosts read them and never serve them.
   if (p === 'sw.js' || p === '_headers' || p === '.nojekyll') return false
   if (p.startsWith('ort/')) return false
+  if (p.startsWith('curate/')) return false
   if (p.startsWith('confirmar/panels/')) return false
   if (p.startsWith('data/museum_wings/') && p.endsWith('.webp')) return false
   return true
@@ -69,6 +73,7 @@ function shouldPrecacheInShell(relPath: string): boolean {
 
 function ortAndSwPlugin(): Plugin {
   let outDir = resolve(ROOT, 'dist')
+  let curateExclusive = new Set<string>()
   return {
     name: 'lepidoptera-id-ort-and-sw',
     configResolved(cfg) {
@@ -80,6 +85,9 @@ function ortAndSwPlugin(): Plugin {
     buildStart() {
       syncOrtRuntimeFiles()
     },
+    writeBundle(_options, bundle) {
+      curateExclusive = curateOwnership(bundle as unknown as GraphBundle).curateExclusive
+    },
     closeBundle() {
       const swPath = join(outDir, 'sw.js')
       if (!existsSync(swPath)) return
@@ -87,8 +95,15 @@ function ortAndSwPlugin(): Plugin {
         .map((f) => relative(outDir, f).replace(/\\/g, '/'))
         // Keep canonical gzip datasets such as geo_prior/meta.json.gz.
         .filter((rel) => !rel.endsWith('.gz') || !existsSync(join(outDir, rel.slice(0, -3))))
-        .filter(shouldPrecacheInShell)
+        .filter((rel) => shouldPrecacheInShell(rel) && !curateExclusive.has(rel))
         .sort()
+
+      if (curateExclusive.size) {
+        const tables = walkFiles(join(outDir, 'curate')).map((f) => relative(outDir, f).replace(/\\/g, '/')).filter((f) => f.endsWith('.json'))
+        const manifest = buildCurateManifest([...curateExclusive, ...tables], (rel) => readFileSync(join(outDir, rel)))
+        mkdirSync(join(outDir, 'curate'), { recursive: true })
+        writeFileSync(join(outDir, CURATE_MANIFEST), `${JSON.stringify(manifest, null, 2)}\n`)
+      }
 
       const template = readFileSync(join(ROOT, 'public/sw.js'), 'utf8')
       const hash = createHash('sha256').update(template)
@@ -123,6 +138,10 @@ function ortAndSwPlugin(): Plugin {
   }
 }
 
+/** Only for readable names: the precache lists are decided from the module graph above. */
+const chunkName = (chunk: { moduleIds: readonly string[] }) =>
+  `assets/${chunk.moduleIds.some(isCurateModule) ? 'curate-' : ''}[name]-[hash].js`
+
 const ISOLATION_HEADERS = {
   'Cross-Origin-Opener-Policy': 'same-origin',
   'Cross-Origin-Embedder-Policy': 'credentialless',
@@ -138,6 +157,7 @@ export default defineConfig({
   },
   worker: {
     format: 'es',
+    rollupOptions: { output: { entryFileNames: chunkName, chunkFileNames: chunkName } },
   },
   server: {
     headers: ISOLATION_HEADERS,
@@ -148,5 +168,12 @@ export default defineConfig({
   build: {
     target: 'es2022',
     sourcemap: false,
+    rollupOptions: {
+      output: {
+        chunkFileNames: chunkName,
+        assetFileNames: (asset) =>
+          `assets/${[...asset.originalFileNames, ...asset.names].some((n) => /src\/curate\/|^Curate/.test(n)) ? 'curate-' : ''}[name]-[hash][extname]`,
+      },
+    },
   },
 })

@@ -256,12 +256,38 @@ export const FULL_PACK_ROLES: readonly FileRole[] = [
 
 export const SHARED_PACK_ROLES: readonly FileRole[] = ['detector']
 
-export function rolesForModelPack(kind: InstalledModelId): readonly FileRole[] {
-  return kind === 'small' ? SMALL_PACK_ROLES : FULL_PACK_ROLES
+/** Every model pack this build knows, by id. Packs of lazily loaded features register themselves here. */
+export const modelPacks = new Map<string, readonly string[]>([
+  ['small', SMALL_PACK_ROLES],
+  ['full', FULL_PACK_ROLES],
+])
+
+export function rolesForModelPack(kind: string): readonly string[] {
+  return modelPacks.get(kind) ?? []
 }
 
-export function filesForModelPack(kind: InstalledModelId): PublicFile[] {
-  const roles = new Set(rolesForModelPack(kind))
+/**
+ * Roles that some pack other than `kind` still needs: it is downloading now, or all of its files are stored.
+ * `recorded` holds packs saved by a feature that is not loaded in this visit.
+ */
+export function rolesHeldByOthers(
+  kind: string,
+  files: Record<string, Pick<StoredFileEntry, 'role'>>,
+  active: ReadonlySet<string> = new Set(),
+  recorded: Record<string, readonly string[]> = {},
+): Set<string> {
+  const stored = new Set<string>(Object.values(files).map((f) => f.role))
+  const held = new Set<string>()
+  for (const [id, roles] of [...Object.entries(recorded), ...modelPacks]) {
+    if (id !== kind && (active.has(id) || (roles.length > 0 && roles.every((r) => stored.has(r))))) {
+      for (const role of roles) held.add(role)
+    }
+  }
+  return held
+}
+
+export function filesForModelPack(kind: string): PublicFile[] {
+  const roles = new Set<string>(rolesForModelPack(kind))
   return PUBLIC_FILES.filter((f) => roles.has(f.role))
 }
 

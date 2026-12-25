@@ -3,7 +3,7 @@
  * pack readiness, active pack transfers, history restore/reprocess, and PhotoLightbox.
  */
 import { computed, reactive, ref } from 'vue'
-import { consumeFullOomSentinel } from './inference/offlineEngine'
+import { clearFullOomSentinel, consumeFullOomSentinel } from './inference/offlineEngine'
 import { chooseInferenceRoute } from './inference/router'
 import { createServerClient, hostOfEndpoint, loadEndpointConfig } from './inference/serverClient'
 import type { InferenceMode, InstalledModelId } from './inference/types'
@@ -17,7 +17,7 @@ import { DownloadError, transferErrorCode } from './packs/resumable'
 import type { NativeGuidePanel } from './confirmar/nativeGuides'
 import type { HistoryEntry } from './storage/historyStore'
 
-export type AppRoute = 'identify' | 'guides' | 'history' | 'packs'
+export type AppRoute = 'identify' | 'guides' | 'history' | 'packs' | 'curate'
 export type ThemePreference = 'system' | 'light' | 'dark'
 
 export interface LightboxItem {
@@ -86,7 +86,7 @@ function readSavedLocalModel(): InstalledModelId {
 function initialRouteFromHash(): AppRoute {
   if (typeof location === 'undefined') return 'identify'
   const h = location.hash.replace(/^#\/?/, '').toLowerCase()
-  if (h === 'guides' || h === 'history' || h === 'packs' || h === 'identify') return h
+  if (h === 'guides' || h === 'history' || h === 'packs' || h === 'identify' || h === 'curate') return h
   return 'identify'
 }
 
@@ -118,6 +118,8 @@ export const runningRoute = ref<null | 'local' | 'server'>(null)
 export const fullOomTripped = ref<boolean>(false)
 export const fullOomNotice = ref<boolean>(false)
 export const activeHasPhotos = ref<boolean>(false)
+/** A Curate batch is running or a decision is not saved yet. */
+export const curateBusy = ref<boolean>(false)
 
 export const aboutOpen = ref<boolean>(false)
 export const modePopoverOpen = ref<boolean>(false)
@@ -290,7 +292,7 @@ export async function refreshPackSnapshot(includeMedia = true): Promise<PackRead
 
 const generations = new Map<PackId, number>()
 const pendingWrites = ref(0)
-export const updateBlocked = computed(() => activeHasPhotos.value || pendingWrites.value > 0 ||
+export const updateBlocked = computed(() => activeHasPhotos.value || curateBusy.value || pendingWrites.value > 0 ||
   Object.values(packTransfers).some((tr) => tr.active))
 
 function nextGeneration(id: PackId) {
@@ -458,6 +460,9 @@ export function initAppState(): void {
     window.addEventListener('hashchange', () => {
       activeRoute.value = initialRouteFromHash()
     })
+
+    // A normal reload or close during a Full run is not a crash. A crashed tab never fires this.
+    window.addEventListener('pagehide', () => clearFullOomSentinel())
 
     window.addEventListener('online', () => {
       isOnline.value = true

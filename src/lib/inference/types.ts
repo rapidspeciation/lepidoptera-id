@@ -117,6 +117,15 @@ export type CropStatus =
  * Unprioritized raw output returned identically by Fast local, Full local, and Server inference.
  * `fullLeaves` is display-merged (48 Option 1A merges + canonical names), unprioritized, and sums to 1.
  */
+/** Encoder an embedding came from. Similarities only mean something between two of the same encoder. */
+export type EmbeddingModelId = 'student_W2' | 'bioclip25h' | 'w1c_dinov2' | 'w1d_dinov3'
+
+export interface TaggedEmbedding {
+  modelId: EmbeddingModelId
+  /** L2-normalized. */
+  vector: Float32Array
+}
+
 export interface RawInferenceOutput {
   source: 'local' | 'server'
   modelKind: InstalledModelId | 'server'
@@ -135,6 +144,8 @@ export interface RawInferenceOutput {
   immatureId?: ImmatureIdResult | null
   lifeStage?: LifeStageFlag | null
   betaCal?: BetaDisplayCal | null
+  /** Only when the request set `returnEmbeddings`. */
+  embeddings?: TaggedEmbedding[]
   ms: number
 }
 

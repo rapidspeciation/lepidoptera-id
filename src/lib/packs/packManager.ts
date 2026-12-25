@@ -44,6 +44,9 @@ export const mediaDefaults = {
 
 const PACK_IDS: readonly PackId[] = ['model_small', 'model_full', 'museum_wings', 'field_thumbs', 'guides']
 
+/** `small` or `full` for a model pack, null for photos and guides. */
+const modelKind = (id: string) => (id.startsWith('model_') ? id.slice(6) : null)
+
 const QUEUED_PACKS_KEY = 'lep-id:queued-packs'
 
 /** Tells the other open tabs that saved files changed. The storage key serves browsers without channels. */
@@ -314,11 +317,11 @@ export function createPackManager(opts: {
   }
 
   // Install a new tail synchronously. Cleanup and restarts both wait for all prior writes.
-  // Both models share one queue: they share the detector, the ORT runtime and stored.json.
+  // All models share one queue: they share the detector, the ORT runtime and stored.json.
   // Other tabs share those files too, so each model or guides task also holds one origin-wide lock from
   // its first read to its last write.
   function serialize(id: PackId, task: () => Promise<void>, lock = true): Promise<void> {
-    const queue = id === 'model_small' || id === 'model_full' ? 'models' : id
+    const queue = modelKind(id) ? 'models' : id
     const run = lock && locks && (queue === 'models' || queue === 'guides')
       ? async () => { await locks.request(`lepidoptera-id-${queue}`, { mode: 'exclusive' }, task) }
       : task
@@ -334,8 +337,8 @@ export function createPackManager(opts: {
   function cancelPack(id: PackId): Promise<void> {
     pausePack(id)
     return serialize(id, async () => {
-      if (id === 'model_small') await engine.cleanupUncommittedModel('small')
-      if (id === 'model_full') await engine.cleanupUncommittedModel('full')
+      const kind = modelKind(id)
+      if (kind) await engine.cleanupUncommittedModel(kind)
       // Cancelling guides only waits for this tab's own writes, never for another tab's download.
     }, id !== 'guides')
   }
@@ -413,9 +416,9 @@ export function createPackManager(opts: {
   }
 
   async function startModelDownload(kind: InstalledModelId, progress: ModelProgressCallback): Promise<void> {
-    const other = kind === 'small' ? 'model_full' : 'model_small'
-    if (activePromises.has(other)) throw new DownloadError('refused', 'another-model-download-active')
-    return download(kind === 'small' ? 'model_small' : 'model_full', progress,
+    const id: PackId = `model_${kind}`
+    if ([...activePromises.keys()].some((k) => k !== id && modelKind(k))) throw new DownloadError('refused', 'another-model-download-active')
+    return download(id, progress,
       (report, signal) => engine.downloadModel(kind, report, signal))
   }
 
@@ -438,8 +441,8 @@ export function createPackManager(opts: {
   function removePack(id: PackId): Promise<void> {
     pausePack(id)
     return serialize(id, async () => {
-      if (id === 'model_small' || id === 'model_full') {
-        const kind = id === 'model_small' ? 'small' : 'full'
+      const kind = modelKind(id)
+      if (kind) {
         await engine.cleanupUncommittedModel(kind)
         await engine.removeModel(kind)
       } else if (id === 'museum_wings') await thumbs.removeMuseumPack()

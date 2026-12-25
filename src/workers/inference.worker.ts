@@ -55,6 +55,7 @@ import type {
   InstalledModelId,
   LifeStageFlag,
   RawInferenceOutput,
+  TaggedEmbedding,
 } from '../lib/inference/types'
 
 type OrtModule = typeof Ort
@@ -74,6 +75,7 @@ interface InferRequest {
   orientation: number
   rawSha256: string
   baseUrl: string
+  returnEmbeddings?: boolean
 }
 
 let ort: OrtModule | null = null
@@ -344,6 +346,11 @@ async function handleInfer(req: InferRequest): Promise<RawInferenceOutput> {
   let immatureId: ImmatureIdResult | null = null
   let lifeStage: LifeStageFlag | null = null
   let modelVersion = ''
+  const embeddings: TaggedEmbedding[] = []
+  const keep = (modelId: TaggedEmbedding['modelId'], feat: Float32Array) => {
+    if (req.returnEmbeddings) embeddings.push({ modelId, vector: l2NormalizeBioFeature(feat) })
+  }
+  keep(req.kind === 'small' ? 'student_W2' : 'bioclip25h', feature)
 
   if (req.kind === 'small') {
     const mergedP = cosineHeadUnprioritized(legacyHead!, feature)
@@ -364,6 +371,9 @@ async function handleInfer(req: InferRequest): Promise<RawInferenceOutput> {
     const dOut = dRes[dinoW1d!.outputNames[0]]
     const fW1d = Float32Array.from(dOut.data as Float32Array)
     ;(dOut as { dispose?: () => void }).dispose?.()
+
+    keep('w1c_dinov2', fW1c)
+    keep('w1d_dinov3', fW1d)
 
     const hRes = await fusionHeadSess!.run({
       feat_bio: new ort!.Tensor('float32', feature, [1, feature.length]),
@@ -413,6 +423,7 @@ async function handleInfer(req: InferRequest): Promise<RawInferenceOutput> {
     immatureId,
     lifeStage,
     betaCal: req.kind === 'full' ? (fusionHead?.betaCal ?? null) : null,
+    ...(req.returnEmbeddings ? { embeddings } : {}),
     ms: Math.round(performance.now() - t0),
   }
 }

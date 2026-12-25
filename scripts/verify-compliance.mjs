@@ -11,7 +11,7 @@
  *    - Private Tailnet domains, internal hostnames (`claudeclaw`, `franz-gpdwin4`), and CGNAT IPs (`100.64.0.0/10`)
  * 3. Allowlists reviewed image assets across all image extensions (while allowing `.gz`/`.br` transport
  *    sidecars for non-image text/data assets in dist/) and rejects EXIF/XMP/GPS metadata in shipped images.
- * 4. Audits structured JSON files in `public/data/` (and `dist/data/`) for raw GPS/collector keys
+ * 4. Audits structured JSON files in `public/data/` and `public/curate/` (and in `dist/`) for raw GPS/collector keys
  *    (`decimalLatitude`, `decimalLongitude`, `recordedBy`, `collector`, `catalogNumber`) and verifies
  *    every asset in `field_exemplars.json` has an allowlisted CC/PD license, valid licenseUrl,
  *    non-empty attribution, sourceUrl, and `inaturalist-open-data.s3.amazonaws.com` URLs.
@@ -570,9 +570,9 @@ function isSelfComplianceFile(rel) {
   return norm === 'tests/unit/verifyCompliance.test.ts' || norm === 'scripts/verify-compliance.mjs'
 }
 
-function isDataJsonFile(rel) {
+export function isDataJsonFile(rel) {
   const norm = rel.replace(/\\/g, '/')
-  return /^data\/.+\.json(?:\.(?:gz|br))?$/i.test(norm)
+  return /^(?:data|curate)\/.+\.json(?:\.(?:gz|br))?$/i.test(norm)
 }
 
 function runCommonContentScans(buf, displayPath, scopeLabel, errors, opts = {}) {

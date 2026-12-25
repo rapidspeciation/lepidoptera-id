@@ -8,6 +8,7 @@ import {
   Download,
   History,
   Info,
+  LayoutGrid,
   Monitor,
   Moon,
   Search,
@@ -52,6 +53,12 @@ const navItems = computed<{ id: AppRoute; label: string; shortLabel: string; ico
   { id: 'guides', label: t('nav.guides'), shortLabel: t('nav.guides'), icon: BookOpen },
   { id: 'history', label: t('nav.history'), shortLabel: t('nav.history'), icon: History },
   { id: 'packs', label: t('nav.packs'), shortLabel: t('nav.packsShort'), icon: Download },
+])
+
+/** Curate is a desktop tab. The phone bar keeps its four tabs and reaches Curate from the menu. */
+const desktopItems = computed(() => [
+  ...navItems.value,
+  { id: 'curate' as AppRoute, label: t('nav.curate'), shortLabel: t('nav.curate'), icon: LayoutGrid },
 ])
 
 const statusPill = computed<{
@@ -169,7 +176,7 @@ onUnmounted(() => {
       <!-- Desktop primary nav (>=1000px) -->
       <nav class="desktop-nav" :aria-label="t('app.title')">
         <button
-          v-for="item in navItems"
+          v-for="item in desktopItems"
           :key="item.id"
           type="button"
           class="desktop-nav__link"
@@ -178,7 +185,7 @@ onUnmounted(() => {
           @click="navigateTo(item.id)"
         >
           <component :is="item.icon" :size="18" :stroke-width="2" aria-hidden="true" />
-          <span>{{ item.label }}</span>
+          <span class="desktop-nav__label" :data-short="item.shortLabel"><span>{{ item.label }}</span></span>
         </button>
       </nav>
 
@@ -377,6 +384,15 @@ onUnmounted(() => {
               <Check v-if="themePref === opt.id" :size="16" :stroke-width="2.5" class="theme-opt__check" aria-hidden="true" />
             </button>
             <div class="theme-divider" />
+            <button
+              type="button"
+              role="menuitem"
+              class="theme-opt theme-opt--phone"
+              @click="themeMenuOpen = false; navigateTo('curate')"
+            >
+              <LayoutGrid :size="18" :stroke-width="2" aria-hidden="true" />
+              <span>{{ t('nav.curateFull') }}</span>
+            </button>
             <button
               type="button"
               role="menuitem"
@@ -737,6 +753,42 @@ onUnmounted(() => {
 
 .mobile-bottom-nav {
   display: none;
+}
+
+@media (min-width: 1000px) {
+  .theme-opt--phone {
+    display: none;
+  }
+}
+
+/* Five tabs in Spanish: short names first, then no icons. */
+@media (max-width: 1279px) {
+  .desktop-nav {
+    gap: 0;
+  }
+
+  .desktop-nav__link {
+    padding: 0 10px;
+  }
+
+  .desktop-nav__label > span,
+  .status-pill__text--full {
+    display: none;
+  }
+
+  .desktop-nav__label::after {
+    content: attr(data-short);
+  }
+
+  .status-pill__text--short {
+    display: inline;
+  }
+}
+
+@media (max-width: 1099px) {
+  .desktop-nav__link svg {
+    display: none;
+  }
 }
 
 @media (max-width: 999px) {
