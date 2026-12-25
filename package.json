@@ -1,0 +1,37 @@
+{
+  "name": "lepidoptera-id",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone offline-first Progressive Web App for Neotropical Lepidoptera identification, field comparison, and Confirmar visual field guides.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "node scripts/preview-server.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare-assets": "node scripts/prepare-assets.mjs",
+    "verify-compliance": "node scripts/verify-compliance.mjs",
+    "test:e2e": "node tests/e2e/run-e2e.mjs",
+    "test:e2e:onnx": "node tests/e2e/smoke-offline-onnx.mjs"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "lucide-vue-next": "^0.469.0",
+    "onnxruntime-web": "1.30.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.16",
+    "@types/node": "^22.10.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vitest/ui": "^2.1.8",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8",
+    "vue-tsc": "^2.1.10"
+  }
+}

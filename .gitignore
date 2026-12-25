@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.work/
+*.local
+playwright-report/
+test-results/
+public/ort/
+.DS_Store

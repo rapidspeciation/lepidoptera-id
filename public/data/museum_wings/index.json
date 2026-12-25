@@ -1,0 +1,2010 @@
+{
+  "schema": "lepidoptera-id-museum-wings/1",
+  "credit": "Ikiam / Wellcome Sanger Institute",
+  "count": 154,
+  "totalBytes": 1351562,
+  "taxa": {
+    "Heterosais nephele": [
+      {
+        "file": "heterosais-nephele-472a5764.webp",
+        "path": "data/museum_wings/heterosais-nephele-472a5764.webp",
+        "taxon": "Heterosais nephele",
+        "view": "dorsal",
+        "width": 449,
+        "height": 269,
+        "bytes": 7006,
+        "sha256": "472a57648c6dd408c81d8a8a4bc6967fc98ae54cc24029a43f0ab99be7d4ef48",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyposcada kena": [
+      {
+        "file": "hyposcada-kena-d7a19551.webp",
+        "path": "data/museum_wings/hyposcada-kena-d7a19551.webp",
+        "taxon": "Hyposcada kena",
+        "view": "dorsal",
+        "width": 297,
+        "height": 177,
+        "bytes": 4016,
+        "sha256": "d7a1955181d5dbcd66a8d74add78c244043dc8a1b99a91d138e52aabff8abb7b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria estella": [
+      {
+        "file": "oleria-estella-58e4454e.webp",
+        "path": "data/museum_wings/oleria-estella-58e4454e.webp",
+        "taxon": "Oleria estella",
+        "view": "dorsal",
+        "width": 304,
+        "height": 169,
+        "bytes": 3226,
+        "sha256": "58e4454e2240a63e269e59ef688a4053b69f35e89be72b09158796fa185c4bb1",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria sexmaculata": [
+      {
+        "file": "oleria-sexmaculata-866ebe77.webp",
+        "path": "data/museum_wings/oleria-sexmaculata-866ebe77.webp",
+        "taxon": "Oleria sexmaculata",
+        "view": "dorsal",
+        "width": 286,
+        "height": 168,
+        "bytes": 3442,
+        "sha256": "866ebe7728e16342e7e58d3f211a7d5b33930a046db3d2a4a2d5bd49c9eb5ce4",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Thyridia psidii": [
+      {
+        "file": "thyridia-psidii-a51beb3e.webp",
+        "path": "data/museum_wings/thyridia-psidii-a51beb3e.webp",
+        "taxon": "Thyridia psidii",
+        "view": "dorsal",
+        "width": 560,
+        "height": 316,
+        "bytes": 10374,
+        "sha256": "a51beb3e4a58dbfd2ccd3d201b501ed6f7adda143bfde485c159f863957d8b59",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Methona confusa": [
+      {
+        "file": "methona-confusa-362af562.webp",
+        "path": "data/museum_wings/methona-confusa-362af562.webp",
+        "taxon": "Methona confusa",
+        "view": "dorsal",
+        "width": 560,
+        "height": 339,
+        "bytes": 13192,
+        "sha256": "362af562ed5a859e89183e856f24c9870120291506561a945c10de355f7bcf7e",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Dircenna dero": [
+      {
+        "file": "dircenna-dero-a87a1ee6.webp",
+        "path": "data/museum_wings/dircenna-dero-a87a1ee6.webp",
+        "taxon": "Dircenna dero",
+        "view": "dorsal",
+        "width": 550,
+        "height": 322,
+        "bytes": 8170,
+        "sha256": "a87a1ee65f786e9bf99e4e4357584a4f810d3e54d3ed3e1f750de9e8c54f4d3a",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes sylphis": [
+      {
+        "file": "napeogenes-sylphis-ac6b8ed8.webp",
+        "path": "data/museum_wings/napeogenes-sylphis-ac6b8ed8.webp",
+        "taxon": "Napeogenes sylphis",
+        "view": "dorsal",
+        "width": 362,
+        "height": 231,
+        "bytes": 5180,
+        "sha256": "ac6b8ed8d1bd9d7eb361a755f6bb652d685e0d6e635c23a1d29dc72a3deaab52",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes duessa": [
+      {
+        "file": "napeogenes-duessa-985b7dec.webp",
+        "path": "data/museum_wings/napeogenes-duessa-985b7dec.webp",
+        "taxon": "Napeogenes duessa",
+        "view": "dorsal",
+        "width": 429,
+        "height": 263,
+        "bytes": 6334,
+        "sha256": "985b7decdf32f0df05cb0e470d5d663b10ce9074db6972add2713a0dfd53d0d4",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ceratinia tutia": [
+      {
+        "file": "ceratinia-tutia-8c950f78.webp",
+        "path": "data/museum_wings/ceratinia-tutia-8c950f78.webp",
+        "taxon": "Ceratinia tutia",
+        "view": "dorsal",
+        "width": 400,
+        "height": 261,
+        "bytes": 6478,
+        "sha256": "8c950f78b3003db5b1f5364d45da8b54fa970d56e7ade2894e12aba1d411b349",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Callithomia lenea": [
+      {
+        "file": "callithomia-lenea-f397ccdb.webp",
+        "path": "data/museum_wings/callithomia-lenea-f397ccdb.webp",
+        "taxon": "Callithomia lenea",
+        "view": "dorsal",
+        "width": 472,
+        "height": 281,
+        "bytes": 6532,
+        "sha256": "f397ccdb0acc6750703ff61fbb29878be2841fc6d1c23ca8f7b776b6404fe10f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes rhezia": [
+      {
+        "file": "napeogenes-rhezia-9d336622.webp",
+        "path": "data/museum_wings/napeogenes-rhezia-9d336622.webp",
+        "taxon": "Napeogenes rhezia",
+        "view": "dorsal",
+        "width": 379,
+        "height": 232,
+        "bytes": 4252,
+        "sha256": "9d336622725d6ff0fad301baff949bd4d793d118a3fab5ed32009d02841fc0f8",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Melinaea marsaeus": [
+      {
+        "file": "melinaea-marsaeus-04df73ea.webp",
+        "path": "data/museum_wings/melinaea-marsaeus-04df73ea.webp",
+        "taxon": "Melinaea marsaeus",
+        "view": "dorsal",
+        "width": 553,
+        "height": 358,
+        "bytes": 11376,
+        "sha256": "04df73eafd202f5ee5dccc8bb6b16a70a9a34e04f69cef086e0d282152f81557",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Godyris duillia": [
+      {
+        "file": "godyris-duillia-aa678d8c.webp",
+        "path": "data/museum_wings/godyris-duillia-aa678d8c.webp",
+        "taxon": "Godyris duillia",
+        "view": "dorsal",
+        "width": 560,
+        "height": 349,
+        "bytes": 11496,
+        "sha256": "aa678d8cbc5a5268a2d32dbe18bbb484d12e365b884b3078e69795c2daca3199",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia ozia": [
+      {
+        "file": "pteronymia-ozia-ca623b03.webp",
+        "path": "data/museum_wings/pteronymia-ozia-ca623b03.webp",
+        "taxon": "Pteronymia ozia",
+        "view": "dorsal",
+        "width": 401,
+        "height": 250,
+        "bytes": 5680,
+        "sha256": "ca623b0329a41e5a027a154439b9365125904049b4da2ee349c4270a811afb37",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypomenitis alphesiboea": [
+      {
+        "file": "hypomenitis-alphesiboea-61a4cea4.webp",
+        "path": "data/museum_wings/hypomenitis-alphesiboea-61a4cea4.webp",
+        "taxon": "Hypomenitis alphesiboea",
+        "view": "dorsal",
+        "width": 484,
+        "height": 304,
+        "bytes": 6484,
+        "sha256": "61a4cea4ee26d19155601b2e97dcdcdb5ede19a5cf3d0a8837ac0b17d3a913c1",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia andreas": [
+      {
+        "file": "pteronymia-andreas-4d8dc396.webp",
+        "path": "data/museum_wings/pteronymia-andreas-4d8dc396.webp",
+        "taxon": "Pteronymia andreas",
+        "view": "dorsal",
+        "width": 340,
+        "height": 213,
+        "bytes": 5178,
+        "sha256": "4d8dc396b8c4c295334bdb571ed4cf5bf0eacb91d17cc2bb20f6ae8f6bced653",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia avella": [
+      {
+        "file": "ithomia-avella-16107538.webp",
+        "path": "data/museum_wings/ithomia-avella-16107538.webp",
+        "taxon": "Ithomia avella",
+        "view": "dorsal",
+        "width": 489,
+        "height": 308,
+        "bytes": 10548,
+        "sha256": "1610753897dc2f24231944ebd93aaffe19be98e852b78244e0eb3409bc4e51a7",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Megoleria orestilla": [
+      {
+        "file": "megoleria-orestilla-5ab51e43.webp",
+        "path": "data/museum_wings/megoleria-orestilla-5ab51e43.webp",
+        "taxon": "Megoleria orestilla",
+        "view": "dorsal",
+        "width": 560,
+        "height": 360,
+        "bytes": 12920,
+        "sha256": "5ab51e43d5ef00b99799cea60f4e0716d54888db06309a65ef48dc03c4de746a",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria athalina": [
+      {
+        "file": "oleria-athalina-e3b5e693.webp",
+        "path": "data/museum_wings/oleria-athalina-e3b5e693.webp",
+        "taxon": "Oleria athalina",
+        "view": "dorsal",
+        "width": 447,
+        "height": 270,
+        "bytes": 7546,
+        "sha256": "e3b5e6932b79e490ff8c83bc16fb83a0c8785757a91bfca08980c972cca57293",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Veladyris pardalis": [
+      {
+        "file": "veladyris-pardalis-b35ed0a6.webp",
+        "path": "data/museum_wings/veladyris-pardalis-b35ed0a6.webp",
+        "taxon": "Veladyris pardalis",
+        "view": "dorsal",
+        "width": 522,
+        "height": 333,
+        "bytes": 12356,
+        "sha256": "b35ed0a65bba4af4d5a589258f35b226eb3d6774bbc0e1d5464e72608ff3bacc",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia veia": [
+      {
+        "file": "pteronymia-veia-0fd121d1.webp",
+        "path": "data/museum_wings/pteronymia-veia-0fd121d1.webp",
+        "taxon": "Pteronymia veia",
+        "view": "dorsal",
+        "width": 415,
+        "height": 251,
+        "bytes": 6334,
+        "sha256": "0fd121d12f5385676ab90aa7cdd23695bb53009721ca0928480e670e8fa7cb49",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes larilla": [
+      {
+        "file": "napeogenes-larilla-a43f3110.webp",
+        "path": "data/museum_wings/napeogenes-larilla-a43f3110.webp",
+        "taxon": "Napeogenes larilla",
+        "view": "dorsal",
+        "width": 495,
+        "height": 299,
+        "bytes": 8966,
+        "sha256": "a43f31101241356b5b63d6443b3e9afd13c6c9b7f3d423df19c09180ec950bb8",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia oneida": [
+      {
+        "file": "pteronymia-oneida-4babee43.webp",
+        "path": "data/museum_wings/pteronymia-oneida-4babee43.webp",
+        "taxon": "Pteronymia oneida",
+        "view": "dorsal",
+        "width": 452,
+        "height": 280,
+        "bytes": 7834,
+        "sha256": "4babee4399374f025f2035ba6555711b6df86354c00cbd2d60aa635dd14e23de",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Patricia dercyllidas": [
+      {
+        "file": "patricia-dercyllidas-8e2e3726.webp",
+        "path": "data/museum_wings/patricia-dercyllidas-8e2e3726.webp",
+        "taxon": "Patricia dercyllidas",
+        "view": "dorsal",
+        "width": 519,
+        "height": 332,
+        "bytes": 10054,
+        "sha256": "8e2e372607cd1f6bdc8ced14140f049346129eb02d5b0ab647ff8b2bafed01de",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypomenitis ortygia": [
+      {
+        "file": "hypomenitis-ortygia-d61cc7e7.webp",
+        "path": "data/museum_wings/hypomenitis-ortygia-d61cc7e7.webp",
+        "taxon": "Hypomenitis ortygia",
+        "view": "dorsal",
+        "width": 415,
+        "height": 268,
+        "bytes": 7152,
+        "sha256": "d61cc7e760c58b64133f2a882cd321f2341adc4448326e097d8f631593e9ab2f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Velamysta pupilla": [
+      {
+        "file": "velamysta-pupilla-a525a75f.webp",
+        "path": "data/museum_wings/velamysta-pupilla-a525a75f.webp",
+        "taxon": "Velamysta pupilla",
+        "view": "dorsal",
+        "width": 450,
+        "height": 290,
+        "bytes": 7034,
+        "sha256": "a525a75f048eaf8a09a8451f44aa5f72006c9a82a5a9683bbc9cf7a47c885c1c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia ticida": [
+      {
+        "file": "pteronymia-ticida-14c849fd.webp",
+        "path": "data/museum_wings/pteronymia-ticida-14c849fd.webp",
+        "taxon": "Pteronymia ticida",
+        "view": "dorsal",
+        "width": 406,
+        "height": 252,
+        "bytes": 5178,
+        "sha256": "14c849fd2648fdbaa1bd3297404f6c5d759623a4e919cf75d95155bd8093c3a2",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes harbona": [
+      {
+        "file": "napeogenes-harbona-05f09240.webp",
+        "path": "data/museum_wings/napeogenes-harbona-05f09240.webp",
+        "taxon": "Napeogenes harbona",
+        "view": "dorsal",
+        "width": 470,
+        "height": 301,
+        "bytes": 6316,
+        "sha256": "05f092407368a50b87aaf3e9244db81f39c0c73604801e46c1d2ca039ab001f7",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypomenitis oneidodes": [
+      {
+        "file": "hypomenitis-oneidodes-2cb252ba.webp",
+        "path": "data/museum_wings/hypomenitis-oneidodes-2cb252ba.webp",
+        "taxon": "Hypomenitis oneidodes",
+        "view": "dorsal",
+        "width": 442,
+        "height": 298,
+        "bytes": 8670,
+        "sha256": "2cb252ba98086e3eb599d474f4dc64a4573ecaf58e18e20813c9da9496cca23f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria cyrene": [
+      {
+        "file": "oleria-cyrene-98533bf2.webp",
+        "path": "data/museum_wings/oleria-cyrene-98533bf2.webp",
+        "taxon": "Oleria cyrene",
+        "view": "dorsal",
+        "width": 524,
+        "height": 276,
+        "bytes": 12178,
+        "sha256": "98533bf2fc73f9812e33f0058124a2afd861a8ebaacf0d4cd0a73b4c478cddb0",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria baizana": [
+      {
+        "file": "oleria-baizana-2a69e8fe.webp",
+        "path": "data/museum_wings/oleria-baizana-2a69e8fe.webp",
+        "taxon": "Oleria baizana",
+        "view": "dorsal",
+        "width": 481,
+        "height": 277,
+        "bytes": 10068,
+        "sha256": "2a69e8fe750c1d3c6fbd00281d44ef8d7700468caa7c729890ef3637bdf039c4",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypomenitis lydia": [
+      {
+        "file": "hypomenitis-lydia-65250364.webp",
+        "path": "data/museum_wings/hypomenitis-lydia-65250364.webp",
+        "taxon": "Hypomenitis lydia",
+        "view": "dorsal",
+        "width": 453,
+        "height": 308,
+        "bytes": 9388,
+        "sha256": "652503642ddb38801723d06e4fba9e5623272685863a453a91d6904de898e1ec",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria tremona": [
+      {
+        "file": "oleria-tremona-283bfec5.webp",
+        "path": "data/museum_wings/oleria-tremona-283bfec5.webp",
+        "taxon": "Oleria tremona",
+        "view": "dorsal",
+        "width": 377,
+        "height": 238,
+        "bytes": 6560,
+        "sha256": "283bfec5b58be3078fcae8101803c190ef61362dc822db959716c6366bc07029",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypomenitis hermana": [
+      {
+        "file": "hypomenitis-hermana-32890a00.webp",
+        "path": "data/museum_wings/hypomenitis-hermana-32890a00.webp",
+        "taxon": "Hypomenitis hermana",
+        "view": "dorsal",
+        "width": 488,
+        "height": 304,
+        "bytes": 11518,
+        "sha256": "32890a00e4390e3c0edde7100e7317bcbc352a5f4eb2b1f7ddb9902e904199ea",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypoleria alema": [
+      {
+        "file": "hypoleria-alema-60a9e982.webp",
+        "path": "data/museum_wings/hypoleria-alema-60a9e982.webp",
+        "taxon": "Hypoleria alema",
+        "view": "dorsal",
+        "width": 392,
+        "height": 268,
+        "bytes": 8106,
+        "sha256": "60a9e982a03c7168562c954b2b6dab73fea8cdc0068753b3a990e992d234b35c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Melinaea satevis": [
+      {
+        "file": "melinaea-satevis-58dbe1c9.webp",
+        "path": "data/museum_wings/melinaea-satevis-58dbe1c9.webp",
+        "taxon": "Melinaea satevis",
+        "view": "dorsal",
+        "width": 554,
+        "height": 317,
+        "bytes": 13176,
+        "sha256": "58dbe1c96081ffe9da131cacaa25d8ed61e1bd24d464d246b3e6b5bfed25e8a3",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyalyris coeno": [
+      {
+        "file": "hyalyris-coeno-6bb65964.webp",
+        "path": "data/museum_wings/hyalyris-coeno-6bb65964.webp",
+        "taxon": "Hyalyris coeno",
+        "view": "dorsal",
+        "width": 447,
+        "height": 275,
+        "bytes": 9312,
+        "sha256": "6bb65964e5aedcfde12b961a33a8cbefe77c8914aef3d4c744f1705b2b481fc9",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Brevioleria arzalia": [
+      {
+        "file": "brevioleria-arzalia-69346449.webp",
+        "path": "data/museum_wings/brevioleria-arzalia-69346449.webp",
+        "taxon": "Brevioleria arzalia",
+        "view": "dorsal",
+        "width": 414,
+        "height": 257,
+        "bytes": 8944,
+        "sha256": "693464498c7e4f92f5ed8903ed9e5c3ec6df6a0004954f06114b51b14e77a61c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Scada reckia": [
+      {
+        "file": "scada-reckia-36e26975.webp",
+        "path": "data/museum_wings/scada-reckia-36e26975.webp",
+        "taxon": "Scada reckia",
+        "view": "dorsal",
+        "width": 299,
+        "height": 184,
+        "bytes": 4322,
+        "sha256": "36e269753154ede137720e200c2f36992d0b45f23d4233fd7af5879547830108",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia vestilla": [
+      {
+        "file": "pteronymia-vestilla-ccfc20a2.webp",
+        "path": "data/museum_wings/pteronymia-vestilla-ccfc20a2.webp",
+        "taxon": "Pteronymia vestilla",
+        "view": "dorsal",
+        "width": 343,
+        "height": 212,
+        "bytes": 5034,
+        "sha256": "ccfc20a264a3efce021b00e325544daec58f6949fee22f932027dafcc464e9ac",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Godyris dircenna": [
+      {
+        "file": "godyris-dircenna-047443af.webp",
+        "path": "data/museum_wings/godyris-dircenna-047443af.webp",
+        "taxon": "Godyris dircenna",
+        "view": "dorsal",
+        "width": 509,
+        "height": 289,
+        "bytes": 10412,
+        "sha256": "047443af160d33935a12bbef139f25441b3f3b9e0c704bf9ba9ed86bd80d874f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris euclea": [
+      {
+        "file": "hypothyris-euclea-3ce78e61.webp",
+        "path": "data/museum_wings/hypothyris-euclea-3ce78e61.webp",
+        "taxon": "Hypothyris euclea",
+        "view": "dorsal",
+        "width": 459,
+        "height": 291,
+        "bytes": 11906,
+        "sha256": "3ce78e61db9a98d39885febe86b0fade20e7f4bf58df9286171d37a75223592f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Forbestra proceris": [
+      {
+        "file": "forbestra-proceris-7f856b24.webp",
+        "path": "data/museum_wings/forbestra-proceris-7f856b24.webp",
+        "taxon": "Forbestra proceris",
+        "view": "dorsal",
+        "width": 449,
+        "height": 256,
+        "bytes": 8106,
+        "sha256": "7f856b24d5702361da7b0884ced8902054710eaded0d2f484ce24cd844c5aec0",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Forbestra equicola": [
+      {
+        "file": "forbestra-equicola-c4b251be.webp",
+        "path": "data/museum_wings/forbestra-equicola-c4b251be.webp",
+        "taxon": "Forbestra equicola",
+        "view": "dorsal",
+        "width": 560,
+        "height": 360,
+        "bytes": 13304,
+        "sha256": "c4b251be90dcd3082932c664b2b8fe23efb6a5f93eb02890e62ede0b3897d006",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Dircenna loreta": [
+      {
+        "file": "dircenna-loreta-fc4fc6cd.webp",
+        "path": "data/museum_wings/dircenna-loreta-fc4fc6cd.webp",
+        "taxon": "Dircenna loreta",
+        "view": "dorsal",
+        "width": 530,
+        "height": 325,
+        "bytes": 11264,
+        "sha256": "fc4fc6cd0c787df0baf2d47b4092ce0b4ff91ebac815269610eff7f55da8e88e",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypomenitis libethris": [
+      {
+        "file": "hypomenitis-libethris-58dca2f8.webp",
+        "path": "data/museum_wings/hypomenitis-libethris-58dca2f8.webp",
+        "taxon": "Hypomenitis libethris",
+        "view": "dorsal",
+        "width": 444,
+        "height": 241,
+        "bytes": 9472,
+        "sha256": "58dca2f836c2d8bdd102bd8f5e6ec90b9ba2c07ba9ba9a6d0317176fd7e1c3ec",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Dircenna adina": [
+      {
+        "file": "dircenna-adina-3b8429e2.webp",
+        "path": "data/museum_wings/dircenna-adina-3b8429e2.webp",
+        "taxon": "Dircenna adina",
+        "view": "dorsal",
+        "width": 464,
+        "height": 280,
+        "bytes": 8560,
+        "sha256": "3b8429e2a8c5827582a66885a71493b96cf970c1ca526e22b97637e2be02228f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia glauca": [
+      {
+        "file": "pteronymia-glauca-2bab22f6.webp",
+        "path": "data/museum_wings/pteronymia-glauca-2bab22f6.webp",
+        "taxon": "Pteronymia glauca",
+        "view": "dorsal",
+        "width": 307,
+        "height": 214,
+        "bytes": 5864,
+        "sha256": "2bab22f6f06f83e138a4cf754dbdc60bf5e149351c92fe5f2691775fd27376a7",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia alissa": [
+      {
+        "file": "pteronymia-alissa-d5583db6.webp",
+        "path": "data/museum_wings/pteronymia-alissa-d5583db6.webp",
+        "taxon": "Pteronymia alissa",
+        "view": "dorsal",
+        "width": 355,
+        "height": 227,
+        "bytes": 5980,
+        "sha256": "d5583db64b18da038a075dd6bb95bb26beeb24a494c58d91373cd1886e8cef95",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Scada zibia": [
+      {
+        "file": "scada-zibia-c0e3784e.webp",
+        "path": "data/museum_wings/scada-zibia-c0e3784e.webp",
+        "taxon": "Scada zibia",
+        "view": "dorsal",
+        "width": 344,
+        "height": 213,
+        "bytes": 5126,
+        "sha256": "c0e3784e9453ffebe18c0738d16f18517461d501b5fd82770905ef75df373b29",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyposcada schausi": [
+      {
+        "file": "hyposcada-schausi-11ca18b5.webp",
+        "path": "data/museum_wings/hyposcada-schausi-11ca18b5.webp",
+        "taxon": "Hyposcada schausi",
+        "view": "dorsal",
+        "width": 403,
+        "height": 268,
+        "bytes": 7800,
+        "sha256": "11ca18b598487d326c2c6bbfcdf9141ace028c7c459d3cb9a45c854e49b722bd",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris lycaste": [
+      {
+        "file": "hypothyris-lycaste-9aa799e6.webp",
+        "path": "data/museum_wings/hypothyris-lycaste-9aa799e6.webp",
+        "taxon": "Hypothyris lycaste",
+        "view": "dorsal",
+        "width": 471,
+        "height": 273,
+        "bytes": 9994,
+        "sha256": "9aa799e6f813f355cb9acfc534ab5c39dd9556489903c860378a19006d0cec55",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypoleria lavinia": [
+      {
+        "file": "hypoleria-lavinia-8985b8b4.webp",
+        "path": "data/museum_wings/hypoleria-lavinia-8985b8b4.webp",
+        "taxon": "Hypoleria lavinia",
+        "view": "dorsal",
+        "width": 374,
+        "height": 240,
+        "bytes": 5954,
+        "sha256": "8985b8b4fe60bedf4a6979e2ce6ea2d4075b5446a6055e36bcf1804057388a53",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria quadrata": [
+      {
+        "file": "oleria-quadrata-955535e0.webp",
+        "path": "data/museum_wings/oleria-quadrata-955535e0.webp",
+        "taxon": "Oleria quadrata",
+        "view": "dorsal",
+        "width": 309,
+        "height": 212,
+        "bytes": 5486,
+        "sha256": "955535e0d1e849482ede683e1b6022c31bcebe5933c83b9c46982032da383c92",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria fumata": [
+      {
+        "file": "oleria-fumata-caffc752.webp",
+        "path": "data/museum_wings/oleria-fumata-caffc752.webp",
+        "taxon": "Oleria fumata",
+        "view": "dorsal",
+        "width": 374,
+        "height": 220,
+        "bytes": 5888,
+        "sha256": "caffc752ce08d4c92af2fdc5400b41f0d8c388795d25b4d983e7e31a7a31e5c3",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria padilla": [
+      {
+        "file": "oleria-padilla-8f0ceef2.webp",
+        "path": "data/museum_wings/oleria-padilla-8f0ceef2.webp",
+        "taxon": "Oleria padilla",
+        "view": "dorsal",
+        "width": 390,
+        "height": 237,
+        "bytes": 6098,
+        "sha256": "8f0ceef20b47eeaf3b41cdd02411f49c925f84398442c7651e7f15ed28a3e946",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia zerlina": [
+      {
+        "file": "pteronymia-zerlina-2846a6c9.webp",
+        "path": "data/museum_wings/pteronymia-zerlina-2846a6c9.webp",
+        "taxon": "Pteronymia zerlina",
+        "view": "dorsal",
+        "width": 394,
+        "height": 229,
+        "bytes": 6744,
+        "sha256": "2846a6c99b0e95467a450b478da2b3ea26322298d78b9cc85b9fec144eba0412",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia terra": [
+      {
+        "file": "ithomia-terra-e56f4b7b.webp",
+        "path": "data/museum_wings/ithomia-terra-e56f4b7b.webp",
+        "taxon": "Ithomia terra",
+        "view": "dorsal",
+        "width": 328,
+        "height": 230,
+        "bytes": 6246,
+        "sha256": "e56f4b7b4e68915dec4bab856904930c632d38a423d6584c5fba251e0e75e909",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Scada zemira": [
+      {
+        "file": "scada-zemira-1f9700b2.webp",
+        "path": "data/museum_wings/scada-zemira-1f9700b2.webp",
+        "taxon": "Scada zemira",
+        "view": "dorsal",
+        "width": 362,
+        "height": 191,
+        "bytes": 4652,
+        "sha256": "1f9700b2e88523be999bdc31b66f286b7f166a4000935e4208c1a931cfe2936c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypomenitis polissena": [
+      {
+        "file": "hypomenitis-polissena-499b62c8.webp",
+        "path": "data/museum_wings/hypomenitis-polissena-499b62c8.webp",
+        "taxon": "Hypomenitis polissena",
+        "view": "dorsal",
+        "width": 390,
+        "height": 236,
+        "bytes": 7374,
+        "sha256": "499b62c863038cf8355b67444f1da0751e2f1fa45fcbbe68532d8b1733b82b7d",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Callithomia hezia": [
+      {
+        "file": "callithomia-hezia-642c6f3b.webp",
+        "path": "data/museum_wings/callithomia-hezia-642c6f3b.webp",
+        "taxon": "Callithomia hezia",
+        "view": "dorsal",
+        "width": 516,
+        "height": 300,
+        "bytes": 12720,
+        "sha256": "642c6f3bdd5306b9ee020a3cbb4b891674506c191f4724e47a96af50a96ef82a",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Olyras insignis": [
+      {
+        "file": "olyras-insignis-b60507c6.webp",
+        "path": "data/museum_wings/olyras-insignis-b60507c6.webp",
+        "taxon": "Olyras insignis",
+        "view": "dorsal",
+        "width": 560,
+        "height": 353,
+        "bytes": 12576,
+        "sha256": "b60507c6856841840f79b9387a6ce901c85bfc6461c11573097ee067e8ce12fd",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyposcada virginiana": [
+      {
+        "file": "hyposcada-virginiana-6d55ca00.webp",
+        "path": "data/museum_wings/hyposcada-virginiana-6d55ca00.webp",
+        "taxon": "Hyposcada virginiana",
+        "view": "dorsal",
+        "width": 446,
+        "height": 259,
+        "bytes": 7988,
+        "sha256": "6d55ca0075d2b79707376fe444ef53dfbcd3fc774da88f8cea6e76c32bca6a71",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria zelica": [
+      {
+        "file": "oleria-zelica-8780dab1.webp",
+        "path": "data/museum_wings/oleria-zelica-8780dab1.webp",
+        "taxon": "Oleria zelica",
+        "view": "dorsal",
+        "width": 433,
+        "height": 252,
+        "bytes": 7634,
+        "sha256": "8780dab127ef6e4b1aceb923957b9fc1b678e84aa81c4d88aacd0ce5ef7bb41d",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria amalda": [
+      {
+        "file": "oleria-amalda-109410d7.webp",
+        "path": "data/museum_wings/oleria-amalda-109410d7.webp",
+        "taxon": "Oleria amalda",
+        "view": "dorsal",
+        "width": 369,
+        "height": 215,
+        "bytes": 5968,
+        "sha256": "109410d79c19083d923b05de33a22b5864ada0310f47ef644c6548c4f080ff29",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pseudoscada troetschi": [
+      {
+        "file": "pseudoscada-troetschi-dbd0b4e4.webp",
+        "path": "data/museum_wings/pseudoscada-troetschi-dbd0b4e4.webp",
+        "taxon": "Pseudoscada troetschi",
+        "view": "dorsal",
+        "width": 373,
+        "height": 246,
+        "bytes": 6082,
+        "sha256": "dbd0b4e4882f39354152117b1f8b1351cacc9251c4c4d9528e8e6037a623844f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Eutresis hypereia": [
+      {
+        "file": "eutresis-hypereia-e7b2f7d0.webp",
+        "path": "data/museum_wings/eutresis-hypereia-e7b2f7d0.webp",
+        "taxon": "Eutresis hypereia",
+        "view": "dorsal",
+        "width": 560,
+        "height": 331,
+        "bytes": 9514,
+        "sha256": "e7b2f7d00e3094fb17218eef85214453352692ed840a80ae9049041c71d30806",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyalyris ocna": [
+      {
+        "file": "hyalyris-ocna-bac6c1fb.webp",
+        "path": "data/museum_wings/hyalyris-ocna-bac6c1fb.webp",
+        "taxon": "Hyalyris ocna",
+        "view": "dorsal",
+        "width": 467,
+        "height": 261,
+        "bytes": 10928,
+        "sha256": "bac6c1fbbfcb44e7b79d822e7bda830697f38f93c25b18400bee594dae21015c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria ilerdina": [
+      {
+        "file": "oleria-ilerdina-d6bc2de9.webp",
+        "path": "data/museum_wings/oleria-ilerdina-d6bc2de9.webp",
+        "taxon": "Oleria ilerdina",
+        "view": "dorsal",
+        "width": 313,
+        "height": 208,
+        "bytes": 5682,
+        "sha256": "d6bc2de9692d3c93eefb6a92d5c34bef5cb62c626864129f1bd90e57e8262719",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypoleria sarepta": [
+      {
+        "file": "hypoleria-sarepta-29cd1faf.webp",
+        "path": "data/museum_wings/hypoleria-sarepta-29cd1faf.webp",
+        "taxon": "Hypoleria sarepta",
+        "view": "dorsal",
+        "width": 398,
+        "height": 237,
+        "bytes": 6174,
+        "sha256": "29cd1faf356e1f8d93c7b5586df834712e918f7e6b368d5194f11c89794da64b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris anastasia": [
+      {
+        "file": "hypothyris-anastasia-27b306b5.webp",
+        "path": "data/museum_wings/hypothyris-anastasia-27b306b5.webp",
+        "taxon": "Hypothyris anastasia",
+        "view": "dorsal",
+        "width": 475,
+        "height": 306,
+        "bytes": 10484,
+        "sha256": "27b306b595aec72c65aa623662686b9f93122fc529f1d1ae3cd0cb6ecb7c3929",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Methona grandior": [
+      {
+        "file": "methona-grandior-eb4798f0.webp",
+        "path": "data/museum_wings/methona-grandior-eb4798f0.webp",
+        "taxon": "Methona grandior",
+        "view": "dorsal",
+        "width": 560,
+        "height": 319,
+        "bytes": 11796,
+        "sha256": "eb4798f014dfea6948161f30f6d12d233a1a573566031578c45cd2416ffffe8d",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pseudoscada timna": [
+      {
+        "file": "pseudoscada-timna-55c115b1.webp",
+        "path": "data/museum_wings/pseudoscada-timna-55c115b1.webp",
+        "taxon": "Pseudoscada timna",
+        "view": "dorsal",
+        "width": 345,
+        "height": 210,
+        "bytes": 5212,
+        "sha256": "55c115b1181104b49f52d891d4801824838173a9852d2e9a6c31ed35ca850d72",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris semifulva": [
+      {
+        "file": "hypothyris-semifulva-fa1165bc.webp",
+        "path": "data/museum_wings/hypothyris-semifulva-fa1165bc.webp",
+        "taxon": "Hypothyris semifulva",
+        "view": "dorsal",
+        "width": 463,
+        "height": 270,
+        "bytes": 9348,
+        "sha256": "fa1165bc9e875c34db6e72c1994c8fdfc0e888467bdd74639fc475499df8afc7",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Episcada pichita": [
+      {
+        "file": "episcada-pichita-a479e5db.webp",
+        "path": "data/museum_wings/episcada-pichita-a479e5db.webp",
+        "taxon": "Episcada pichita",
+        "view": "dorsal",
+        "width": 354,
+        "height": 211,
+        "bytes": 6016,
+        "sha256": "a479e5db2c0c2d041fc4ca4b601b4917cd6b955ba1cf0d1df2ad2074fbafcb8c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Mechanitis messenoides": [
+      {
+        "file": "mechanitis-messenoides-e5ccfd5d.webp",
+        "path": "data/museum_wings/mechanitis-messenoides-e5ccfd5d.webp",
+        "taxon": "Mechanitis messenoides",
+        "view": "dorsal",
+        "width": 524,
+        "height": 276,
+        "bytes": 10664,
+        "sha256": "e5ccfd5d10751a84124a2d9b0024a09bbcac604f7dd76e7a4f7e63a788fb9274",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia salapia": [
+      {
+        "file": "ithomia-salapia-deacf91e.webp",
+        "path": "data/museum_wings/ithomia-salapia-deacf91e.webp",
+        "taxon": "Ithomia salapia",
+        "view": "dorsal",
+        "width": 394,
+        "height": 230,
+        "bytes": 6902,
+        "sha256": "deacf91e21812ff304f614a86dd50d88f134db992d25e91ef6d3f09e337f267b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Godyris zavaleta": [
+      {
+        "file": "godyris-zavaleta-a886e1d5.webp",
+        "path": "data/museum_wings/godyris-zavaleta-a886e1d5.webp",
+        "taxon": "Godyris zavaleta",
+        "view": "dorsal",
+        "width": 442,
+        "height": 283,
+        "bytes": 11130,
+        "sha256": "a886e1d5e76b173f6d9f0edebe42f4f902eb8c4b670fcb6e2c0cfb58a1e98f51",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris ninonia": [
+      {
+        "file": "hypothyris-ninonia-ae0ed287.webp",
+        "path": "data/museum_wings/hypothyris-ninonia-ae0ed287.webp",
+        "taxon": "Hypothyris ninonia",
+        "view": "dorsal",
+        "width": 480,
+        "height": 286,
+        "bytes": 10514,
+        "sha256": "ae0ed287c4d29808f310ad6c9a1bf9b30c839a28ae6b3111d75972fcd60392b5",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia agnosia": [
+      {
+        "file": "ithomia-agnosia-ff3e2327.webp",
+        "path": "data/museum_wings/ithomia-agnosia-ff3e2327.webp",
+        "taxon": "Ithomia agnosia",
+        "view": "dorsal",
+        "width": 372,
+        "height": 220,
+        "bytes": 5000,
+        "sha256": "ff3e2327fb4c1aace85a6241b0c01a3e5dd3853dd3fddd40f2f1449a0b0d46ea",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Tithorea harmonia": [
+      {
+        "file": "tithorea-harmonia-f21dce19.webp",
+        "path": "data/museum_wings/tithorea-harmonia-f21dce19.webp",
+        "taxon": "Tithorea harmonia",
+        "view": "dorsal",
+        "width": 560,
+        "height": 380,
+        "bytes": 15396,
+        "sha256": "f21dce19675f8f765e0a5c0a2b001e04141e81a53c4277be271cb18c631dc01b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pseudoscada florula": [
+      {
+        "file": "pseudoscada-florula-7d15fec5.webp",
+        "path": "data/museum_wings/pseudoscada-florula-7d15fec5.webp",
+        "taxon": "Pseudoscada florula",
+        "view": "dorsal",
+        "width": 363,
+        "height": 236,
+        "bytes": 7370,
+        "sha256": "7d15fec52ae87fd6276cca8bd2542b39d3a4ad5c1175454a6605ee2432aed05b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria tigilla": [
+      {
+        "file": "oleria-tigilla-a13b286e.webp",
+        "path": "data/museum_wings/oleria-tigilla-a13b286e.webp",
+        "taxon": "Oleria tigilla",
+        "view": "dorsal",
+        "width": 462,
+        "height": 298,
+        "bytes": 9532,
+        "sha256": "a13b286e5ad5dc582e45d9428d3cb34fc53d04aaf0e2d16c99cba09dc0a24ce0",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Brevioleria aelia": [
+      {
+        "file": "brevioleria-aelia-dc27c11d.webp",
+        "path": "data/museum_wings/brevioleria-aelia-dc27c11d.webp",
+        "taxon": "Brevioleria aelia",
+        "view": "dorsal",
+        "width": 360,
+        "height": 233,
+        "bytes": 8030,
+        "sha256": "dc27c11d8136694d4fd9abe0142fa15b386d1bbf5dcd9568bbd007693c20ef47",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria onega": [
+      {
+        "file": "oleria-onega-9ad25bc4.webp",
+        "path": "data/museum_wings/oleria-onega-9ad25bc4.webp",
+        "taxon": "Oleria onega",
+        "view": "dorsal",
+        "width": 398,
+        "height": 247,
+        "bytes": 8958,
+        "sha256": "9ad25bc495de9c4bca341844700a25ea85a59f10fa9a5fd3b9017f20447b8652",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria gunilla": [
+      {
+        "file": "oleria-gunilla-7d6aae24.webp",
+        "path": "data/museum_wings/oleria-gunilla-7d6aae24.webp",
+        "taxon": "Oleria gunilla",
+        "view": "dorsal",
+        "width": 358,
+        "height": 248,
+        "bytes": 7808,
+        "sha256": "7d6aae24738dbae13f0cfb833622021c4292765e5fd90fe0f2064ff586492a6f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyposcada illinissa": [
+      {
+        "file": "hyposcada-illinissa-363e116e.webp",
+        "path": "data/museum_wings/hyposcada-illinissa-363e116e.webp",
+        "taxon": "Hyposcada illinissa",
+        "view": "dorsal",
+        "width": 431,
+        "height": 280,
+        "bytes": 11720,
+        "sha256": "363e116e216a1c32cd9519bb8a2147a3593d1c9d3ba5bb5c9ed65be5d6806a78",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Melinaea mnasias": [
+      {
+        "file": "melinaea-mnasias-afd4f191.webp",
+        "path": "data/museum_wings/melinaea-mnasias-afd4f191.webp",
+        "taxon": "Melinaea mnasias",
+        "view": "dorsal",
+        "width": 560,
+        "height": 326,
+        "bytes": 15950,
+        "sha256": "afd4f1915d06866838425f8700fc31eb27d74d4a23c1e5d29a3a4f65b3bcd88d",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Melinaea isocomma": [
+      {
+        "file": "melinaea-isocomma-1c534d76.webp",
+        "path": "data/museum_wings/melinaea-isocomma-1c534d76.webp",
+        "taxon": "Melinaea isocomma",
+        "view": "dorsal",
+        "width": 560,
+        "height": 310,
+        "bytes": 11316,
+        "sha256": "1c534d76b27fa576d2ba5dba8f28948c7af4efaf1868b2331df9956ed75c752b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris mansuetus": [
+      {
+        "file": "hypothyris-mansuetus-b7b85818.webp",
+        "path": "data/museum_wings/hypothyris-mansuetus-b7b85818.webp",
+        "taxon": "Hypothyris mansuetus",
+        "view": "dorsal",
+        "width": 558,
+        "height": 317,
+        "bytes": 14454,
+        "sha256": "b7b85818cb4c19741fd4d100d722490d6191b1babaed4d59c1a6f48d1c32a7e8",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris moebiusi": [
+      {
+        "file": "hypothyris-moebiusi-45906c7f.webp",
+        "path": "data/museum_wings/hypothyris-moebiusi-45906c7f.webp",
+        "taxon": "Hypothyris moebiusi",
+        "view": "dorsal",
+        "width": 482,
+        "height": 270,
+        "bytes": 11610,
+        "sha256": "45906c7fc4087783e202159cefca4ad47df9adda8e654c8d10f505a95474cec4",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia hyala": [
+      {
+        "file": "ithomia-hyala-c3061611.webp",
+        "path": "data/museum_wings/ithomia-hyala-c3061611.webp",
+        "taxon": "Ithomia hyala",
+        "view": "dorsal",
+        "width": 389,
+        "height": 237,
+        "bytes": 9242,
+        "sha256": "c30616110ef178f7fa0fdaf479942943100778b9db170fa49b43b0997c438a62",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Mechanitis menapis": [
+      {
+        "file": "mechanitis-menapis-32269db1.webp",
+        "path": "data/museum_wings/mechanitis-menapis-32269db1.webp",
+        "taxon": "Mechanitis menapis",
+        "view": "dorsal",
+        "width": 439,
+        "height": 260,
+        "bytes": 10150,
+        "sha256": "32269db1a6833f9e216ff05dfd08fb4b35ef1e66c662acbb5cfdef6694c2ccc5",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia pseudoagalla": [
+      {
+        "file": "ithomia-pseudoagalla-5f78bb56.webp",
+        "path": "data/museum_wings/ithomia-pseudoagalla-5f78bb56.webp",
+        "taxon": "Ithomia pseudoagalla",
+        "view": "dorsal",
+        "width": 336,
+        "height": 219,
+        "bytes": 5288,
+        "sha256": "5f78bb561430e04045b2bf11ed637ec4ceb3d87ba07426fb2fcf4ba6a2e2868a",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pagyris cymothoe": [
+      {
+        "file": "pagyris-cymothoe-67236877.webp",
+        "path": "data/museum_wings/pagyris-cymothoe-67236877.webp",
+        "taxon": "Pagyris cymothoe",
+        "view": "dorsal",
+        "width": 385,
+        "height": 263,
+        "bytes": 8292,
+        "sha256": "672368771ae8eff256b55251aa24f0c838f93b0fba8a209072d0ed56f8671bd2",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Dircenna jemina": [
+      {
+        "file": "dircenna-jemina-427b2ea3.webp",
+        "path": "data/museum_wings/dircenna-jemina-427b2ea3.webp",
+        "taxon": "Dircenna jemina",
+        "view": "dorsal",
+        "width": 455,
+        "height": 282,
+        "bytes": 9678,
+        "sha256": "427b2ea3052bb8b43a137842341c294b2f084f0802b8daab1039f8127f2c9897",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia iphianassa": [
+      {
+        "file": "ithomia-iphianassa-a51cf1a5.webp",
+        "path": "data/museum_wings/ithomia-iphianassa-a51cf1a5.webp",
+        "taxon": "Ithomia iphianassa",
+        "view": "dorsal",
+        "width": 428,
+        "height": 268,
+        "bytes": 9558,
+        "sha256": "a51cf1a536113544241ecf0fdcbc99ed3c64fd1fc3b877fd00c5acf2301dd169",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Aeria eurimedia": [
+      {
+        "file": "aeria-eurimedia-b81ec691.webp",
+        "path": "data/museum_wings/aeria-eurimedia-b81ec691.webp",
+        "taxon": "Aeria eurimedia",
+        "view": "dorsal",
+        "width": 393,
+        "height": 256,
+        "bytes": 9576,
+        "sha256": "b81ec691557cd31451c3b41685986722d166c2f9ab1fcddfabbf2ffe8e201fbc",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia cleora": [
+      {
+        "file": "ithomia-cleora-145e5825.webp",
+        "path": "data/museum_wings/ithomia-cleora-145e5825.webp",
+        "taxon": "Ithomia cleora",
+        "view": "dorsal",
+        "width": 406,
+        "height": 253,
+        "bytes": 9198,
+        "sha256": "145e582545929ea1c7352aced8d8cba235adf8b9cb70df162c7a6465c9775e0b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Heterosais giulia": [
+      {
+        "file": "heterosais-giulia-87992bbf.webp",
+        "path": "data/museum_wings/heterosais-giulia-87992bbf.webp",
+        "taxon": "Heterosais giulia",
+        "view": "dorsal",
+        "width": 449,
+        "height": 272,
+        "bytes": 10572,
+        "sha256": "87992bbf5b6e266168ed2e509cb4bff47d20bccff49558bbe050edc77e928409",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia diasia": [
+      {
+        "file": "ithomia-diasia-ffec2f81.webp",
+        "path": "data/museum_wings/ithomia-diasia-ffec2f81.webp",
+        "taxon": "Ithomia diasia",
+        "view": "dorsal",
+        "width": 374,
+        "height": 259,
+        "bytes": 8436,
+        "sha256": "ffec2f8150a2eb193a605aaae2545325538c83bc4df536701fb78e8f601aaf3c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes inachia": [
+      {
+        "file": "napeogenes-inachia-431129da.webp",
+        "path": "data/museum_wings/napeogenes-inachia-431129da.webp",
+        "taxon": "Napeogenes inachia",
+        "view": "dorsal",
+        "width": 387,
+        "height": 228,
+        "bytes": 5786,
+        "sha256": "431129da812e2104dc856a79d9ad787a651ef8d22e38d9ee4dd7820725e477d5",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia amarilla": [
+      {
+        "file": "ithomia-amarilla-f6121805.webp",
+        "path": "data/museum_wings/ithomia-amarilla-f6121805.webp",
+        "taxon": "Ithomia amarilla",
+        "view": "dorsal",
+        "width": 370,
+        "height": 233,
+        "bytes": 5814,
+        "sha256": "f6121805dffa8a61b2a64d633bdfc14c710d9d48b7f57e7e73edf8986546b98b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Forbestra olivencia": [
+      {
+        "file": "forbestra-olivencia-b42d0271.webp",
+        "path": "data/museum_wings/forbestra-olivencia-b42d0271.webp",
+        "taxon": "Forbestra olivencia",
+        "view": "dorsal",
+        "width": 506,
+        "height": 263,
+        "bytes": 9390,
+        "sha256": "b42d027127d860785a6b8a5e3ab7745b141848075fbc262a948e2e661dc917cf",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Mechanitis mazaeus": [
+      {
+        "file": "mechanitis-mazaeus-152a536f.webp",
+        "path": "data/museum_wings/mechanitis-mazaeus-152a536f.webp",
+        "taxon": "Mechanitis mazaeus",
+        "view": "dorsal",
+        "width": 560,
+        "height": 292,
+        "bytes": 12848,
+        "sha256": "152a536f68714e5325e2ab4822dd128def5c316812d3236d4f4f1f9f3964ad99",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes aethra": [
+      {
+        "file": "napeogenes-aethra-c6cea721.webp",
+        "path": "data/museum_wings/napeogenes-aethra-c6cea721.webp",
+        "taxon": "Napeogenes aethra",
+        "view": "dorsal",
+        "width": 417,
+        "height": 241,
+        "bytes": 8686,
+        "sha256": "c6cea7212120fe836b964f14256514c3b70e1d272785b0a5af0255d0604f0d98",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Methona curvifascia": [
+      {
+        "file": "methona-curvifascia-a037876e.webp",
+        "path": "data/museum_wings/methona-curvifascia-a037876e.webp",
+        "taxon": "Methona curvifascia",
+        "view": "dorsal",
+        "width": 560,
+        "height": 303,
+        "bytes": 13246,
+        "sha256": "a037876e32a5ee12d5680f1d036504d0fa76d039d3927f9641e6bcfe181d3850",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Mechanitis polymnia": [
+      {
+        "file": "mechanitis-polymnia-9d202dcb.webp",
+        "path": "data/museum_wings/mechanitis-polymnia-9d202dcb.webp",
+        "taxon": "Mechanitis polymnia",
+        "view": "dorsal",
+        "width": 450,
+        "height": 269,
+        "bytes": 12946,
+        "sha256": "9d202dcbf19eef40b8a1aa74eae563e789bc5d75e44aa2bc4184357d1c52f649",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Mechanitis lysimnia": [
+      {
+        "file": "mechanitis-lysimnia-eeec12b8.webp",
+        "path": "data/museum_wings/mechanitis-lysimnia-eeec12b8.webp",
+        "taxon": "Mechanitis lysimnia",
+        "view": "dorsal",
+        "width": 496,
+        "height": 266,
+        "bytes": 9966,
+        "sha256": "eeec12b805b10309ff43c93426a551e66249476b19bf71b4b2c890bddc5362c1",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Melinaea menophilus": [
+      {
+        "file": "melinaea-menophilus-ff015cb0.webp",
+        "path": "data/museum_wings/melinaea-menophilus-ff015cb0.webp",
+        "taxon": "Melinaea menophilus",
+        "view": "dorsal",
+        "width": 560,
+        "height": 314,
+        "bytes": 11484,
+        "sha256": "ff015cb02251d03d9ac2f435befbc0fa4a0ed96274b4869c1770521ba05bf3c5",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyalyris lactea": [
+      {
+        "file": "hyalyris-lactea-e2bb3d9a.webp",
+        "path": "data/museum_wings/hyalyris-lactea-e2bb3d9a.webp",
+        "taxon": "Hyalyris lactea",
+        "view": "dorsal",
+        "width": 560,
+        "height": 326,
+        "bytes": 13850,
+        "sha256": "e2bb3d9a43f8bbdc04c5c42806b900c9bda4e60d88fb43347567acf8e0e3421e",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria santineza": [
+      {
+        "file": "oleria-santineza-931ccae9.webp",
+        "path": "data/museum_wings/oleria-santineza-931ccae9.webp",
+        "taxon": "Oleria santineza",
+        "view": "dorsal",
+        "width": 410,
+        "height": 252,
+        "bytes": 7410,
+        "sha256": "931ccae918fb4f15c243f6b6fc752b6c6502956d332deac361673f77744e5ecf",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Godyris panthyale": [
+      {
+        "file": "godyris-panthyale-8cc9494c.webp",
+        "path": "data/museum_wings/godyris-panthyale-8cc9494c.webp",
+        "taxon": "Godyris panthyale",
+        "view": "dorsal",
+        "width": 496,
+        "height": 281,
+        "bytes": 9530,
+        "sha256": "8cc9494c7069a30f11ede62cfbbb8252b2e8373c82948a49aec5cb90cc94eaf4",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria assimilis": [
+      {
+        "file": "oleria-assimilis-5e05eae2.webp",
+        "path": "data/museum_wings/oleria-assimilis-5e05eae2.webp",
+        "taxon": "Oleria assimilis",
+        "view": "dorsal",
+        "width": 398,
+        "height": 263,
+        "bytes": 7454,
+        "sha256": "5e05eae26fee38b6d6bdf1a7a6b1d68e0b4287d41445485b3cb12079264f5021",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyalyris antea": [
+      {
+        "file": "hyalyris-antea-1badbfae.webp",
+        "path": "data/museum_wings/hyalyris-antea-1badbfae.webp",
+        "taxon": "Hyalyris antea",
+        "view": "dorsal",
+        "width": 451,
+        "height": 276,
+        "bytes": 9594,
+        "sha256": "1badbfae955ae6705b25383d3f90d134984b03876f10824def65a8e2a8161e83",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyposcada anchiala": [
+      {
+        "file": "hyposcada-anchiala-31988e6a.webp",
+        "path": "data/museum_wings/hyposcada-anchiala-31988e6a.webp",
+        "taxon": "Hyposcada anchiala",
+        "view": "dorsal",
+        "width": 464,
+        "height": 299,
+        "bytes": 10784,
+        "sha256": "31988e6a0af9cf08aa266e1a7c7cc75eb8c17c8c715e255abf3d7879ea846aa9",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyalenna paradoxa": [
+      {
+        "file": "hyalenna-paradoxa-c60f8ed9.webp",
+        "path": "data/museum_wings/hyalenna-paradoxa-c60f8ed9.webp",
+        "taxon": "Hyalenna paradoxa",
+        "view": "dorsal",
+        "width": 492,
+        "height": 296,
+        "bytes": 8910,
+        "sha256": "c60f8ed96ca381e5344a960f3d890109ac12bf385182ccfcdf900757b6b09d8b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Godyris hewitsoni": [
+      {
+        "file": "godyris-hewitsoni-e8c469c7.webp",
+        "path": "data/museum_wings/godyris-hewitsoni-e8c469c7.webp",
+        "taxon": "Godyris hewitsoni",
+        "view": "dorsal",
+        "width": 514,
+        "height": 326,
+        "bytes": 8564,
+        "sha256": "e8c469c73d1cd2b88d5804eab57d2387edc9a512b7747dd5b8b36aa87182d355",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Greta andromica": [
+      {
+        "file": "greta-andromica-18260d23.webp",
+        "path": "data/museum_wings/greta-andromica-18260d23.webp",
+        "taxon": "Greta andromica",
+        "view": "dorsal",
+        "width": 400,
+        "height": 237,
+        "bytes": 5778,
+        "sha256": "18260d23ea39e9fcf98a15ccabdd3a475beeb57d8ebf22c6e843123077c9d792",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria makrena": [
+      {
+        "file": "oleria-makrena-10435d8f.webp",
+        "path": "data/museum_wings/oleria-makrena-10435d8f.webp",
+        "taxon": "Oleria makrena",
+        "view": "dorsal",
+        "width": 383,
+        "height": 233,
+        "bytes": 5356,
+        "sha256": "10435d8f505b43515ff8e166d21e1c140400e702ccdc8951033acf59a41c420b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes glycera": [
+      {
+        "file": "napeogenes-glycera-dd0ae37d.webp",
+        "path": "data/museum_wings/napeogenes-glycera-dd0ae37d.webp",
+        "taxon": "Napeogenes glycera",
+        "view": "dorsal",
+        "width": 530,
+        "height": 304,
+        "bytes": 7914,
+        "sha256": "dd0ae37d8d990ba105c3352a86a2a5d9a81f2f5e2b3d8c648d2dbeaae743da61",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia alina": [
+      {
+        "file": "pteronymia-alina-3e946e3e.webp",
+        "path": "data/museum_wings/pteronymia-alina-3e946e3e.webp",
+        "taxon": "Pteronymia alina",
+        "view": "dorsal",
+        "width": 399,
+        "height": 260,
+        "bytes": 5760,
+        "sha256": "3e946e3effbee10da4e7c6b1eac1554fbea241eabb224ad6f6e0b53554a51ddf",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia inania": [
+      {
+        "file": "pteronymia-inania-79e1615f.webp",
+        "path": "data/museum_wings/pteronymia-inania-79e1615f.webp",
+        "taxon": "Pteronymia inania",
+        "view": "dorsal",
+        "width": 456,
+        "height": 282,
+        "bytes": 7218,
+        "sha256": "79e1615fe771c607f9b0ed5b7ef21eed6aa278fcd65572256b7f98c42bbb695c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ceratinia neso": [
+      {
+        "file": "ceratinia-neso-d61bdbf9.webp",
+        "path": "data/museum_wings/ceratinia-neso-d61bdbf9.webp",
+        "taxon": "Ceratinia neso",
+        "view": "dorsal",
+        "width": 368,
+        "height": 213,
+        "bytes": 5098,
+        "sha256": "d61bdbf9ee2305598f7c4a9ff423ace00e19f0b055618658416fbeb4794cc823",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Episcada mira": [
+      {
+        "file": "episcada-mira-6953c472.webp",
+        "path": "data/museum_wings/episcada-mira-6953c472.webp",
+        "taxon": "Episcada mira",
+        "view": "dorsal",
+        "width": 369,
+        "height": 209,
+        "bytes": 5056,
+        "sha256": "6953c472d62d0809f0fb5eb5e598bc7a81f9205ffdf34262e7ea83789be70785",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Episcada sulphurea": [
+      {
+        "file": "episcada-sulphurea-9ccf8e86.webp",
+        "path": "data/museum_wings/episcada-sulphurea-9ccf8e86.webp",
+        "taxon": "Episcada sulphurea",
+        "view": "dorsal",
+        "width": 313,
+        "height": 202,
+        "bytes": 5368,
+        "sha256": "9ccf8e86fe6b220bfb967f070aec3394a5916829a7eb5ba3e63c03363872790e",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris cantobrica": [
+      {
+        "file": "hypothyris-cantobrica-7ce9b505.webp",
+        "path": "data/museum_wings/hypothyris-cantobrica-7ce9b505.webp",
+        "taxon": "Hypothyris cantobrica",
+        "view": "dorsal",
+        "width": 374,
+        "height": 257,
+        "bytes": 8028,
+        "sha256": "7ce9b505a8a2dc5dddd839a13c87f1d29520719d3069ae1e4c06457b4c68b433",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes zurippa": [
+      {
+        "file": "napeogenes-zurippa-cced712f.webp",
+        "path": "data/museum_wings/napeogenes-zurippa-cced712f.webp",
+        "taxon": "Napeogenes zurippa",
+        "view": "dorsal",
+        "width": 427,
+        "height": 326,
+        "bytes": 10000,
+        "sha256": "cced712f1b838e34fbb3cdd2eb4b7b2515629b313390796ff734198e2cee44df",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris fluonia": [
+      {
+        "file": "hypothyris-fluonia-44f99152.webp",
+        "path": "data/museum_wings/hypothyris-fluonia-44f99152.webp",
+        "taxon": "Hypothyris fluonia",
+        "view": "dorsal",
+        "width": 400,
+        "height": 235,
+        "bytes": 8464,
+        "sha256": "44f99152d4e472fc4b84e03282fb181afa0e42ba126efb36eaf1b1f8f4375ed6",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Sais rosalia": [
+      {
+        "file": "sais-rosalia-295ca9dd.webp",
+        "path": "data/museum_wings/sais-rosalia-295ca9dd.webp",
+        "taxon": "Sais rosalia",
+        "view": "dorsal",
+        "width": 515,
+        "height": 324,
+        "bytes": 12262,
+        "sha256": "295ca9ddbe69e6b2dbc1d029f5e599d35554d5d4c16102bdd202eb5935cdd1bf",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Mcclungia cymo": [
+      {
+        "file": "mcclungia-cymo-9f9b5fd9.webp",
+        "path": "data/museum_wings/mcclungia-cymo-9f9b5fd9.webp",
+        "taxon": "Mcclungia cymo",
+        "view": "dorsal",
+        "width": 372,
+        "height": 234,
+        "bytes": 7830,
+        "sha256": "9f9b5fd9e249bd6c2639ace1f60cc17e5cf93eb148b3144c586409b078cb8dcd",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hyalyris oulita": [
+      {
+        "file": "hyalyris-oulita-4b5c626f.webp",
+        "path": "data/museum_wings/hyalyris-oulita-4b5c626f.webp",
+        "taxon": "Hyalyris oulita",
+        "view": "dorsal",
+        "width": 425,
+        "height": 316,
+        "bytes": 7228,
+        "sha256": "4b5c626f3e506e89c63404a5ccb3e21432461e4bb5e14316929105b2c42d6408",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Callithomia alexirrhoe": [
+      {
+        "file": "callithomia-alexirrhoe-138ddcec.webp",
+        "path": "data/museum_wings/callithomia-alexirrhoe-138ddcec.webp",
+        "taxon": "Callithomia alexirrhoe",
+        "view": "dorsal",
+        "width": 452,
+        "height": 303,
+        "bytes": 8694,
+        "sha256": "138ddcec140dbf39b93261f8e6e0eea18657680a67874210b240e2a2db509309",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia sao": [
+      {
+        "file": "pteronymia-sao-2e8ffbe6.webp",
+        "path": "data/museum_wings/pteronymia-sao-2e8ffbe6.webp",
+        "taxon": "Pteronymia sao",
+        "view": "dorsal",
+        "width": 401,
+        "height": 305,
+        "bytes": 8524,
+        "sha256": "2e8ffbe63485965377d08b15b32a3d48290f6cdaba8c69af8fc112d2e7d0a454",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypoleria aureliana": [
+      {
+        "file": "hypoleria-aureliana-5ffb07b5.webp",
+        "path": "data/museum_wings/hypoleria-aureliana-5ffb07b5.webp",
+        "taxon": "Hypoleria aureliana",
+        "view": "dorsal",
+        "width": 447,
+        "height": 330,
+        "bytes": 9742,
+        "sha256": "5ffb07b57fb5c9e1b4473226a96ddb1b6258f85d7b42417c463e9a93cf811ee3",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes pharo": [
+      {
+        "file": "napeogenes-pharo-e0b75120.webp",
+        "path": "data/museum_wings/napeogenes-pharo-e0b75120.webp",
+        "taxon": "Napeogenes pharo",
+        "view": "dorsal",
+        "width": 384,
+        "height": 254,
+        "bytes": 6574,
+        "sha256": "e0b751203675e327524a9c21d5039d55f0773fc576f950687ae88e583ac28d32",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Melinaea ludovica": [
+      {
+        "file": "melinaea-ludovica-72520361.webp",
+        "path": "data/museum_wings/melinaea-ludovica-72520361.webp",
+        "taxon": "Melinaea ludovica",
+        "view": "dorsal",
+        "width": 560,
+        "height": 302,
+        "bytes": 9566,
+        "sha256": "72520361905728051562b409db2823c36981096ebe80037403199d0e25de54de",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Brevioleria seba": [
+      {
+        "file": "brevioleria-seba-052d6e25.webp",
+        "path": "data/museum_wings/brevioleria-seba-052d6e25.webp",
+        "taxon": "Brevioleria seba",
+        "view": "dorsal",
+        "width": 442,
+        "height": 357,
+        "bytes": 18906,
+        "sha256": "052d6e25039739151bf39a7d9f8c5efb7c851a2379f1922b53ede09d81a59f4f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypoleria xenophis": [
+      {
+        "file": "hypoleria-xenophis-dd4c49a8.webp",
+        "path": "data/museum_wings/hypoleria-xenophis-dd4c49a8.webp",
+        "taxon": "Hypoleria xenophis",
+        "view": "dorsal",
+        "width": 454,
+        "height": 272,
+        "bytes": 7594,
+        "sha256": "dd4c49a87862e2e81170cc4b3b3f93d99b9e9dedea951680e27598c841dfb58c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia forsteri": [
+      {
+        "file": "pteronymia-forsteri-7a3af682.webp",
+        "path": "data/museum_wings/pteronymia-forsteri-7a3af682.webp",
+        "taxon": "Pteronymia forsteri",
+        "view": "dorsal",
+        "width": 326,
+        "height": 239,
+        "bytes": 5340,
+        "sha256": "7a3af682a2f48c353cd357669f77da3ed5dd5416360a64cb630cb5715946505f",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ceratinia poecila": [
+      {
+        "file": "ceratinia-poecila-62fdf6c0.webp",
+        "path": "data/museum_wings/ceratinia-poecila-62fdf6c0.webp",
+        "taxon": "Ceratinia poecila",
+        "view": "dorsal",
+        "width": 401,
+        "height": 274,
+        "bytes": 11186,
+        "sha256": "62fdf6c056d07ebf5e7a3a6a5cda85826083ef91b3abcacb2674560023bf4ab5",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Athesis acrisione": [
+      {
+        "file": "athesis-acrisione-4a0a48e0.webp",
+        "path": "data/museum_wings/athesis-acrisione-4a0a48e0.webp",
+        "taxon": "Athesis acrisione",
+        "view": "dorsal",
+        "width": 560,
+        "height": 398,
+        "bytes": 16260,
+        "sha256": "4a0a48e0c7f2efeb0528f59b2a2602c072b19c5ee0bc11ab3d709c34aca13832",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia primula": [
+      {
+        "file": "pteronymia-primula-1abb3ae9.webp",
+        "path": "data/museum_wings/pteronymia-primula-1abb3ae9.webp",
+        "taxon": "Pteronymia primula",
+        "view": "dorsal",
+        "width": 367,
+        "height": 265,
+        "bytes": 9264,
+        "sha256": "1abb3ae992be923a6d75b0dbfbd0e558aace441d66f7c6b10bfe96c08c3032f1",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Melinaea mothone": [
+      {
+        "file": "melinaea-mothone-8615fddb.webp",
+        "path": "data/museum_wings/melinaea-mothone-8615fddb.webp",
+        "taxon": "Melinaea mothone",
+        "view": "dorsal",
+        "width": 560,
+        "height": 382,
+        "bytes": 13834,
+        "sha256": "8615fddb32af68d655ed6ead35b80f90ab89a0ba0751dec96b366a04fff1b9e2",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypothyris mamercus": [
+      {
+        "file": "hypothyris-mamercus-0dc7fd01.webp",
+        "path": "data/museum_wings/hypothyris-mamercus-0dc7fd01.webp",
+        "taxon": "Hypothyris mamercus",
+        "view": "dorsal",
+        "width": 451,
+        "height": 319,
+        "bytes": 12966,
+        "sha256": "0dc7fd016e7c945ef25ed4e12eae6d9518de5029a1655c8fa410b5127840f6dd",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia lichyi": [
+      {
+        "file": "ithomia-lichyi-111a912c.webp",
+        "path": "data/museum_wings/ithomia-lichyi-111a912c.webp",
+        "taxon": "Ithomia lichyi",
+        "view": "dorsal",
+        "width": 427,
+        "height": 295,
+        "bytes": 8582,
+        "sha256": "111a912ca4f211774345bb433099d1c4971919137e228f0bfd9913397a78a741",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Hypoleria adasa": [
+      {
+        "file": "hypoleria-adasa-de20a25f.webp",
+        "path": "data/museum_wings/hypoleria-adasa-de20a25f.webp",
+        "taxon": "Hypoleria adasa",
+        "view": "dorsal",
+        "width": 442,
+        "height": 329,
+        "bytes": 12008,
+        "sha256": "de20a25fb97058e37d6b25fe416344c2b56868703d41811fb5076ba5f7391674",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Oleria victorine": [
+      {
+        "file": "oleria-victorine-60bbb13a.webp",
+        "path": "data/museum_wings/oleria-victorine-60bbb13a.webp",
+        "taxon": "Oleria victorine",
+        "view": "dorsal",
+        "width": 472,
+        "height": 353,
+        "bytes": 8492,
+        "sha256": "60bbb13aafebb495ec39cfc677b47af59ad6dc27d180d732d05f2dec644d9d71",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Napeogenes cranto": [
+      {
+        "file": "napeogenes-cranto-1559f5e8.webp",
+        "path": "data/museum_wings/napeogenes-cranto-1559f5e8.webp",
+        "taxon": "Napeogenes cranto",
+        "view": "dorsal",
+        "width": 560,
+        "height": 306,
+        "bytes": 8322,
+        "sha256": "1559f5e8c45bb872ca39736a5d21f7d6edb374e0b1be9a53dc57647d8792d605",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia simplex": [
+      {
+        "file": "pteronymia-simplex-9ec95545.webp",
+        "path": "data/museum_wings/pteronymia-simplex-9ec95545.webp",
+        "taxon": "Pteronymia simplex",
+        "view": "dorsal",
+        "width": 560,
+        "height": 362,
+        "bytes": 12672,
+        "sha256": "9ec95545c2541d7e1895189d726fad330a55fb7fbc17abb9fe893fd7f17c851c",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Episcada salvinia": [
+      {
+        "file": "episcada-salvinia-428636b2.webp",
+        "path": "data/museum_wings/episcada-salvinia-428636b2.webp",
+        "taxon": "Episcada salvinia",
+        "view": "dorsal",
+        "width": 560,
+        "height": 285,
+        "bytes": 9208,
+        "sha256": "428636b23ffa7934ae420efc8b79df850d959ae5a799df87032c2ed392a710eb",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Ithomia xenos": [
+      {
+        "file": "ithomia-xenos-d8ce5520.webp",
+        "path": "data/museum_wings/ithomia-xenos-d8ce5520.webp",
+        "taxon": "Ithomia xenos",
+        "view": "dorsal",
+        "width": 560,
+        "height": 331,
+        "bytes": 9304,
+        "sha256": "d8ce5520b12033051f1af755401a3a0fa0c0a4383a1477ccacaa19d1874a570e",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ],
+    "Pteronymia donella": [
+      {
+        "file": "pteronymia-donella-cb7f45fd.webp",
+        "path": "data/museum_wings/pteronymia-donella-cb7f45fd.webp",
+        "taxon": "Pteronymia donella",
+        "view": "dorsal",
+        "width": 560,
+        "height": 333,
+        "bytes": 8276,
+        "sha256": "cb7f45fdc43039b40884c9eee727c2d1bcb7a20481915468211d46b30bc8b79b",
+        "credit": "Ikiam / Wellcome Sanger Institute"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+/* Lepidoptera ID — Design Tokens, Morpho archival cobalt-blue palette (Light & Dark WCAG-verified sRGB)
+ * Paired with the Greta oto (Glasswing) app icon.
+ * Exact 17-token palette, 5-step type scale, strict spacing/radius scale, and shell dimensions
+ * from DESIGN_SPEC.md. Tested programmatically in tests/unit/contrastTokens.test.ts.
+ */
+
+:root,
+[data-theme='light'] {
+  /* Palette (17 opaque sRGB tokens) */
+  --bg-canvas: #FAF8F3;
+  --bg-surface: #FFFFFF;
+  --bg-recessed: #EFECE4;
+  --bg-warn-tint: #FBF1DC;
+  --ink-primary: #1C1B1A;
+  --ink-secondary: #45423D;
+  --ink-muted: #625E57;
+  --border-subtle: #827D73;
+  --border-control: #6B665D;
+  --accent-primary: #0C4AA3;
+  --accent-primary-ink: #FFFFFF;
+  --accent-warm: #794D01;
+  --semantic-ok: #316F2B;
+  --semantic-warn: #804301;
+  --semantic-guide: #712A76;
+  --semantic-danger: #88091D;
+  --focus-ring: #AD4216;
+
+  /* Modal backdrop, and the 3px line under a selected tab or choice (repeated per theme so nested themes resolve it) */
+  --scrim: rgba(20, 20, 19, 0.72);
+  --selected-bar: inset 0 -3px 0 0 var(--accent-primary);
+
+  /* Typography: native system sans/mono with tabular numerals (Fira optional when installed locally; zero offline font bloat) */
+  --font-sans: 'Fira Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'Fira Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* 5-step type scale (16px root, in rem) */
+  --text-meta: 0.8125rem;
+  --lh-meta: 1.125rem;
+  --text-control: 0.9375rem;
+  --lh-control: 1.25rem;
+  --text-body: 1rem;
+  --lh-body: 1.5rem;
+  --text-section: 1.25rem;
+  --lh-section: 1.625rem;
+  --text-title: 1.75rem;
+  --lh-title: 2.125rem;
+
+  /* Strict spacing scale (px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Strict radius scale (px) */
+  --radius-tag: 4px;
+  --radius-control: 6px;
+  --radius-card: 8px;
+  --radius-dialog: 12px;
+  --radius-pill: 24px;
+
+  /* Shell & touch dimensions */
+  --header-height-desktop: 56px;
+  --header-height-phone: 52px;
+  --bottom-nav-height: 60px;
+  --touch-target: 44px;
+  --content-max-width: 1440px;
+  --gutter-desktop: 24px;
+  --gutter-tablet: 20px;
+  --gutter-phone: 12px;
+  --motion-fast: 120ms;
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #141413;
+  --bg-surface: #22211F;
+  --bg-recessed: #1A1918;
+  --bg-warn-tint: #33270F;
+  --ink-primary: #F2EFE9;
+  --ink-secondary: #D3CEC5;
+  --ink-muted: #AEA89D;
+  --border-subtle: #7B766C;
+  --border-control: #969084;
+  --accent-primary: #88B2F4;
+  --accent-primary-ink: #141413;
+  --accent-warm: #E8B36F;
+  --semantic-ok: #9DDF95;
+  --semantic-warn: #F3AC75;
+  --semantic-guide: #DAA0DD;
+  --semantic-danger: #EC7B79;
+  --focus-ring: #FBA587;
+
+  --selected-bar: inset 0 -3px 0 0 var(--accent-primary);
+}

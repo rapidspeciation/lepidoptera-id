@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Lepidoptera ID</title>
+    <meta
+      name="description"
+      content="Offline-first Neotropical butterfly and moth identification with local AI models, museum and field comparisons, and bilingual Confirmar visual field guides."
+    />
+    <meta name="theme-color" content="#FAF8F3" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Lepidoptera ID" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="./icons/favicon-48.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <script>
+      (function () {
+        try {
+          var THEME_KEY = 'lep-id:theme';
+          var LOCALE_KEY = 'lep-id:locale';
+          var savedTheme = localStorage.getItem(THEME_KEY) || 'system';
+          var prefersDark =
+            typeof window.matchMedia === 'function' &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var resolvedTheme =
+            savedTheme === 'dark' || savedTheme === 'light'
+              ? savedTheme
+              : prefersDark
+                ? 'dark'
+                : 'light';
+          var root = document.documentElement;
+          root.setAttribute('data-theme', resolvedTheme);
+          root.setAttribute('data-theme-pref', savedTheme);
+          root.style.colorScheme = resolvedTheme;
+          var metaTheme = document.querySelector('meta[name="theme-color"]');
+          if (metaTheme) {
+            metaTheme.setAttribute('content', resolvedTheme === 'dark' ? '#141413' : '#FAF8F3');
+          }
+          var savedLocale = localStorage.getItem(LOCALE_KEY);
+          var navLang = (navigator.language || 'en').toLowerCase();
+          var locale =
+            savedLocale === 'es' || savedLocale === 'en'
+              ? savedLocale
+              : navLang.indexOf('es') === 0
+                ? 'es'
+                : 'en';
+          root.lang = locale;
+        } catch (_e) {
+          /* ignore storage access failures in private browsing */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

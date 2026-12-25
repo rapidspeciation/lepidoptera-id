@@ -1,0 +1,31 @@
+{
+  "schema": "lepidoptera-id-confirmar-field-notes/1",
+  "source": "PILOT10_RESULTS.md",
+  "notes": {
+    "p01_east_napo": {
+      "severity": "caution",
+      "en": "Field-audit caution: upperside-only photos are not enough to confirm this pair from the card — Step 1 requires the underside hindwing front edge, and Step 2 warns against using the upperside hindwing base alone.",
+      "es": "Aviso de auditoría de campo: una foto solo del anverso no basta para confirmar este par con la guía — el Paso 1 requiere el borde anterior del reverso del ala posterior, y el Paso 2 advierte no usar la base dorsal por sí sola."
+    },
+    "w7_21": {
+      "severity": "caution",
+      "en": "Field-audit caution: this guide covers upperside wing marks only. Closed-wing (underside-only) roosting photos cannot be confirmed from this plate alone.",
+      "es": "Aviso de auditoría de campo: esta guía cubre solo rasgos del anverso. Las fotos en reposo con alas cerradas (solo reverso) no pueden confirmarse únicamente con esta lámina."
+    },
+    "w3b_12": {
+      "severity": "caution",
+      "en": "Field-audit caution: Step 1B illustrates an eastern Adelpha zina without a white hindwing spot; western-slope Ecuador A. zina can retain a white hindwing spot, so also check the broad unnotched forewing orange band and absence of separate subapical spots.",
+      "es": "Aviso de auditoría de campo: el Paso 1B muestra un Adelpha zina oriental sin mancha blanca en el ala posterior; en la vertiente occidental de Ecuador A. zina puede conservar una mancha blanca, por lo que conviene verificar la banda naranja ancha sin muesca y la ausencia de puntos subapicales separados."
+    },
+    "w6_06": {
+      "severity": "caution",
+      "en": "Field-audit caution: yellow-tinted Ithomia salapia derasa morphs can show crisp white apical dots resembling Napeogenes inachia; rely on the open translucent lower-outer forewing corner rather than apical dots alone, noting that perched closed wings can partially overlap this corner.",
+      "es": "Aviso de auditoría de campo: los morfos amarillentos de Ithomia salapia derasa pueden mostrar puntos apicales blancos nítidos parecidos a Napeogenes inachia; apóyese en la esquina inferior externa abierta y translúcida del ala anterior más que en los puntos apicales, considerando que las alas cerradas en reposo pueden solapar parcialmente esa zona."
+    },
+    "w6_01": {
+      "severity": "info",
+      "en": "Field-audit note: this plate shows detached museum wings only. On whole live butterflies, bright yellow/pale antennae (Melinaea) versus solid black antennae (Heliconius) are a verified field cue outside the wing plate.",
+      "es": "Nota de auditoría de campo: esta lámina muestra solo alas desprendidas de museo. En mariposas vivas completas, las antenas amarillas o pálidas (Melinaea) frente a las antenas negras sólidas (Heliconius) son un rasgo de campo verificado fuera de la lámina alar."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+Lepidoptera ID — Third-Party Software, Models & Media Licenses
+==============================================================
+
+Application Source Code
+-----------------------
+Lepidoptera ID application source code is licensed under the MIT License (see LICENSE).
+
+Open-Source Runtime Dependencies
+--------------------------------
+- Vue 3 (vue)                     MIT License      https://vuejs.org
+- Lucide Icons (lucide-vue-next)  ISC License      https://lucide.dev
+- ONNX Runtime Web                MIT License      https://onnxruntime.ai
+- Leaflet                         BSD 2-Clause     https://leafletjs.com
+- Vite                            MIT License      https://vite.dev
+
+AI Models & Mandatory Notices
+-----------------------------
+Built with DINOv3.
+
+The optional downloadable offline Full + Immature identification pack
+(w1d_pre384_fp16.onnx and head_slot1_v3_26_mmi.onnx) combines BioCLIP 2.5, DINOv2, and
+fine-tuned representations derived from Meta DINOv3 (vit_small_patch16_dinov3.lvd1689m),
+licensed under the Meta DINOv3 License. The complete Meta DINOv3 License text is included
+alongside this application at licenses/DINOv3-LICENSE.txt
+(upstream: https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md).
+
+The optional online server endpoint (3m pipeline) uses BioCLIP 2.5 + DINOv2
+(BioCLIP 2.5-H, DINOv2-S/14, and DINOv2-L/14-reg4 LoRA; no Meta DINOv3 weights).
+
+Built with DINOv3. El paquete opcional sin conexión Completo + Inmaduros incorpora
+representaciones ajustadas derivadas de Meta DINOv3 junto con BioCLIP 2.5 y DINOv2
+(bajo la licencia de Meta DINOv3, texto completo en licenses/DINOv3-LICENSE.txt).
+El servidor en línea (modelo 3m) usa BioCLIP 2.5 + DINOv2.
+
+Additional model components:
+- BioCLIP 2.5-H visual encoder: MIT License (https://huggingface.co/imageomics/bioclip-2.5-vith14)
+- DINOv2 (vit_small_patch14_reg4_dinov2 / vit_large_patch14_reg4_dinov2): Apache-2.0 License
+- Fine-tuned classification heads & student weights: CC BY-NC 4.0 (non-commercial academic/research)
+- Wing detector (wing_seg_s2.onnx): trained using Ultralytics YOLO (AGPL-3.0 training framework;
+  ONNX inference weights hosted separately on Hugging Face, never bundled in app code)
+
+Media, Geographic & Taxonomic Data
+----------------------------------
+- Museum wing crops (154 pre-cropped wing images): Ikiam / Wellcome Sanger Institute.
+- Confirmar bilingual visual field guides (91 guides, 369 step panels): Ikiam / Wellcome Sanger
+  Institute unlocked museum plates and derivative-safe CC-BY / CC-BY-SA iNaturalist field photos
+  with creator and license credits at the foot of every guide.
+- Field reference photos: loaded directly from iNaturalist Open Data S3 / iNaturalist API
+  (Creative Commons / Public Domain with per-photo creator, license, and observation links;
+  zero raw third-party JPEGs committed in this repository).
+- GBIF geographic prior & live specimen fallback: GBIF occurrence records (https://www.gbif.org).
+- Map tiles (loaded on demand when online): OpenStreetMap / CARTO basemaps (© OpenStreetMap
+  contributors, ODbL).
+- App icon: Greta oto, an original vector drawing based on an iNaturalist photo, CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/): photo 26210878 by Roger Rittmaster
+  (https://www.inaturalist.org/observations/17276688). Colors and background were changed.
