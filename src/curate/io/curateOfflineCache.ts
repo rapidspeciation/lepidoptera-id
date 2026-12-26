@@ -37,7 +37,13 @@ export function createCurateOfflineCache(opts: {
 
   async function installed(): Promise<InstalledManifest | null> {
     const hit = await (await open()).match(at(INSTALLED_PATH))
-    return hit ? ((await hit.json()) as InstalledManifest) : null
+    if (!hit) return null
+    try {
+      const parsed = (await hit.json()) as InstalledManifest | null
+      return parsed && Array.isArray(parsed.files) ? parsed : null
+    } catch {
+      return null
+    }
   }
 
   async function sync(): Promise<CurateOfflineState> {

@@ -128,9 +128,9 @@ export function createOfflineEngine(opts: OfflineEngineOptions = {}) {
   const activeModelDownloads = new Set<string>()
 
   async function readStored(): Promise<StoredManifest | null> {
-    const cache = await openPackCache()
-    const res = await cache.match(at('models/stored.json'))
-    return res ? ((await res.json()) as StoredManifest) : null
+    const res = await (await openPackCache()).match(at('models/stored.json'))
+    const doc = res ? ((await res.json().catch(() => null)) as StoredManifest | null) : null
+    return doc?.files && typeof doc.files === 'object' ? doc : null
   }
 
   async function writeStored(cache: Cache, manifest: StoredManifest): Promise<void> {
@@ -585,6 +585,7 @@ export function createOfflineEngine(opts: OfflineEngineOptions = {}) {
   async function cleanupUncommittedModel(kind: string): Promise<void> {
     const cache = await openPackCache()
     const stored = await readStored()
+    if (!stored && (await cache.match(at('models/stored.json')))) return
     const committed = stored?.files ?? {}
     const held = rolesHeldByOthers(kind, committed, activeModelDownloads, stored?.packs)
 

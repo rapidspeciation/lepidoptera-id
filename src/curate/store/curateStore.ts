@@ -330,10 +330,18 @@ export function createCurateStore(db: CurateDb = createCurateDb(), parts: { pack
 
   async function imageOf(r: SpecimenRecord, file: File, edge: number) {
     const p = await decodePhoto(file, r.kind)
-    const canvas = drawUpright(p, edge)
-    p.bitmap.close()
-    const { width, height, data } = canvas.getContext('2d')!.getImageData(0, 0, canvas.width, canvas.height)
-    return { width, height, data }
+    let canvas: HTMLCanvasElement | null = null
+    try {
+      canvas = drawUpright(p, edge)
+      const { width, height, data } = canvas.getContext('2d')!.getImageData(0, 0, canvas.width, canvas.height)
+      return { width, height, data }
+    } finally {
+      if (canvas) {
+        canvas.width = 0
+        canvas.height = 0
+      }
+      p.bitmap.close()
+    }
   }
 
   let labelTables: Promise<LabelTables & { museums: MuseumTable | null }> | null = null
@@ -1083,7 +1091,14 @@ export function createCurateStore(db: CurateDb = createCurateDb(), parts: { pack
   const bakeable = computed(() => records.value.filter((r) => r.rotation && files.has(r.id) && !r.problem && (r.exportOnlyRotation || session.value?.mode !== 'handle')))
   async function turnedCopy(r: SpecimenRecord): Promise<Blob> {
     const p = await decodePhoto(files.get(r.id)!, r.kind)
-    try { return await toJpeg(drawTurned(p, r.rotation), 0.95) } finally { p.bitmap.close() }
+    let canvas: HTMLCanvasElement | null = null
+    try {
+      canvas = drawTurned(p, r.rotation)
+      return await toJpeg(canvas, 0.95)
+    } finally {
+      if (canvas) { canvas.width = 0; canvas.height = 0 }
+      p.bitmap.close()
+    }
   }
   const turnedPath = (path: string) => { const { dir, stem, ext } = splitPath(path); return `rotated/${dir}${stem}${/^\.jpe?g$/i.test(ext) ? ext : `${ext.replace('.', '_')}.jpg`}` }
   /** Writes turned copies below `exports/rotated/`. The originals stay as they are. */
@@ -1137,14 +1152,18 @@ export function createCurateStore(db: CurateDb = createCurateDb(), parts: { pack
   const derivables = computed(() => ({ color: derivable('color').length, masks: derivable('masks').length }))
   async function derivedFiles(kind: Derivative, r: SpecimenRecord): Promise<{ path: string; blob: Blob }[]> {
     const p = await decodePhoto(files.get(r.id)!, r.kind)
+    let canvas: HTMLCanvasElement | null = null
     try {
-      const canvas = drawTurned(p, r.rotation)
+      canvas = drawTurned(p, r.rotation)
       const { dir, stem, ext } = splitPath(currentPath(r))
       const base = `${dir}${stem}${/^\.jpe?g$/i.test(ext) ? '' : ext.replace('.', '_')}`
       if (kind === 'color') return [{ path: `color_calibrated/${base}.jpg`, blob: await calibratedJpeg(canvas, lutsFromWire((r.colorCard as ColorCard).wire)!) }]
       const { overlay, mask } = await wingMaskFiles(canvas, r.attributes!.wings, r.rotation)
       return [{ path: `wing_masks/${base}_mask.png`, blob: mask }, { path: `wing_masks/${base}_overlay.jpg`, blob: overlay }]
-    } finally { p.bitmap.close() }
+    } finally {
+      if (canvas) { canvas.width = 0; canvas.height = 0 }
+      p.bitmap.close()
+    }
   }
   /** New files below `exports/`. The originals are only read. */
   const exportDerived = (kind: Derivative) => change('export', async (m, step) => {

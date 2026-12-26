@@ -158,24 +158,25 @@ export function isReprocessable(
   return dOld !== null && dNew !== null && dOld < dNew
 }
 
+const sortNewest = (items: HistoryEntry[]) =>
+  items.sort((a, b) => (b.at > a.at ? 1 : b.at < a.at ? -1 : 0))
+
 export function createMemoryHistoryStore(maxEntries = HISTORY_MAX): HistoryStoreApi {
   const map = new Map<string, HistoryEntry>()
-  const sortNewest = () =>
-    [...map.values()].sort((a, b) => (b.at > a.at ? 1 : b.at < a.at ? -1 : 0))
+  const list = () => sortNewest([...map.values()])
 
   return {
     degradedToMemory: true,
     async list() {
-      return sortNewest()
+      return list()
     },
     async get(id) {
       return map.get(id) ?? null
     },
     async save(entry) {
       map.set(entry.id, entry)
-      const ordered = sortNewest()
       const evictedIds: string[] = []
-      for (const extra of ordered.slice(maxEntries)) {
+      for (const extra of list().slice(maxEntries)) {
         map.delete(extra.id)
         evictedIds.push(extra.id)
       }
@@ -228,32 +229,21 @@ export function getHistoryStore(maxEntries = HISTORY_MAX): Promise<HistoryStoreA
       }
     }
 
-    const sortNewest = (items: HistoryEntry[]) =>
-      items.sort((a, b) => (b.at > a.at ? 1 : b.at < a.at ? -1 : 0))
+    const all = async () => sortNewest((await run('readonly', (s) => s.getAll())) as HistoryEntry[])
 
     return {
       degradedToMemory: false,
       async list() {
-        try {
-          const all = (await run('readonly', (s) => s.getAll())) as HistoryEntry[]
-          return sortNewest(all)
-        } catch {
-          return memFallback.list()
-        }
+        return all().catch(() => memFallback.list())
       },
       async get(id) {
-        try {
-          return ((await run('readonly', (s) => s.get(id))) as HistoryEntry | undefined) ?? null
-        } catch {
-          return memFallback.get(id)
-        }
+        return run('readonly', (s) => s.get(id)).then((x) => (x as HistoryEntry | undefined) ?? null, () => memFallback.get(id))
       },
       async save(entry) {
         try {
           await run('readwrite', (s) => s.put(entry))
-          const all = sortNewest((await run('readonly', (s) => s.getAll())) as HistoryEntry[])
           const evictedIds: string[] = []
-          for (const extra of all.slice(maxEntries)) {
+          for (const extra of (await all()).slice(maxEntries)) {
             await run('readwrite', (s) => s.delete(extra.id))
             evictedIds.push(extra.id)
           }
@@ -263,18 +253,10 @@ export function getHistoryStore(maxEntries = HISTORY_MAX): Promise<HistoryStoreA
         }
       },
       async remove(id) {
-        try {
-          await run('readwrite', (s) => s.delete(id))
-        } catch {
-          await memFallback.remove(id)
-        }
+        await run('readwrite', (s) => s.delete(id)).catch(() => memFallback.remove(id))
       },
       async clear() {
-        try {
-          await run('readwrite', (s) => s.clear())
-        } catch {
-          await memFallback.clear()
-        }
+        await run('readwrite', (s) => s.clear()).catch(() => memFallback.clear())
       },
     }
   })()

@@ -5,9 +5,8 @@
  */
 import { guidePanels, loadNativeGuides, panelUrl, type GuideLocale, type NativeGuide } from '../confirmar/nativeGuides'
 import { PACKS_CACHE } from '../inference/publicModels'
-import { sha256Hex } from '../inference/sha256'
 import { DownloadError, retry } from './resumable'
-import { fetchAndCacheNonOpaque, VERIFIED_HEADER, type ExpectedImage, type MediaPackProgress } from './thumbnailPack'
+import { fetchAndCacheNonOpaque, isCachedImageValid, savedValidUrls, type ExpectedImage, type MediaPackProgress } from './thumbnailPack'
 
 export interface GuidePackStatus {
   /** Guides with every panel and the preview saved and verified. */
@@ -59,33 +58,10 @@ export function createGuidePackManager(opts: {
     for (const req of await cache.keys()) if (unwanted(req.url)) await cache.delete(req)
   }
 
-  /** Files saved before downloads were checked, and found correct since. */
-  const checkedLater = new Set<string>()
-
-  async function isVerified(cache: Cache, image: GuideImage): Promise<boolean> {
-    const url = urlOf(image)
-    const hit = await cache.match(url)
-    if (!hit) return false
-    if (hit.headers.get(VERIFIED_HEADER) === image.sha256 || checkedLater.has(url)) return true
-    const body = await hit.arrayBuffer()
-    const good = body.byteLength === image.bytes && (await sha256Hex(body)) === image.sha256
-    if (good) checkedLater.add(url)
-    return good
-  }
-
-  /** URLs of the saved images whose content is the reviewed one. */
-  async function savedImages(cache: Cache, images: GuideImage[]): Promise<Set<string>> {
-    const present = new Set(await urlsIn(cache))
-    const found = await Promise.all(
-      images.map(async (image) => (present.has(urlOf(image)) && (await isVerified(cache, image)) ? [urlOf(image)] : [])),
-    )
-    return new Set(found.flat())
-  }
-
   async function inventory() {
     const [doc, cache] = await Promise.all([getDoc(), openPacks()])
     const guides = Object.values(doc.guides)
-    const saved = await savedImages(cache, guides.flatMap(imagesOf))
+    const saved = await savedValidUrls(cache, guides.flatMap(imagesOf), urlOf, (i) => i)
     const complete = guides.filter((g) => imagesOf(g).every((i) => saved.has(urlOf(i))))
     return { doc, cache, guides, saved, complete }
   }
@@ -115,7 +91,7 @@ export function createGuidePackManager(opts: {
     const guide = (await getDoc()).guides[cardId]
     if (!guide) return false
     const cache = await openPacks()
-    return (await Promise.all(guidePanels(guide).map((p) => isVerified(cache, p)))).every(Boolean)
+    return (await Promise.all(guidePanels(guide).map((p) => isCachedImageValid(cache, urlOf(p), p)))).every(Boolean)
   }
 
   /** The older version's full-page plate of this guide, preferably in this language. */
@@ -217,7 +193,7 @@ export function createGuidePackManager(opts: {
     }
     if (signal?.aborted) throw new DownloadError('cancelled')
     // Without Web Locks, another tab may have deleted files that were already counted.
-    if ((await savedImages(cache, images)).size < totalCount) throw new DownloadError('changed')
+    if ((await savedValidUrls(cache, images, urlOf, (i) => i)).size < totalCount) throw new DownloadError('changed')
     await pruneSuperseded()
   }
 

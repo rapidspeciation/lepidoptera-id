@@ -86,6 +86,22 @@ export const VERIFIED_HEADER = 'x-sha256'
 
 const MIN_IMAGE_BYTES = 32
 
+/** True when `url` is in `cache` as a non-opaque 200 response matching its expected SHA-256/bytes (or valid image header). */
+export async function isCachedImageValid(cache: Cache, url: string, expected?: ExpectedImage): Promise<boolean> {
+  const hit = await cache.match(url)
+  if (hit?.status !== 200) return false
+  if (expected ? hit.headers.get(VERIFIED_HEADER) === expected.sha256 : Number(hit.headers.get('x-bytes')) >= MIN_IMAGE_BYTES) return true
+  const buf = await hit.arrayBuffer().catch(() => null)
+  return Boolean(buf && (expected ? buf.byteLength === expected.bytes && (await sha256Hex(buf)) === expected.sha256 : completeImageType(new Uint8Array(buf))))
+}
+
+export async function savedValidUrls<T>(cache: Cache, items: T[], urlOf: (x: T) => string, exp?: (x: T) => ExpectedImage): Promise<Set<string>> {
+  const present = new Set((await cache.keys()).map((r) => r.url))
+  const out = new Set<string>()
+  await Promise.all(items.map(async (x) => { const u = urlOf(x); if (present.has(u) && await isCachedImageValid(cache, u, exp?.(x))) out.add(u) }))
+  return out
+}
+
 /** MIME type of a complete image file, from its own first and last bytes; null when damaged or not an image. */
 export function completeImageType(bytes: Uint8Array): string | null {
   if (bytes.length < MIN_IMAGE_BYTES) return null
@@ -207,39 +223,25 @@ export function createThumbnailPackManager(opts: {
       ? new URL((import.meta.env?.BASE_URL ?? './'), location.href).href
       : 'http://localhost/')
   const at = (rel: string) => new URL(rel.replace(/^\/+/, ''), baseUrl).href
-  const getCaches = () => opts.cacheStorage ?? globalThis.caches
+  const openPacks = () => (opts.cacheStorage ?? globalThis.caches).open(PACKS_CACHE)
   const fetchImpl = opts.fetchImpl ?? ((...a) => globalThis.fetch(...a))
 
   const { loadMuseumIndex, loadFieldExemplars } = mediaMetadata(baseUrl, opts.fetchImpl)
+  const museumAll = (idx: MuseumWingsIndex) => Object.values(idx.taxa).flat()
 
-  async function museumStatus(): Promise<{ cached: number; cachedBytes?: number; total: number; totalBytes: number }> {
-    const idx = await loadMuseumIndex()
-    const cache = await getCaches().open(PACKS_CACHE)
-    const allRecords = Object.values(idx.taxa).flat()
-    let cached = 0
-    let cachedBytes = 0
-    for (const r of allRecords) {
-      if (await cache.match(at(r.path))) {
-        cached++
-        cachedBytes += r.bytes
-      }
-    }
-    return { cached, cachedBytes, total: allRecords.length, totalBytes: idx.totalBytes }
+  async function countValid<T>(items: T[], urlOf: (x: T) => string, bytesOf: (x: T) => number, exp?: (x: T) => ExpectedImage) {
+    const saved = await savedValidUrls(await openPacks(), items, urlOf, exp)
+    return { cached: saved.size, cachedBytes: items.reduce((s, x) => s + (saved.has(urlOf(x)) ? bytesOf(x) : 0), 0), total: items.length }
   }
 
-  async function fieldStatus(): Promise<{ cached: number; cachedBytes?: number; total: number; estimatedBytes: number }> {
+  async function museumStatus() {
+    const idx = await loadMuseumIndex()
+    return Object.assign(await countValid(museumAll(idx), (r) => at(r.path), (r) => r.bytes, (r) => r), { totalBytes: idx.totalBytes })
+  }
+
+  async function fieldStatus() {
     const doc = await loadFieldExemplars()
-    const cache = await getCaches().open(PACKS_CACHE)
-    const assets = Object.values(doc.assets)
-    let cached = 0
-    let cachedBytes = 0
-    for (const a of assets) {
-      if (await cache.match(a.smallUrl)) {
-        cached++
-        cachedBytes += a.estimatedBytes
-      }
-    }
-    return { cached, cachedBytes, total: assets.length, estimatedBytes: doc.counts.estimatedTotalBytes }
+    return Object.assign(await countValid(Object.values(doc.assets), (a) => a.smallUrl, (a) => a.estimatedBytes), { estimatedBytes: doc.counts.estimatedTotalBytes })
   }
 
   async function downloadMuseumPack(
@@ -247,41 +249,43 @@ export function createThumbnailPackManager(opts: {
     signal?: AbortSignal,
   ): Promise<void> {
     const idx = await loadMuseumIndex()
-    const cache = await getCaches().open(PACKS_CACHE)
-    const allRecords = Object.values(idx.taxa).flat()
+    const cache = await openPacks()
+    const allRecords = museumAll(idx)
     const totalCount = allRecords.length
     const totalBytes = idx.totalBytes
     let doneCount = 0
     let doneBytes = 0
+    const report = (waiting?: boolean) => onProgress({ doneCount, totalCount, doneBytes, totalBytes, waiting })
 
     for (const rec of allRecords) {
       if (signal?.aborted) throw new DownloadError('cancelled')
       const url = at(rec.path)
-      if (await cache.match(url)) {
+      if (await isCachedImageValid(cache, url, rec)) {
         doneCount++
         doneBytes += rec.bytes
-        onProgress({ doneCount, totalCount, doneBytes, totalBytes })
+        report()
         continue
       }
+      await cache.delete(url)
       await retry(
         async () => {
-          const got = await fetchAndCacheNonOpaque(cache, url, { fetchImpl, signal, externalCors: false, expected: rec })
-          doneBytes += got
+          doneBytes += await fetchAndCacheNonOpaque(cache, url, { fetchImpl, signal, externalCors: false, expected: rec })
           doneCount++
-          onProgress({ doneCount, totalCount, doneBytes, totalBytes })
+          report()
         },
-        (waiting) => onProgress({ doneCount, totalCount, doneBytes, totalBytes, waiting }),
+        report,
         signal,
       )
     }
   }
 
+  const dropUrls = async (urls: string[]) => {
+    const cache = await openPacks()
+    await Promise.all(urls.map((u) => cache.delete(u)))
+  }
+
   async function removeMuseumPack(): Promise<void> {
-    const idx = await loadMuseumIndex()
-    const cache = await getCaches().open(PACKS_CACHE)
-    for (const rec of Object.values(idx.taxa).flat()) {
-      await cache.delete(at(rec.path))
-    }
+    await dropUrls(museumAll(await loadMuseumIndex()).map((r) => at(r.path)))
   }
 
   async function downloadFieldPack(
@@ -289,7 +293,7 @@ export function createThumbnailPackManager(opts: {
     signal?: AbortSignal,
   ): Promise<{ downloaded: number; failed: number; skippedCount: number }> {
     const doc = await loadFieldExemplars()
-    const cache = await getCaches().open(PACKS_CACHE)
+    const cache = await openPacks()
     const assets = Object.values(doc.assets)
     const totalCount = assets.length
     const totalBytes = doc.counts.estimatedTotalBytes
@@ -303,30 +307,32 @@ export function createThumbnailPackManager(opts: {
     signal?.addEventListener('abort', stop, { once: true })
     if (signal?.aborted) stop()
 
+    const report = (waiting?: boolean) => onProgress({ doneCount, totalCount, doneBytes, totalBytes, waiting, skippedCount })
+
     const worker = async () => {
       while (cursor < assets.length) {
         if (group.signal.aborted) throw new DownloadError('cancelled')
         const a = assets[cursor++]
-        if (await cache.match(a.smallUrl)) {
+        if (await isCachedImageValid(cache, a.smallUrl)) {
           doneCount++
           doneBytes += a.estimatedBytes
-          onProgress({ doneCount, totalCount, doneBytes, totalBytes })
+          report()
           continue
         }
+        await cache.delete(a.smallUrl)
         try {
-          const got = await retry(
+          doneBytes += await retry(
             () => fetchAndCacheNonOpaque(cache, a.smallUrl, { fetchImpl, signal: group.signal, externalCors: true }),
-            (waiting) => onProgress({ doneCount, totalCount, doneBytes, totalBytes, waiting }),
+            report,
             group.signal,
           )
-          doneBytes += got
         } catch (err) {
           if (isQuotaError(err) || (err instanceof DownloadError && err.kind === 'cancelled')) throw err
           if (err instanceof DownloadError && /^HTTP (403|404|410)$/.test(err.message)) skippedCount++
           else failed++
         }
         doneCount++
-        onProgress({ doneCount, totalCount, doneBytes, totalBytes, skippedCount })
+        report()
       }
     }
 
@@ -343,11 +349,7 @@ export function createThumbnailPackManager(opts: {
   }
 
   async function removeFieldPack(): Promise<void> {
-    const doc = await loadFieldExemplars()
-    const cache = await getCaches().open(PACKS_CACHE)
-    for (const a of Object.values(doc.assets)) {
-      await cache.delete(a.smallUrl)
-    }
+    await dropUrls(Object.values((await loadFieldExemplars()).assets).map((a) => a.smallUrl))
   }
 
   return {

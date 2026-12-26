@@ -64,17 +64,27 @@ export function drawUpright(p: UprightBitmap, maxEdge: number): HTMLCanvasElemen
   return canvas
 }
 
+function releaseCanvas(canvas: HTMLCanvasElement | null | undefined): void {
+  if (!canvas) return
+  canvas.width = 0
+  canvas.height = 0
+}
+
 /** Full size, upright, and turned clockwise by 0, 90, 180 or 270 degrees. */
 export function drawTurned(p: UprightBitmap, clockwise: number): HTMLCanvasElement {
   const up = drawUpright(p, Infinity)
   if (!(clockwise % 360)) return up
-  const out = document.createElement('canvas')
-  ;[out.width, out.height] = clockwise % 180 ? [up.height, up.width] : [up.width, up.height]
-  const g = out.getContext('2d')!
-  g.translate(out.width / 2, out.height / 2)
-  g.rotate((clockwise * Math.PI) / 180)
-  g.drawImage(up, -up.width / 2, -up.height / 2)
-  return out
+  try {
+    const out = document.createElement('canvas')
+    ;[out.width, out.height] = clockwise % 180 ? [up.height, up.width] : [up.width, up.height]
+    const g = out.getContext('2d')!
+    g.translate(out.width / 2, out.height / 2)
+    g.rotate((clockwise * Math.PI) / 180)
+    g.drawImage(up, -up.width / 2, -up.height / 2)
+    return out
+  } finally {
+    releaseCanvas(up)
+  }
 }
 
 export function toJpeg(canvas: HTMLCanvasElement, quality = 0.85): Promise<Blob> {
@@ -95,11 +105,15 @@ export interface PhotoAnalysis {
 
 export async function analyzePhoto(file: Blob, kind: 'image' | 'raw' | 'heic', aiEdge = 0): Promise<PhotoAnalysis> {
   const photo = await decodePhoto(file, kind)
+  let small: HTMLCanvasElement | null = null
+  let tiny: HTMLCanvasElement | null = null
+  let thumbCanvas: HTMLCanvasElement | null = null
+  let aiCanvas: HTMLCanvasElement | null = null
   try {
-    const small = drawUpright(photo, QC_EDGE)
+    small = drawUpright(photo, QC_EDGE)
     const ctx = small.getContext('2d')!
     const qc = measureQc(ctx.getImageData(0, 0, small.width, small.height).data, small.width, small.height)
-    const tiny = document.createElement('canvas')
+    tiny = document.createElement('canvas')
     tiny.width = 9
     tiny.height = 8
     const tinyCtx = tiny.getContext('2d', { willReadFrequently: true })!
@@ -107,10 +121,27 @@ export async function analyzePhoto(file: Blob, kind: 'image' | 'raw' | 'heic', a
     tinyCtx.drawImage(small, 0, 0, 9, 8)
     const cells = tinyCtx.getImageData(0, 0, 9, 8).data
     const dHash = dHashFromGray(luminance(cells, 72))
-    const thumb = await toJpeg(drawUpright(photo, THUMB_EDGE), 0.8)
-    const forAi = aiEdge ? await toJpeg(drawUpright(photo, aiEdge), 0.9) : null
+    releaseCanvas(small)
+    small = null
+    releaseCanvas(tiny)
+    tiny = null
+    thumbCanvas = drawUpright(photo, THUMB_EDGE)
+    const thumb = await toJpeg(thumbCanvas, 0.8)
+    releaseCanvas(thumbCanvas)
+    thumbCanvas = null
+    let forAi: Blob | null = null
+    if (aiEdge) {
+      aiCanvas = drawUpright(photo, aiEdge)
+      forAi = await toJpeg(aiCanvas, 0.9)
+      releaseCanvas(aiCanvas)
+      aiCanvas = null
+    }
     return { thumb, width: photo.width, height: photo.height, exif: photo.exif, qc, dHash, colors: colorGrid(cells), forAi }
   } finally {
+    releaseCanvas(small)
+    releaseCanvas(tiny)
+    releaseCanvas(thumbCanvas)
+    releaseCanvas(aiCanvas)
     photo.bitmap.close()
   }
 }
